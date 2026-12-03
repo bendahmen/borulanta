@@ -107,6 +107,7 @@ UNCREDITED_GOAL_COLUMNS <- readr::cols(
   date = readr::col_character(),
   minute = readr::col_integer(),
   player = readr::col_character(),
+  event_type = readr::col_character(),
   reason = readr::col_character()
 )
 
@@ -182,40 +183,55 @@ read_league_result_file <- function(path) {
 # What the page writes in place of a scorer for an own goal, matched ignoring case.
 OWN_GOAL_NAMES <- c("og", "o.g.", "own goal")
 
-#' The hand-kept list of goals to credit to nobody. Absent or empty means none.
+#' The hand-kept list of goals, and men of the match, to credit to nobody.
+#'
+#' Absent or empty means none. `event_type` is `goal` or `mom`; a blank one, or a
+#' file without the column, means `goal`, which is all the list held at first.
 read_uncredited_goal_file <- function(path) {
   # A zero-byte file has no header, and readr would name its columns X1 to X4.
   if (!file.exists(path) || file.size(path) == 0) {
     return(tibble(
       date = as.Date(character()), minute = integer(),
-      player = character(), reason = character()
+      player = character(), event_type = character(), reason = character()
     ))
   }
-  readr::read_csv(path, col_types = UNCREDITED_GOAL_COLUMNS) |>
-    mutate(date = parse_match_date(date))
+  # readr warns about a named column the file lacks, so name only those it has.
+  present <- names(readr::read_csv(path, n_max = 0, show_col_types = FALSE))
+  spec <- UNCREDITED_GOAL_COLUMNS
+  spec$cols <- spec$cols[names(spec$cols) %in% present]
+  listed <- readr::read_csv(path, col_types = spec)
+  if (!"event_type" %in% names(listed)) {
+    listed$event_type <- NA_character_
+  }
+  listed |>
+    mutate(date = parse_match_date(date), event_type = coalesce(event_type, "goal")) |>
+    relocate(event_type, .after = player)
 }
 
-#' For each row, how many of `goals` have the same date, minute and player.
+#' For each row, how many of `events` have the same date, minute and player.
 #'
 #' A blank minute matches only a blank minute, so a listed row with none matches
-#' every minute-less goal by that name that night.
-same_goal_count <- function(rows, goals) {
-  counts <- goals |> count(date, minute, player, name = "n")
+#' every minute-less goal by that name that night, and a man of the match, which
+#' never has a minute. `by` adds `event_type` where both sides carry one.
+same_goal_count <- function(rows, events, by = c("date", "minute", "player")) {
+  counts <- events |> count(across(all_of(by)), name = "n")
   rows |>
-    select(date, minute, player) |>
-    left_join(counts, by = c("date", "minute", "player")) |>
+    select(all_of(by)) |>
+    left_join(counts, by = by) |>
     pull(n) |>
     coalesce(0L)
 }
 
-#' Set the player to NA on own goals and on the goals uncredited_goals.csv lists.
+UNCREDITED_KEY <- c("date", "minute", "player", "event_type")
+
+#' Set the player to NA on own goals and on the events uncredited_goals.csv lists.
 #'
-#' A listed row that matches several goals credits every one of them to nobody,
+#' A listed row that matches several events credits every one of them to nobody,
 #' and validate_app_data() names the row.
 credit_nobody <- function(events, uncredited) {
-  nobody <- events$event_type %in% "goal" &
-    (tolower(events$player) %in% OWN_GOAL_NAMES | same_goal_count(events, uncredited) > 0)
-  events |> mutate(player = if_else(nobody, NA_character_, player))
+  own_goal <- events$event_type %in% "goal" & tolower(events$player) %in% OWN_GOAL_NAMES
+  listed <- same_goal_count(events, uncredited, by = UNCREDITED_KEY) > 0
+  events |> mutate(player = if_else(own_goal | listed, NA_character_, player))
 }
 
 # Goals credited to someone other than the page says ----
@@ -283,7 +299,9 @@ load_app_data <- function(dir = "data") {
   page_events <- read_event_file(path("match_events.csv"))
   page_goals <- page_events |> filter(event_type == "goal")
   uncredited_goals <- read_uncredited_goal_file(path("uncredited_goals.csv")) |>
-    mutate(goals_matched = same_goal_count(pick(date, minute, player), page_goals))
+    mutate(goals_matched = same_goal_count(
+      pick(all_of(UNCREDITED_KEY)), page_events, by = UNCREDITED_KEY
+    ))
   credited_goals <- read_credited_goal_file(path("credited_goals.csv")) |>
     mutate(goals_matched = same_goal_count(pick(date, minute, player), page_goals))
 
@@ -440,9 +458,10 @@ validate_app_data <- function(data) {
       "%s %s %s (matches %d)",
       mismatched_listings$player,
       format(mismatched_listings$date, "%d/%m/%Y"),
-      if_else(
-        is.na(mismatched_listings$minute), "no minute",
-        sprintf("minute %d", mismatched_listings$minute)
+      case_when(
+        mismatched_listings$event_type == "mom" ~ "man of the match",
+        is.na(mismatched_listings$minute) ~ "no minute",
+        .default = sprintf("minute %d", mismatched_listings$minute)
       ),
       mismatched_listings$goals_matched
     )

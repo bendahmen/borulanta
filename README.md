@@ -352,12 +352,15 @@ Some goals count for the team and for no player. The page lists an own goal by
 the other side as `Og`, and R attributes a goal under `Og`, `O.G.` or `Own
 goal`, ignoring case, to nobody. A goal by a guest who shares a first name with
 one of ours goes in `data/uncredited_goals.csv`, one row per goal: `date`,
-`minute` and `player` as `match_events.csv` has them, and a `reason`. Both stay in
-`match_events.csv` as the page has them, because the sync would undo a hand edit
-there. Such a goal is in the score and everything built on it, and in no scorer
-table, player page or scorers line.
+`minute` and `player` as `match_events.csv` has them, `event_type` as `goal`, and a
+`reason`. Both stay in `match_events.csv` as the page has them, because the sync
+would undo a hand edit there. Such a goal is in the score and everything built on
+it, and in no scorer table, player page or scorers line. When the page makes such a
+guest man of the match, the same file takes a row with `event_type` as `mom` and
+the minute blank, and the match then has no man of the match. A blank `event_type`
+means `goal`.
 
-A row is matched on all three columns. If the page later corrects the minute or
+A row is matched on all four columns. If the page later corrects the minute or
 the name, the goal goes back to the player until the row is fixed, and the data
 check names the row. It also names a row that matches more than one goal, all of
 which are credited to nobody. With nothing to list, keep the file with its header.

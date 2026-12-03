@@ -90,6 +90,67 @@ test_that("a listed guest's goal is credited to nobody, and Daniel keeps his own
   )
 })
 
+test_that("a listed guest's man of the match goes to nobody, and only that award", {
+  dir <- write_goal_data(
+    c(
+      "14/01/2026,1,us,10,goal,Ben",
+      "14/01/2026,1,us,20,goal,Daniel",
+      "14/01/2026,1,us,30,goal,Daniel",
+      "14/01/2026,1,us,,mom,Daniel"
+    ),
+    c(
+      "date,minute,player,event_type,reason",
+      "14/01/2026,20,Daniel,goal,A guest also called Daniel",
+      "14/01/2026,,Daniel,mom,A guest also called Daniel"
+    )
+  )
+
+  expect_warning(data <- load_app_data(dir), NA)
+
+  expect_identical(data$problems, character())
+  expect_equal(data$events$player, c("Ben", NA, "Daniel", NA))
+  expect_equal(data$uncredited_goals$goals_matched, c(1L, 1L))
+
+  table <- scorer_table(data$events, data$attendance, data$matches)
+  expect_equal(table$goals[table$player == "Daniel"], 1L)
+  expect_equal(table$mom[table$player == "Daniel"], 0L)
+  expect_true(is.na(match_summary(data$matches, data$attendance, data$events)$mom))
+})
+
+test_that("a blank event_type, or a file without the column, means a goal", {
+  events <- c("14/01/2026,1,us,10,goal,Ben", "14/01/2026,1,us,20,goal,Daniel",
+              "14/01/2026,1,us,30,goal,Daniel", "14/01/2026,1,us,,mom,Daniel")
+  for (listed in list(
+    GUEST_DANIEL,
+    c("date,minute,player,event_type,reason", "14/01/2026,20,Daniel,,A guest")
+  )) {
+    dir <- write_goal_data(events, listed)
+
+    expect_warning(data <- load_app_data(dir), NA)
+
+    expect_equal(data$uncredited_goals$event_type, "goal")
+    expect_equal(data$events$player, c("Ben", NA, "Daniel", "Daniel"))
+  }
+})
+
+test_that("a listed man of the match that matches nothing is named in the banner", {
+  dir <- write_goal_data(
+    c(
+      "14/01/2026,1,us,10,goal,Ben", "14/01/2026,1,us,20,goal,Daniel",
+      "14/01/2026,1,us,30,goal,Daniel", "14/01/2026,1,us,,mom,Ben"
+    ),
+    c("date,minute,player,event_type,reason", "14/01/2026,,Daniel,mom,A guest")
+  )
+
+  expect_warning(data <- load_app_data(dir), "match no goal event")
+
+  expect_identical(data$problems, paste(
+    "goals in data/uncredited_goals.csv that match no goal event, or more than one:",
+    "Daniel 14/01/2026 man of the match (matches 0)"
+  ))
+  expect_equal(data$events$player[4], "Ben")
+})
+
 test_that("a listed goal that no longer matches is named in the banner", {
   # Say the sync corrected the minute on the page from 20 to 21.
   dir <- write_goal_data(

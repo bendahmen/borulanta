@@ -1,4 +1,5 @@
-date,minute,player,reason
-21/10/2026,11,Daniel,"A guest also called Daniel, not on the roster and not charged"
-18/11/2026,17,Nankul,"A guest, not on the roster and not charged"
-02/12/2026,13,Daniel,"A guest also called Daniel, not on the roster and not charged"
+date,minute,player,event_type,reason
+21/10/2026,11,Daniel,goal,"A guest also called Daniel, not on the roster and not charged"
+18/11/2026,17,Nankul,goal,"A guest, not on the roster and not charged"
+02/12/2026,13,Daniel,goal,"A guest also called Daniel, not on the roster and not charged"
+02/12/2026,,Daniel,mom,"A guest also called Daniel, not on the roster and not charged"
