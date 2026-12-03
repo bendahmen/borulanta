@@ -3609,7 +3609,7 @@
         "player": "Daniel",
         "appearances": 8,
         "goals": 7,
-        "mom": 2,
+        "mom": 1,
         "goals_per_appearance": 0.875,
         "goals_per_appearance_display": "0.88"
       },
@@ -5101,7 +5101,7 @@
       "differential": -0.1971014493,
       "differential_display": "0.20",
       "goals": 7,
-      "mom": 2,
+      "mom": 1,
       "covered": 11,
       "timeline": [
         {
