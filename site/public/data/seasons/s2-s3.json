@@ -6,8 +6,8 @@
       "has_regression": true,
       "min_appearances": 3,
       "opponent_coverage": {
-        "observed": 10,
-        "total": 37
+        "observed": 11,
+        "total": 38
       },
       "players": [
         {
@@ -15,112 +15,188 @@
           "appearances": 29,
           "outcomes": {
             "points": {
-              "estimate": 0.6718954547,
-              "std_error": 0.4515986729,
-              "conf_low": -0.2672553979,
-              "conf_high": 1.611046307,
-              "p_value": 0.1516625557,
-              "display": "0.67 [0.152]"
+              "estimate": 0.4563079922,
+              "std_error": 0.4871164155,
+              "conf_low": -0.5539096229,
+              "conf_high": 1.466525607,
+              "p_value": 0.3590556757,
+              "display": "0.46 [0.359]"
             },
             "goals_scored": {
-              "estimate": 2.674549926,
-              "std_error": 1.207674616,
-              "conf_low": 0.1630530743,
-              "conf_high": 5.186046777,
-              "p_value": 0.03797808611,
-              "display": "2.67 [0.038]"
+              "estimate": 2.612975654,
+              "std_error": 1.15272051,
+              "conf_low": 0.2223796335,
+              "conf_high": 5.003571674,
+              "p_value": 0.03357909179,
+              "display": "2.61 [0.034]"
             },
             "goals_conceded": {
-              "estimate": 0.2167443578,
-              "std_error": 0.726526669,
-              "conf_low": -1.294150562,
-              "conf_high": 1.727639277,
-              "p_value": 0.7683835083,
-              "display": "0.22 [0.768]"
+              "estimate": 0.3314489324,
+              "std_error": 0.7091395339,
+              "conf_low": -1.139216448,
+              "conf_high": 1.802114313,
+              "p_value": 0.6448130833,
+              "display": "0.33 [0.645]"
             },
             "goal_difference": {
-              "estimate": 2.457805568,
-              "std_error": 1.515121235,
-              "conf_low": -0.6930615292,
-              "conf_high": 5.608672665,
-              "p_value": 0.1196822562,
-              "display": "2.46 [0.120]"
+              "estimate": 2.281526722,
+              "std_error": 1.462128679,
+              "conf_low": -0.7507425669,
+              "conf_high": 5.31379601,
+              "p_value": 0.1329327755,
+              "display": "2.28 [0.133]"
             }
           }
         },
         {
           "player": "Mateus",
-          "appearances": 26,
+          "appearances": 27,
           "outcomes": {
             "points": {
-              "estimate": 0.207084317,
-              "std_error": 0.4685927468,
-              "conf_low": -0.7674076468,
-              "conf_high": 1.181576281,
-              "p_value": 0.6630587021,
-              "display": "0.21 [0.663]"
+              "estimate": 0.6216212985,
+              "std_error": 0.4726676394,
+              "conf_low": -0.3586313888,
+              "conf_high": 1.601873986,
+              "p_value": 0.2020084669,
+              "display": "0.62 [0.202]"
             },
             "goals_scored": {
-              "estimate": 0.4431594851,
-              "std_error": 1.253120524,
-              "conf_low": -2.162847305,
-              "conf_high": 3.049166276,
-              "p_value": 0.7271308342,
-              "display": "0.44 [0.727]"
+              "estimate": 0.5116613745,
+              "std_error": 1.118528682,
+              "conf_low": -1.808025135,
+              "conf_high": 2.831347884,
+              "p_value": 0.6518391955,
+              "display": "0.51 [0.652]"
             },
             "goals_conceded": {
-              "estimate": -0.07562196757,
-              "std_error": 0.7538665365,
-              "conf_low": -1.643373254,
-              "conf_high": 1.492129319,
-              "p_value": 0.9210480325,
-              "display": "-0.08 [0.921]"
+              "estimate": -0.3217726619,
+              "std_error": 0.6881051404,
+              "conf_low": -1.74881538,
+              "conf_high": 1.105270057,
+              "p_value": 0.6446543584,
+              "display": "-0.32 [0.645]"
             },
             "goal_difference": {
-              "estimate": 0.5187814527,
-              "std_error": 1.572136642,
-              "conf_low": -2.750655674,
-              "conf_high": 3.78821858,
-              "p_value": 0.7446804648,
-              "display": "0.52 [0.745]"
+              "estimate": 0.8334340364,
+              "std_error": 1.418759231,
+              "conf_low": -2.108892522,
+              "conf_high": 3.775760595,
+              "p_value": 0.5628904354,
+              "display": "0.83 [0.563]"
             }
           }
         },
         {
           "player": "Torge",
-          "appearances": 25,
+          "appearances": 26,
           "outcomes": {
             "points": {
-              "estimate": -0.9313136962,
-              "std_error": 0.5439049476,
-              "conf_low": -2.062425955,
-              "conf_high": 0.1997985631,
-              "p_value": 0.1015755351,
-              "display": "-0.93 [0.102]"
+              "estimate": -0.4352427155,
+              "std_error": 0.5355460544,
+              "conf_low": -1.545897254,
+              "conf_high": 0.6754118234,
+              "p_value": 0.4250931512,
+              "display": "-0.44 [0.425]"
             },
             "goals_scored": {
-              "estimate": 0.1546136645,
-              "std_error": 1.454521986,
-              "conf_low": -2.870230395,
-              "conf_high": 3.179457724,
-              "p_value": 0.9163543403,
-              "display": "0.15 [0.916]"
+              "estimate": 0.2504358415,
+              "std_error": 1.267325225,
+              "conf_low": -2.377835811,
+              "conf_high": 2.878707494,
+              "p_value": 0.8451648336,
+              "display": "0.25 [0.845]"
             },
             "goals_conceded": {
-              "estimate": 1.1455043,
-              "std_error": 0.8750279252,
-              "conf_low": -0.6742158878,
-              "conf_high": 2.965224488,
-              "p_value": 0.2046428272,
-              "display": "1.15 [0.205]"
+              "estimate": 0.8732611215,
+              "std_error": 0.7796429504,
+              "conf_low": -0.743619396,
+              "conf_high": 2.490141639,
+              "p_value": 0.2747598218,
+              "display": "0.87 [0.275]"
             },
             "goal_difference": {
-              "estimate": -0.9908906354,
-              "std_error": 1.824810358,
-              "conf_low": -4.78579152,
-              "conf_high": 2.804010249,
-              "p_value": 0.5928402136,
-              "display": "-0.99 [0.593]"
+              "estimate": -0.62282528,
+              "std_error": 1.607495087,
+              "conf_low": -3.956566048,
+              "conf_high": 2.710915488,
+              "p_value": 0.7021455416,
+              "display": "-0.62 [0.702]"
+            }
+          }
+        },
+        {
+          "player": "Vitto",
+          "appearances": 24,
+          "outcomes": {
+            "points": {
+              "estimate": -1.149299376,
+              "std_error": 0.4455689037,
+              "conf_low": -2.073352726,
+              "conf_high": -0.2252460271,
+              "p_value": 0.01710767764,
+              "display": "-1.15 [0.017]"
+            },
+            "goals_scored": {
+              "estimate": -2.028890882,
+              "std_error": 1.054401777,
+              "conf_low": -4.215586329,
+              "conf_high": 0.1578045655,
+              "p_value": 0.0673596728,
+              "display": "-2.03 [0.067]"
+            },
+            "goals_conceded": {
+              "estimate": 1.000841665,
+              "std_error": 0.6486550538,
+              "conf_low": -0.344386581,
+              "conf_high": 2.346069912,
+              "p_value": 0.1371062021,
+              "display": "1.00 [0.137]"
+            },
+            "goal_difference": {
+              "estimate": -3.029732547,
+              "std_error": 1.337419663,
+              "conf_low": -5.803371167,
+              "conf_high": -0.2560939268,
+              "p_value": 0.0336804112,
+              "display": "-3.03 [0.034]"
+            }
+          }
+        },
+        {
+          "player": "Ben",
+          "appearances": 23,
+          "outcomes": {
+            "points": {
+              "estimate": 0.1502987645,
+              "std_error": 0.4427745078,
+              "conf_low": -0.7679593625,
+              "conf_high": 1.068556891,
+              "p_value": 0.7374916276,
+              "display": "0.15 [0.737]"
+            },
+            "goals_scored": {
+              "estimate": 1.04677874,
+              "std_error": 1.047789071,
+              "conf_low": -1.126202796,
+              "conf_high": 3.219760275,
+              "p_value": 0.3286397155,
+              "display": "1.05 [0.329]"
+            },
+            "goals_conceded": {
+              "estimate": 0.2569420038,
+              "std_error": 0.6445869983,
+              "conf_low": -1.079849612,
+              "conf_high": 1.59373362,
+              "p_value": 0.6940194222,
+              "display": "0.26 [0.694]"
+            },
+            "goal_difference": {
+              "estimate": 0.7898367358,
+              "std_error": 1.329032004,
+              "conf_low": -1.966406945,
+              "conf_high": 3.546080416,
+              "p_value": 0.558377629,
+              "display": "0.79 [0.558]"
             }
           }
         },
@@ -129,112 +205,74 @@
           "appearances": 23,
           "outcomes": {
             "points": {
-              "estimate": -0.6103625015,
-              "std_error": 0.3879101659,
-              "conf_low": -1.417065853,
-              "conf_high": 0.1963408499,
-              "p_value": 0.1305576179,
-              "display": "-0.61 [0.131]"
+              "estimate": -0.5218857923,
+              "std_error": 0.4253957487,
+              "conf_low": -1.404102579,
+              "conf_high": 0.3603309942,
+              "p_value": 0.2328567236,
+              "display": "-0.52 [0.233]"
             },
             "goals_scored": {
-              "estimate": -0.2503111494,
-              "std_error": 1.037357478,
-              "conf_low": -2.407614123,
-              "conf_high": 1.906991825,
-              "p_value": 0.8116654321,
-              "display": "-0.25 [0.812]"
+              "estimate": -0.2615573941,
+              "std_error": 1.006663682,
+              "conf_low": -2.349250093,
+              "conf_high": 1.826135304,
+              "p_value": 0.7974141108,
+              "display": "-0.26 [0.797]"
             },
             "goals_conceded": {
-              "estimate": 1.042037153,
-              "std_error": 0.6240653429,
-              "conf_low": -0.255777774,
-              "conf_high": 2.33985208,
-              "p_value": 0.1098077431,
-              "display": "1.04 [0.110]"
+              "estimate": 0.9687869713,
+              "std_error": 0.6192871629,
+              "conf_low": -0.3155359972,
+              "conf_high": 2.25310994,
+              "p_value": 0.1320050877,
+              "display": "0.97 [0.132]"
             },
             "goal_difference": {
-              "estimate": -1.292348302,
-              "std_error": 1.30144521,
-              "conf_low": -3.998851779,
-              "conf_high": 1.414155174,
-              "p_value": 0.332009946,
-              "display": "-1.29 [0.332]"
+              "estimate": -1.230344365,
+              "std_error": 1.276867919,
+              "conf_low": -3.878406355,
+              "conf_high": 1.417717624,
+              "p_value": 0.3457370722,
+              "display": "-1.23 [0.346]"
             }
           }
         },
         {
-          "player": "Vitto",
-          "appearances": 23,
-          "outcomes": {
-            "points": {
-              "estimate": -1.370208151,
-              "std_error": 0.4207150542,
-              "conf_low": -2.245133002,
-              "conf_high": -0.4952832995,
-              "p_value": 0.003770726567,
-              "display": "-1.37 [0.004]"
-            },
-            "goals_scored": {
-              "estimate": -2.065062529,
-              "std_error": 1.125084997,
-              "conf_low": -4.404804866,
-              "conf_high": 0.2746798069,
-              "p_value": 0.08063901762,
-              "display": "-2.07 [0.081]"
-            },
-            "goals_conceded": {
-              "estimate": 1.123425114,
-              "std_error": 0.676841464,
-              "conf_low": -0.2841437654,
-              "conf_high": 2.530993993,
-              "p_value": 0.111814229,
-              "display": "1.12 [0.112]"
-            },
-            "goal_difference": {
-              "estimate": -3.188487643,
-              "std_error": 1.411506169,
-              "conf_low": -6.123875414,
-              "conf_high": -0.2530998729,
-              "p_value": 0.03464853333,
-              "display": "-3.19 [0.035]"
-            }
-          }
-        },
-        {
-          "player": "Ben",
+          "player": "Berghi",
           "appearances": 22,
           "outcomes": {
             "points": {
-              "estimate": -0.3071956011,
-              "std_error": 0.4768853913,
-              "conf_low": -1.298933063,
-              "conf_high": 0.684541861,
-              "p_value": 0.5264387779,
-              "display": "-0.31 [0.526]"
+              "estimate": 0.7648873724,
+              "std_error": 0.6189076584,
+              "conf_low": -0.5186485519,
+              "conf_high": 2.048423297,
+              "p_value": 0.2295421055,
+              "display": "0.76 [0.230]"
             },
             "goals_scored": {
-              "estimate": 1.018586021,
-              "std_error": 1.275296887,
-              "conf_low": -1.633539042,
-              "conf_high": 3.670711083,
-              "p_value": 0.4334022056,
-              "display": "1.02 [0.433]"
+              "estimate": -0.4627713403,
+              "std_error": 1.464593532,
+              "conf_low": -3.500152422,
+              "conf_high": 2.574609742,
+              "p_value": 0.7550015423,
+              "display": "-0.46 [0.755]"
             },
             "goals_conceded": {
-              "estimate": 0.5308535412,
-              "std_error": 0.767207646,
-              "conf_low": -1.064642101,
-              "conf_high": 2.126349184,
-              "p_value": 0.4965614774,
-              "display": "0.53 [0.497]"
+              "estimate": -0.1354737479,
+              "std_error": 0.9009999959,
+              "conf_low": -2.004033374,
+              "conf_high": 1.733085878,
+              "p_value": 0.8818511854,
+              "display": "-0.14 [0.882]"
             },
             "goal_difference": {
-              "estimate": 0.4877324794,
-              "std_error": 1.599958606,
-              "conf_low": -2.839563588,
-              "conf_high": 3.815028547,
-              "p_value": 0.7634881636,
-              "display": "0.49 [0.763]"
+              "estimate": -0.3272975923,
+              "std_error": 1.857713286,
+              "conf_low": -4.179959143,
+              "conf_high": 3.525363959,
+              "p_value": 0.861761864,
+              "display": "-0.33 [0.862]"
             }
           }
         },
@@ -243,74 +281,36 @@
           "appearances": 22,
           "outcomes": {
             "points": {
-              "estimate": -0.655569949,
-              "std_error": 0.404071125,
-              "conf_low": -1.495881855,
-              "conf_high": 0.1847419568,
-              "p_value": 0.119633169,
-              "display": "-0.66 [0.120]"
+              "estimate": -0.6841293004,
+              "std_error": 0.4455466418,
+              "conf_low": -1.608136481,
+              "conf_high": 0.2398778804,
+              "p_value": 0.1389229057,
+              "display": "-0.68 [0.139]"
             },
             "goals_scored": {
-              "estimate": -0.3472412675,
-              "std_error": 1.080575453,
-              "conf_low": -2.594420941,
-              "conf_high": 1.899938405,
-              "p_value": 0.751122777,
-              "display": "-0.35 [0.751]"
+              "estimate": -0.2957803471,
+              "std_error": 1.054349096,
+              "conf_low": -2.482366541,
+              "conf_high": 1.890805846,
+              "p_value": 0.7816893222,
+              "display": "-0.30 [0.782]"
             },
             "goals_conceded": {
-              "estimate": 1.620786763,
-              "std_error": 0.6500649051,
-              "conf_low": 0.2689027862,
-              "conf_high": 2.972670739,
-              "p_value": 0.02108247519,
-              "display": "1.62 [0.021]"
+              "estimate": 1.663307008,
+              "std_error": 0.6486226451,
+              "conf_low": 0.3181459733,
+              "conf_high": 3.008468043,
+              "p_value": 0.01768455457,
+              "display": "1.66 [0.018]"
             },
             "goal_difference": {
-              "estimate": -1.96802803,
-              "std_error": 1.355665503,
-              "conf_low": -4.787288779,
-              "conf_high": 0.851232718,
-              "p_value": 0.1613601658,
-              "display": "-1.97 [0.161]"
-            }
-          }
-        },
-        {
-          "player": "Berghi",
-          "appearances": 21,
-          "outcomes": {
-            "points": {
-              "estimate": 1.342049858,
-              "std_error": 0.6239156342,
-              "conf_low": 0.0445462667,
-              "conf_high": 2.639553448,
-              "p_value": 0.04327094306,
-              "display": "1.34 [0.043]"
-            },
-            "goals_scored": {
-              "estimate": -0.3183717224,
-              "std_error": 1.668488238,
-              "conf_low": -3.788182961,
-              "conf_high": 3.151439517,
-              "p_value": 0.8505036261,
-              "display": "-0.32 [0.851]"
-            },
-            "goals_conceded": {
-              "estimate": -0.4351531866,
-              "std_error": 1.003748183,
-              "conf_low": -2.522561805,
-              "conf_high": 1.652255432,
-              "p_value": 0.6690518358,
-              "display": "-0.44 [0.669]"
-            },
-            "goal_difference": {
-              "estimate": 0.1167814642,
-              "std_error": 2.093247574,
-              "conf_low": -4.23636517,
-              "conf_high": 4.469928099,
-              "p_value": 0.9560368095,
-              "display": "0.12 [0.956]"
+              "estimate": -1.959087355,
+              "std_error": 1.337352842,
+              "conf_low": -4.732587396,
+              "conf_high": 0.814412686,
+              "p_value": 0.1570939989,
+              "display": "-1.96 [0.157]"
             }
           }
         },
@@ -319,74 +319,74 @@
           "appearances": 18,
           "outcomes": {
             "points": {
-              "estimate": 1.048503692,
-              "std_error": 0.5749740659,
-              "conf_low": -0.147220336,
-              "conf_high": 2.24422772,
-              "p_value": 0.08248407678,
-              "display": "1.05 [0.082]"
+              "estimate": 0.5728057237,
+              "std_error": 0.6006289839,
+              "conf_low": -0.6728225498,
+              "conf_high": 1.818433997,
+              "p_value": 0.3506093234,
+              "display": "0.57 [0.351]"
             },
             "goals_scored": {
-              "estimate": -0.4085378657,
-              "std_error": 1.537607672,
-              "conf_low": -3.606168069,
-              "conf_high": 2.789092337,
-              "p_value": 0.7930634975,
-              "display": "-0.41 [0.793]"
+              "estimate": -0.5665163562,
+              "std_error": 1.421338568,
+              "conf_low": -3.514192134,
+              "conf_high": 2.381159421,
+              "p_value": 0.6940451856,
+              "display": "-0.57 [0.694]"
             },
             "goals_conceded": {
-              "estimate": -2.012904873,
-              "std_error": 0.9250115598,
-              "conf_low": -3.936571719,
-              "conf_high": -0.08923802647,
-              "p_value": 0.04110958217,
-              "display": "-2.01 [0.041]"
+              "estimate": -1.758880004,
+              "std_error": 0.8743900721,
+              "conf_low": -3.572254025,
+              "conf_high": 0.05449401787,
+              "p_value": 0.05667486813,
+              "display": "-1.76 [0.057]"
             },
             "goal_difference": {
-              "estimate": 1.604367007,
-              "std_error": 1.929047779,
-              "conf_low": -2.407307461,
-              "conf_high": 5.616041475,
-              "p_value": 0.4149422393,
-              "display": "1.60 [0.415]"
+              "estimate": 1.192363647,
+              "std_error": 1.802848015,
+              "conf_low": -2.546514296,
+              "conf_high": 4.931241591,
+              "p_value": 0.5152377058,
+              "display": "1.19 [0.515]"
             }
           }
         },
         {
           "player": "Max",
-          "appearances": 17,
+          "appearances": 18,
           "outcomes": {
             "points": {
-              "estimate": -0.7810140286,
-              "std_error": 0.5458619669,
-              "conf_low": -1.916196132,
-              "conf_high": 0.3541680751,
-              "p_value": 0.1672034266,
-              "display": "-0.78 [0.167]"
+              "estimate": -0.2868179042,
+              "std_error": 0.5407212526,
+              "conf_low": -1.408205147,
+              "conf_high": 0.8345693389,
+              "p_value": 0.6011235884,
+              "display": "-0.29 [0.601]"
             },
             "goals_scored": {
-              "estimate": 0.164891733,
-              "std_error": 1.459755488,
-              "conf_low": -2.87083599,
-              "conf_high": 3.200619456,
-              "p_value": 0.9111363618,
-              "display": "0.16 [0.911]"
+              "estimate": 0.2956652602,
+              "std_error": 1.279571902,
+              "conf_low": -2.358004445,
+              "conf_high": 2.949334965,
+              "p_value": 0.8193991248,
+              "display": "0.30 [0.819]"
             },
             "goals_conceded": {
-              "estimate": 0.5635021188,
-              "std_error": 0.878176355,
-              "conf_low": -1.262765587,
-              "conf_high": 2.389769825,
-              "p_value": 0.5280279948,
-              "display": "0.56 [0.528]"
+              "estimate": 0.3161526217,
+              "std_error": 0.7871769558,
+              "conf_low": -1.316352467,
+              "conf_high": 1.94865771,
+              "p_value": 0.6918323681,
+              "display": "0.32 [0.692]"
             },
             "goal_difference": {
-              "estimate": -0.3986103858,
-              "std_error": 1.831376191,
-              "conf_low": -4.207165668,
-              "conf_high": 3.409944896,
-              "p_value": 0.8297979417,
-              "display": "-0.40 [0.830]"
+              "estimate": -0.02048736148,
+              "std_error": 1.623028963,
+              "conf_low": -3.386443416,
+              "conf_high": 3.345468693,
+              "p_value": 0.9900424087,
+              "display": "-0.02 [0.990]"
             }
           }
         },
@@ -395,74 +395,74 @@
           "appearances": 16,
           "outcomes": {
             "points": {
-              "estimate": 0.9309234839,
-              "std_error": 0.4703391227,
-              "conf_low": -0.04720026733,
-              "conf_high": 1.909047235,
-              "p_value": 0.06104671432,
-              "display": "0.93 [0.061]"
+              "estimate": 0.557016256,
+              "std_error": 0.4743685367,
+              "conf_low": -0.4267638764,
+              "conf_high": 1.540796388,
+              "p_value": 0.2528588678,
+              "display": "0.56 [0.253]"
             },
             "goals_scored": {
-              "estimate": 0.40682373,
-              "std_error": 1.257790719,
-              "conf_low": -2.208895262,
-              "conf_high": 3.022542722,
-              "p_value": 0.7495585748,
-              "display": "0.41 [0.750]"
+              "estimate": 0.3690737053,
+              "std_error": 1.122553714,
+              "conf_low": -1.95896021,
+              "conf_high": 2.697107621,
+              "p_value": 0.7454308319,
+              "display": "0.37 [0.745]"
             },
             "goals_conceded": {
-              "estimate": -0.3864261148,
-              "std_error": 0.7566760856,
-              "conf_low": -1.960020178,
-              "conf_high": 1.187167949,
-              "p_value": 0.6148956873,
-              "display": "-0.39 [0.615]"
+              "estimate": -0.1611770387,
+              "std_error": 0.6905812908,
+              "conf_low": -1.593354979,
+              "conf_high": 1.271000901,
+              "p_value": 0.817613984,
+              "display": "-0.16 [0.818]"
             },
             "goal_difference": {
-              "estimate": 0.7932498448,
-              "std_error": 1.577995763,
-              "conf_low": -2.488371991,
-              "conf_high": 4.074871681,
-              "p_value": 0.6204102036,
-              "display": "0.79 [0.620]"
+              "estimate": 0.530250744,
+              "std_error": 1.423864644,
+              "conf_low": -2.422663794,
+              "conf_high": 3.483165282,
+              "p_value": 0.7131566087,
+              "display": "0.53 [0.713]"
             }
           }
         },
         {
           "player": "Luca",
-          "appearances": 15,
+          "appearances": 16,
           "outcomes": {
             "points": {
-              "estimate": 0.8622906752,
-              "std_error": 0.5547662095,
-              "conf_low": -0.2914088146,
-              "conf_high": 2.015990165,
-              "p_value": 0.1350475593,
-              "display": "0.86 [0.135]"
+              "estimate": 1.446103485,
+              "std_error": 0.5697703475,
+              "conf_low": 0.2644721068,
+              "conf_high": 2.627734864,
+              "p_value": 0.01873892579,
+              "display": "1.45 [0.019]"
             },
             "goals_scored": {
-              "estimate": 2.375194526,
-              "std_error": 1.4835674,
-              "conf_low": -0.7100527782,
-              "conf_high": 5.46044183,
-              "p_value": 0.124313435,
-              "display": "2.38 [0.124]"
+              "estimate": 2.611068208,
+              "std_error": 1.34831417,
+              "conf_low": -0.1851642369,
+              "conf_high": 5.407300653,
+              "p_value": 0.06575060639,
+              "display": "2.61 [0.066]"
             },
             "goals_conceded": {
-              "estimate": 0.2030818481,
-              "std_error": 0.8925013964,
-              "conf_low": -1.652976412,
-              "conf_high": 2.059140109,
-              "p_value": 0.822202771,
-              "display": "0.20 [0.822]"
+              "estimate": -0.07577248188,
+              "std_error": 0.8294663572,
+              "conf_low": -1.795980421,
+              "conf_high": 1.644435457,
+              "p_value": 0.928040476,
+              "display": "-0.08 [0.928]"
             },
             "goal_difference": {
-              "estimate": 2.172112678,
-              "std_error": 1.861250076,
-              "conf_low": -1.698568749,
-              "conf_high": 6.042794105,
-              "p_value": 0.2562844385,
-              "display": "2.17 [0.256]"
+              "estimate": 2.68684069,
+              "std_error": 1.710222729,
+              "conf_low": -0.8599441678,
+              "conf_high": 6.233625547,
+              "p_value": 0.1304439109,
+              "display": "2.69 [0.130]"
             }
           }
         },
@@ -471,36 +471,36 @@
           "appearances": 6,
           "outcomes": {
             "points": {
-              "estimate": 1.699279276,
-              "std_error": 0.5966823221,
-              "conf_low": 0.4584104576,
-              "conf_high": 2.940148093,
-              "p_value": 0.009634915529,
-              "display": "1.70 [0.010]"
+              "estimate": 1.256206479,
+              "std_error": 0.6385953413,
+              "conf_low": -0.06815920116,
+              "conf_high": 2.580572158,
+              "p_value": 0.06190390649,
+              "display": "1.26 [0.062]"
             },
             "goals_scored": {
-              "estimate": 1.772504375,
-              "std_error": 1.595660345,
-              "conf_low": -1.545852969,
-              "conf_high": 5.09086172,
-              "p_value": 0.2791996513,
-              "display": "1.77 [0.279]"
+              "estimate": 1.56585304,
+              "std_error": 1.511182798,
+              "conf_low": -1.568148265,
+              "conf_high": 4.699854345,
+              "p_value": 0.3113753513,
+              "display": "1.57 [0.311]"
             },
             "goals_conceded": {
-              "estimate": 0.1046395354,
-              "std_error": 0.9599355487,
-              "conf_low": -1.891655722,
-              "conf_high": 2.100934793,
-              "p_value": 0.9142319718,
-              "display": "0.10 [0.914]"
+              "estimate": 0.2870186622,
+              "std_error": 0.9296611411,
+              "conf_low": -1.640980541,
+              "conf_high": 2.215017865,
+              "p_value": 0.7604279729,
+              "display": "0.29 [0.760]"
             },
             "goal_difference": {
-              "estimate": 1.66786484,
-              "std_error": 2.001879348,
-              "conf_low": -2.495271167,
-              "conf_high": 5.831000847,
-              "p_value": 0.4141362646,
-              "display": "1.67 [0.414]"
+              "estimate": 1.278834378,
+              "std_error": 1.916807837,
+              "conf_low": -2.696381771,
+              "conf_high": 5.254050527,
+              "p_value": 0.5116020926,
+              "display": "1.28 [0.512]"
             }
           }
         },
@@ -509,36 +509,36 @@
           "appearances": 3,
           "outcomes": {
             "points": {
-              "estimate": 1.140429688,
-              "std_error": 0.8046780952,
-              "conf_low": -0.5329900195,
-              "conf_high": 2.813849395,
-              "p_value": 0.1710764226,
-              "display": "1.14 [0.171]"
+              "estimate": 0.3852092356,
+              "std_error": 0.8188934304,
+              "conf_low": -1.313071795,
+              "conf_high": 2.083490266,
+              "p_value": 0.6426978303,
+              "display": "0.39 [0.643]"
             },
             "goals_scored": {
-              "estimate": 1.469104978,
-              "std_error": 2.151886991,
-              "conf_low": -3.005989001,
-              "conf_high": 5.944198958,
-              "p_value": 0.5022554257,
-              "display": "1.47 [0.502]"
+              "estimate": 1.249046983,
+              "std_error": 1.93784324,
+              "conf_low": -2.769793922,
+              "conf_high": 5.267887888,
+              "p_value": 0.5258798669,
+              "display": "1.25 [0.526]"
             },
             "goals_conceded": {
-              "estimate": 2.556841458,
-              "std_error": 1.294556718,
-              "conf_low": -0.1353366166,
-              "conf_high": 5.249019532,
-              "p_value": 0.06155178781,
-              "display": "2.56 [0.062]"
+              "estimate": 2.96062894,
+              "std_error": 1.192137417,
+              "conf_low": 0.4882872568,
+              "conf_high": 5.432970623,
+              "p_value": 0.02111520865,
+              "display": "2.96 [0.021]"
             },
             "goal_difference": {
-              "estimate": -1.08773648,
-              "std_error": 2.699708707,
-              "conf_low": -6.702088084,
-              "conf_high": 4.526615125,
-              "p_value": 0.6910877072,
-              "display": "-1.09 [0.691]"
+              "estimate": -1.711581957,
+              "std_error": 2.457990598,
+              "conf_low": -6.809142459,
+              "conf_high": 3.385978545,
+              "p_value": 0.4935117847,
+              "display": "-1.71 [0.494]"
             }
           }
         }
@@ -548,8 +548,8 @@
       "has_regression": true,
       "min_appearances": 3,
       "opponent_coverage": {
-        "observed": 10,
-        "total": 37
+        "observed": 11,
+        "total": 38
       },
       "players": [
         {
@@ -557,112 +557,188 @@
           "appearances": 29,
           "outcomes": {
             "points": {
-              "estimate": 0.1582148144,
+              "estimate": 0.08659155423,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "0.158"
+              "display": "0.0866"
             },
             "goals_scored": {
-              "estimate": 0.001813193846,
+              "estimate": 0.2577239055,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "0.00181"
+              "display": "0.258"
             },
             "goals_conceded": {
-              "estimate": -0.6722201396,
+              "estimate": -0.3901531387,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "-0.672"
+              "display": "-0.39"
             },
             "goal_difference": {
-              "estimate": 0.3310045022,
+              "estimate": 1.095763749,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "0.331"
+              "display": " 1.1"
             }
           }
         },
         {
           "player": "Mateus",
-          "appearances": 26,
+          "appearances": 27,
           "outcomes": {
             "points": {
-              "estimate": 0.2180882821,
+              "estimate": 0.3364499732,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "0.218"
+              "display": "0.336"
             },
             "goals_scored": {
-              "estimate": -0.0009786825364,
+              "estimate": -0.1064087705,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "-0.000979"
+              "display": "-0.106"
             },
             "goals_conceded": {
-              "estimate": -0.1867553727,
+              "estimate": -0.1531875065,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "-0.187"
+              "display": "-0.153"
             },
             "goal_difference": {
-              "estimate": -0.08933453725,
+              "estimate": 0.04140553368,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "-0.0893"
+              "display": "0.0414"
             }
           }
         },
         {
           "player": "Torge",
-          "appearances": 25,
+          "appearances": 26,
           "outcomes": {
             "points": {
-              "estimate": -0.1717909612,
+              "estimate": -0.1428072728,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "-0.172"
+              "display": "-0.143"
             },
             "goals_scored": {
-              "estimate": 0.001182518803,
+              "estimate": 0.1283458534,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "0.00118"
+              "display": "0.128"
             },
             "goals_conceded": {
-              "estimate": 0.1680339067,
+              "estimate": 0.04130941128,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "0.168"
+              "display": "0.0413"
             },
             "goal_difference": {
-              "estimate": 0.1129876818,
+              "estimate": 0.1544259387,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "0.113"
+              "display": "0.154"
+            }
+          }
+        },
+        {
+          "player": "Vitto",
+          "appearances": 24,
+          "outcomes": {
+            "points": {
+              "estimate": -0.7241951531,
+              "std_error": null,
+              "conf_low": null,
+              "conf_high": null,
+              "p_value": null,
+              "display": "-0.724"
+            },
+            "goals_scored": {
+              "estimate": -0.4780646717,
+              "std_error": null,
+              "conf_low": null,
+              "conf_high": null,
+              "p_value": null,
+              "display": "-0.478"
+            },
+            "goals_conceded": {
+              "estimate": 0.06970288546,
+              "std_error": null,
+              "conf_low": null,
+              "conf_high": null,
+              "p_value": null,
+              "display": "0.0697"
+            },
+            "goal_difference": {
+              "estimate": -1.260839933,
+              "std_error": null,
+              "conf_low": null,
+              "conf_high": null,
+              "p_value": null,
+              "display": "-1.26"
+            }
+          }
+        },
+        {
+          "player": "Ben",
+          "appearances": 23,
+          "outcomes": {
+            "points": {
+              "estimate": 0.0369023895,
+              "std_error": null,
+              "conf_low": null,
+              "conf_high": null,
+              "p_value": null,
+              "display": "0.0369"
+            },
+            "goals_scored": {
+              "estimate": 0.04708307654,
+              "std_error": null,
+              "conf_low": null,
+              "conf_high": null,
+              "p_value": null,
+              "display": "0.0471"
+            },
+            "goals_conceded": {
+              "estimate": -0.1904098202,
+              "std_error": null,
+              "conf_low": null,
+              "conf_high": null,
+              "p_value": null,
+              "display": "-0.19"
+            },
+            "goal_difference": {
+              "estimate": 0.3691827721,
+              "std_error": null,
+              "conf_low": null,
+              "conf_high": null,
+              "p_value": null,
+              "display": "0.369"
             }
           }
         },
@@ -671,112 +747,74 @@
           "appearances": 23,
           "outcomes": {
             "points": {
-              "estimate": -0.2107359785,
+              "estimate": -0.3045477525,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "-0.211"
+              "display": "-0.305"
             },
             "goals_scored": {
-              "estimate": -0.0003776672089,
+              "estimate": -0.05382008785,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "-0.000378"
+              "display": "-0.0538"
             },
             "goals_conceded": {
-              "estimate": 0.3038722508,
+              "estimate": 0.2808223155,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "0.304"
+              "display": "0.281"
             },
             "goal_difference": {
-              "estimate": -0.1126938403,
+              "estimate": -0.4581455637,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "-0.113"
+              "display": "-0.458"
             }
           }
         },
         {
-          "player": "Vitto",
-          "appearances": 23,
-          "outcomes": {
-            "points": {
-              "estimate": -0.6404182075,
-              "std_error": null,
-              "conf_low": null,
-              "conf_high": null,
-              "p_value": null,
-              "display": "-0.64"
-            },
-            "goals_scored": {
-              "estimate": -0.003558914279,
-              "std_error": null,
-              "conf_low": null,
-              "conf_high": null,
-              "p_value": null,
-              "display": "-0.00356"
-            },
-            "goals_conceded": {
-              "estimate": 0.144068588,
-              "std_error": null,
-              "conf_low": null,
-              "conf_high": null,
-              "p_value": null,
-              "display": "0.144"
-            },
-            "goal_difference": {
-              "estimate": -0.3958718166,
-              "std_error": null,
-              "conf_low": null,
-              "conf_high": null,
-              "p_value": null,
-              "display": "-0.396"
-            }
-          }
-        },
-        {
-          "player": "Ben",
+          "player": "Berghi",
           "appearances": 22,
           "outcomes": {
             "points": {
-              "estimate": 0.01493069993,
+              "estimate": 0.2886783239,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "0.0149"
+              "display": "0.289"
             },
             "goals_scored": {
-              "estimate": 0.0004547440705,
+              "estimate": -0.08691673089,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "0.000455"
+              "display": "-0.0869"
             },
             "goals_conceded": {
-              "estimate": -0.2415264546,
+              "estimate": -0.3141340346,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "-0.242"
+              "display": "-0.314"
             },
             "goal_difference": {
-              "estimate": 0.0865521622,
+              "estimate": 0.04175796757,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "0.0866"
+              "display": "0.0418"
             }
           }
         },
@@ -785,74 +823,36 @@
           "appearances": 22,
           "outcomes": {
             "points": {
-              "estimate": -0.4203504168,
+              "estimate": -0.519211394,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "-0.42"
+              "display": "-0.519"
             },
             "goals_scored": {
-              "estimate": -0.0003454285733,
+              "estimate": -0.07901424574,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "-0.000345"
+              "display": "-0.079"
             },
             "goals_conceded": {
-              "estimate": 0.5656560077,
+              "estimate": 0.5194836695,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "0.566"
+              "display": "0.519"
             },
             "goal_difference": {
-              "estimate": -0.2262738206,
+              "estimate": -0.8307394456,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "-0.226"
-            }
-          }
-        },
-        {
-          "player": "Berghi",
-          "appearances": 21,
-          "outcomes": {
-            "points": {
-              "estimate": 0.2693753132,
-              "std_error": null,
-              "conf_low": null,
-              "conf_high": null,
-              "p_value": null,
-              "display": "0.269"
-            },
-            "goals_scored": {
-              "estimate": -0.0005797837324,
-              "std_error": null,
-              "conf_low": null,
-              "conf_high": null,
-              "p_value": null,
-              "display": "-0.00058"
-            },
-            "goals_conceded": {
-              "estimate": -0.479595937,
-              "std_error": null,
-              "conf_low": null,
-              "conf_high": null,
-              "p_value": null,
-              "display": "-0.48"
-            },
-            "goal_difference": {
-              "estimate": 0.005388940383,
-              "std_error": null,
-              "conf_low": null,
-              "conf_high": null,
-              "p_value": null,
-              "display": "0.00539"
+              "display": "-0.831"
             }
           }
         },
@@ -861,74 +861,74 @@
           "appearances": 18,
           "outcomes": {
             "points": {
-              "estimate": 0.4478335735,
+              "estimate": 0.3817735667,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "0.448"
+              "display": "0.382"
             },
             "goals_scored": {
-              "estimate": -0.0004127198671,
+              "estimate": -0.06143111719,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "-0.000413"
+              "display": "-0.0614"
             },
             "goals_conceded": {
-              "estimate": -1.240858798,
+              "estimate": -0.8252503721,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "-1.24"
+              "display": "-0.825"
             },
             "goal_difference": {
-              "estimate": 0.2088669249,
+              "estimate": 0.6376846414,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "0.209"
+              "display": "0.638"
             }
           }
         },
         {
           "player": "Max",
-          "appearances": 17,
+          "appearances": 18,
           "outcomes": {
             "points": {
-              "estimate": -0.1884747721,
+              "estimate": -0.1386114447,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "-0.188"
+              "display": "-0.139"
             },
             "goals_scored": {
-              "estimate": -0.00064162825,
+              "estimate": -0.06556496594,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "-0.000642"
+              "display": "-0.0656"
             },
             "goals_conceded": {
-              "estimate": 0.1232254224,
+              "estimate": 0.108778896,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "0.123"
+              "display": "0.109"
             },
             "goal_difference": {
-              "estimate": -0.1620682817,
+              "estimate": -0.1825977791,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "-0.162"
+              "display": "-0.183"
             }
           }
         },
@@ -937,74 +937,74 @@
           "appearances": 16,
           "outcomes": {
             "points": {
-              "estimate": 0.223787106,
+              "estimate": 0.2326034765,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "0.224"
+              "display": "0.233"
             },
             "goals_scored": {
-              "estimate": 9.317836269e-05,
+              "estimate": 0.03376606656,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "9.32e-05"
+              "display": "0.0338"
             },
             "goals_conceded": {
-              "estimate": -0.4575187281,
+              "estimate": -0.2888391786,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "-0.458"
+              "display": "-0.289"
             },
             "goal_difference": {
-              "estimate": 0.1096549162,
+              "estimate": 0.370776361,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "0.11"
+              "display": "0.371"
             }
           }
         },
         {
           "player": "Luca",
-          "appearances": 15,
+          "appearances": 16,
           "outcomes": {
             "points": {
-              "estimate": 0.5642180765,
+              "estimate": 0.8177932492,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "0.564"
+              "display": "0.818"
             },
             "goals_scored": {
-              "estimate": 0.0008896128075,
+              "estimate": 0.161336711,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "0.00089"
+              "display": "0.161"
             },
             "goals_conceded": {
-              "estimate": -0.7071952094,
+              "estimate": -0.6817300831,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "-0.707"
+              "display": "-0.682"
             },
             "goal_difference": {
-              "estimate": 0.3168827974,
+              "estimate": 1.23677815,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "0.317"
+              "display": "1.24"
             }
           }
         },
@@ -1013,36 +1013,36 @@
           "appearances": 6,
           "outcomes": {
             "points": {
-              "estimate": 0.5180904892,
+              "estimate": 0.5614101116,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "0.518"
+              "display": "0.561"
             },
             "goals_scored": {
-              "estimate": 0.001223373425,
+              "estimate": 0.1763232791,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "0.00122"
+              "display": "0.176"
             },
             "goals_conceded": {
-              "estimate": -0.3345159014,
+              "estimate": -0.1641511473,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "-0.335"
+              "display": "-0.164"
             },
             "goal_difference": {
-              "estimate": 0.1622489228,
+              "estimate": 0.6580223015,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "0.162"
+              "display": "0.658"
             }
           }
         },
@@ -1051,36 +1051,36 @@
           "appearances": 3,
           "outcomes": {
             "points": {
-              "estimate": -0.03684884791,
+              "estimate": -0.1189707354,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "-0.0368"
+              "display": "-0.119"
             },
             "goals_scored": {
-              "estimate": -0.000668392445,
+              "estimate": -0.07714178807,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "-0.000668"
+              "display": "-0.0771"
             },
             "goals_conceded": {
-              "estimate": 0.8394835016,
+              "estimate": 0.69866869,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "0.839"
+              "display": "0.699"
             },
             "goal_difference": {
-              "estimate": -0.2269629046,
+              "estimate": -0.7619876598,
               "std_error": null,
               "conf_low": null,
               "conf_high": null,
               "p_value": null,
-              "display": "-0.227"
+              "display": "-0.762"
             }
           }
         }
@@ -1088,6 +1088,16 @@
     }
   },
   "matches": [
+    {
+      "date": "2026-12-02",
+      "season_id": "s3",
+      "opponent": "Ball FC",
+      "result": "3-1",
+      "goals_for": 3,
+      "goals_against": 1,
+      "goal_difference": 2,
+      "points": 3
+    },
     {
       "date": "2026-11-18",
       "season_id": "s3",
@@ -2014,41 +2024,96 @@
       "rolling_goals_conceded": 3.2,
       "rolling_goal_difference": 0,
       "rolling_squad_size": 7.6
+    },
+    {
+      "date": "2026-12-02",
+      "opponent": "Ball FC",
+      "result": "3-1",
+      "points": 3,
+      "goals_scored": 3,
+      "goals_conceded": 1,
+      "goal_difference": 2,
+      "squad_size": 7,
+      "rolling_points": 1.4,
+      "rolling_goals_scored": 3.2,
+      "rolling_goals_conceded": 2.8,
+      "rolling_goal_difference": 0.4,
+      "rolling_squad_size": 7.6
     }
   ],
   "match_details": [
+    {
+      "date": "2026-12-02",
+      "lineup": [
+        {
+          "player": "Mateus",
+          "season_appearances": 27,
+          "attendance_rate": 0.7105263158
+        },
+        {
+          "player": "Torge",
+          "season_appearances": 26,
+          "attendance_rate": 0.6842105263
+        },
+        {
+          "player": "Vitto",
+          "season_appearances": 24,
+          "attendance_rate": 0.6315789474
+        },
+        {
+          "player": "Ben",
+          "season_appearances": 23,
+          "attendance_rate": 0.6052631579
+        },
+        {
+          "player": "Berghi",
+          "season_appearances": 22,
+          "attendance_rate": 0.5789473684
+        },
+        {
+          "player": "Max",
+          "season_appearances": 18,
+          "attendance_rate": 0.4736842105
+        },
+        {
+          "player": "Luca",
+          "season_appearances": 16,
+          "attendance_rate": 0.4210526316
+        }
+      ]
+    },
     {
       "date": "2026-11-18",
       "lineup": [
         {
           "player": "Boris",
           "season_appearances": 29,
-          "attendance_rate": 0.7837837838
+          "attendance_rate": 0.7631578947
         },
         {
           "player": "Torge",
-          "season_appearances": 25,
-          "attendance_rate": 0.6756756757
+          "season_appearances": 26,
+          "attendance_rate": 0.6842105263
+        },
+        {
+          "player": "Ben",
+          "season_appearances": 23,
+          "attendance_rate": 0.6052631579
         },
         {
           "player": "Daniel",
           "season_appearances": 23,
-          "attendance_rate": 0.6216216216
-        },
-        {
-          "player": "Ben",
-          "season_appearances": 22,
-          "attendance_rate": 0.5945945946
+          "attendance_rate": 0.6052631579
         },
         {
           "player": "Berghi",
-          "season_appearances": 21,
-          "attendance_rate": 0.5675675676
+          "season_appearances": 22,
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Emiliano",
           "season_appearances": 16,
-          "attendance_rate": 0.4324324324
+          "attendance_rate": 0.4210526316
         }
       ]
     },
@@ -2058,37 +2123,37 @@
         {
           "player": "Boris",
           "season_appearances": 29,
-          "attendance_rate": 0.7837837838
+          "attendance_rate": 0.7631578947
         },
         {
           "player": "Torge",
-          "season_appearances": 25,
-          "attendance_rate": 0.6756756757
+          "season_appearances": 26,
+          "attendance_rate": 0.6842105263
+        },
+        {
+          "player": "Ben",
+          "season_appearances": 23,
+          "attendance_rate": 0.6052631579
         },
         {
           "player": "Daniel",
           "season_appearances": 23,
-          "attendance_rate": 0.6216216216
+          "attendance_rate": 0.6052631579
         },
         {
-          "player": "Ben",
+          "player": "Berghi",
           "season_appearances": 22,
-          "attendance_rate": 0.5945945946
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Pietro",
           "season_appearances": 22,
-          "attendance_rate": 0.5945945946
-        },
-        {
-          "player": "Berghi",
-          "season_appearances": 21,
-          "attendance_rate": 0.5675675676
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Elia",
           "season_appearances": 18,
-          "attendance_rate": 0.4864864865
+          "attendance_rate": 0.4736842105
         }
       ]
     },
@@ -2097,48 +2162,48 @@
       "lineup": [
         {
           "player": "Mateus",
-          "season_appearances": 26,
-          "attendance_rate": 0.7027027027
+          "season_appearances": 27,
+          "attendance_rate": 0.7105263158
         },
         {
           "player": "Torge",
-          "season_appearances": 25,
-          "attendance_rate": 0.6756756757
+          "season_appearances": 26,
+          "attendance_rate": 0.6842105263
+        },
+        {
+          "player": "Vitto",
+          "season_appearances": 24,
+          "attendance_rate": 0.6315789474
         },
         {
           "player": "Daniel",
           "season_appearances": 23,
-          "attendance_rate": 0.6216216216
+          "attendance_rate": 0.6052631579
         },
         {
-          "player": "Vitto",
-          "season_appearances": 23,
-          "attendance_rate": 0.6216216216
+          "player": "Berghi",
+          "season_appearances": 22,
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Pietro",
           "season_appearances": 22,
-          "attendance_rate": 0.5945945946
-        },
-        {
-          "player": "Berghi",
-          "season_appearances": 21,
-          "attendance_rate": 0.5675675676
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Elia",
           "season_appearances": 18,
-          "attendance_rate": 0.4864864865
+          "attendance_rate": 0.4736842105
         },
         {
           "player": "Emiliano",
           "season_appearances": 16,
-          "attendance_rate": 0.4324324324
+          "attendance_rate": 0.4210526316
         },
         {
           "player": "Luca",
-          "season_appearances": 15,
-          "attendance_rate": 0.4054054054
+          "season_appearances": 16,
+          "attendance_rate": 0.4210526316
         }
       ]
     },
@@ -2148,47 +2213,47 @@
         {
           "player": "Boris",
           "season_appearances": 29,
-          "attendance_rate": 0.7837837838
+          "attendance_rate": 0.7631578947
         },
         {
           "player": "Torge",
-          "season_appearances": 25,
-          "attendance_rate": 0.6756756757
+          "season_appearances": 26,
+          "attendance_rate": 0.6842105263
         },
         {
           "player": "Vitto",
-          "season_appearances": 23,
-          "attendance_rate": 0.6216216216
+          "season_appearances": 24,
+          "attendance_rate": 0.6315789474
         },
         {
           "player": "Ben",
+          "season_appearances": 23,
+          "attendance_rate": 0.6052631579
+        },
+        {
+          "player": "Berghi",
           "season_appearances": 22,
-          "attendance_rate": 0.5945945946
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Pietro",
           "season_appearances": 22,
-          "attendance_rate": 0.5945945946
-        },
-        {
-          "player": "Berghi",
-          "season_appearances": 21,
-          "attendance_rate": 0.5675675676
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Elia",
           "season_appearances": 18,
-          "attendance_rate": 0.4864864865
+          "attendance_rate": 0.4736842105
         },
         {
           "player": "Emiliano",
           "season_appearances": 16,
-          "attendance_rate": 0.4324324324
+          "attendance_rate": 0.4210526316
         },
         {
           "player": "Luca",
-          "season_appearances": 15,
-          "attendance_rate": 0.4054054054
+          "season_appearances": 16,
+          "attendance_rate": 0.4210526316
         }
       ]
     },
@@ -2198,37 +2263,37 @@
         {
           "player": "Boris",
           "season_appearances": 29,
-          "attendance_rate": 0.7837837838
+          "attendance_rate": 0.7631578947
         },
         {
           "player": "Mateus",
-          "season_appearances": 26,
-          "attendance_rate": 0.7027027027
+          "season_appearances": 27,
+          "attendance_rate": 0.7105263158
         },
         {
           "player": "Torge",
-          "season_appearances": 25,
-          "attendance_rate": 0.6756756757
+          "season_appearances": 26,
+          "attendance_rate": 0.6842105263
         },
         {
           "player": "Ben",
+          "season_appearances": 23,
+          "attendance_rate": 0.6052631579
+        },
+        {
+          "player": "Berghi",
           "season_appearances": 22,
-          "attendance_rate": 0.5945945946
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Pietro",
           "season_appearances": 22,
-          "attendance_rate": 0.5945945946
-        },
-        {
-          "player": "Berghi",
-          "season_appearances": 21,
-          "attendance_rate": 0.5675675676
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Emiliano",
           "season_appearances": 16,
-          "attendance_rate": 0.4324324324
+          "attendance_rate": 0.4210526316
         }
       ]
     },
@@ -2238,42 +2303,42 @@
         {
           "player": "Boris",
           "season_appearances": 29,
-          "attendance_rate": 0.7837837838
+          "attendance_rate": 0.7631578947
         },
         {
           "player": "Mateus",
-          "season_appearances": 26,
-          "attendance_rate": 0.7027027027
+          "season_appearances": 27,
+          "attendance_rate": 0.7105263158
         },
         {
           "player": "Torge",
-          "season_appearances": 25,
-          "attendance_rate": 0.6756756757
+          "season_appearances": 26,
+          "attendance_rate": 0.6842105263
         },
         {
           "player": "Daniel",
           "season_appearances": 23,
-          "attendance_rate": 0.6216216216
+          "attendance_rate": 0.6052631579
         },
         {
           "player": "Berghi",
-          "season_appearances": 21,
-          "attendance_rate": 0.5675675676
+          "season_appearances": 22,
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Elia",
           "season_appearances": 18,
-          "attendance_rate": 0.4864864865
+          "attendance_rate": 0.4736842105
         },
         {
           "player": "Emiliano",
           "season_appearances": 16,
-          "attendance_rate": 0.4324324324
+          "attendance_rate": 0.4210526316
         },
         {
           "player": "Luca",
-          "season_appearances": 15,
-          "attendance_rate": 0.4054054054
+          "season_appearances": 16,
+          "attendance_rate": 0.4210526316
         }
       ]
     },
@@ -2283,42 +2348,42 @@
         {
           "player": "Boris",
           "season_appearances": 29,
-          "attendance_rate": 0.7837837838
+          "attendance_rate": 0.7631578947
         },
         {
           "player": "Torge",
-          "season_appearances": 25,
-          "attendance_rate": 0.6756756757
+          "season_appearances": 26,
+          "attendance_rate": 0.6842105263
+        },
+        {
+          "player": "Vitto",
+          "season_appearances": 24,
+          "attendance_rate": 0.6315789474
         },
         {
           "player": "Daniel",
           "season_appearances": 23,
-          "attendance_rate": 0.6216216216
-        },
-        {
-          "player": "Vitto",
-          "season_appearances": 23,
-          "attendance_rate": 0.6216216216
+          "attendance_rate": 0.6052631579
         },
         {
           "player": "Berghi",
-          "season_appearances": 21,
-          "attendance_rate": 0.5675675676
+          "season_appearances": 22,
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Max",
-          "season_appearances": 17,
-          "attendance_rate": 0.4594594595
+          "season_appearances": 18,
+          "attendance_rate": 0.4736842105
         },
         {
           "player": "Emiliano",
           "season_appearances": 16,
-          "attendance_rate": 0.4324324324
+          "attendance_rate": 0.4210526316
         },
         {
           "player": "Luca",
-          "season_appearances": 15,
-          "attendance_rate": 0.4054054054
+          "season_appearances": 16,
+          "attendance_rate": 0.4210526316
         }
       ]
     },
@@ -2328,37 +2393,37 @@
         {
           "player": "Boris",
           "season_appearances": 29,
-          "attendance_rate": 0.7837837838
+          "attendance_rate": 0.7631578947
         },
         {
           "player": "Torge",
-          "season_appearances": 25,
-          "attendance_rate": 0.6756756757
+          "season_appearances": 26,
+          "attendance_rate": 0.6842105263
         },
         {
           "player": "Daniel",
           "season_appearances": 23,
-          "attendance_rate": 0.6216216216
+          "attendance_rate": 0.6052631579
+        },
+        {
+          "player": "Berghi",
+          "season_appearances": 22,
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Pietro",
           "season_appearances": 22,
-          "attendance_rate": 0.5945945946
-        },
-        {
-          "player": "Berghi",
-          "season_appearances": 21,
-          "attendance_rate": 0.5675675676
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Elia",
           "season_appearances": 18,
-          "attendance_rate": 0.4864864865
+          "attendance_rate": 0.4736842105
         },
         {
           "player": "Luca",
-          "season_appearances": 15,
-          "attendance_rate": 0.4054054054
+          "season_appearances": 16,
+          "attendance_rate": 0.4210526316
         }
       ]
     },
@@ -2368,37 +2433,37 @@
         {
           "player": "Boris",
           "season_appearances": 29,
-          "attendance_rate": 0.7837837838
+          "attendance_rate": 0.7631578947
         },
         {
           "player": "Mateus",
-          "season_appearances": 26,
-          "attendance_rate": 0.7027027027
+          "season_appearances": 27,
+          "attendance_rate": 0.7105263158
+        },
+        {
+          "player": "Vitto",
+          "season_appearances": 24,
+          "attendance_rate": 0.6315789474
         },
         {
           "player": "Daniel",
           "season_appearances": 23,
-          "attendance_rate": 0.6216216216
-        },
-        {
-          "player": "Vitto",
-          "season_appearances": 23,
-          "attendance_rate": 0.6216216216
+          "attendance_rate": 0.6052631579
         },
         {
           "player": "Berghi",
-          "season_appearances": 21,
-          "attendance_rate": 0.5675675676
+          "season_appearances": 22,
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Max",
-          "season_appearances": 17,
-          "attendance_rate": 0.4594594595
+          "season_appearances": 18,
+          "attendance_rate": 0.4736842105
         },
         {
           "player": "Dadde",
           "season_appearances": 6,
-          "attendance_rate": 0.1621621622
+          "attendance_rate": 0.1578947368
         }
       ]
     },
@@ -2408,47 +2473,47 @@
         {
           "player": "Boris",
           "season_appearances": 29,
-          "attendance_rate": 0.7837837838
+          "attendance_rate": 0.7631578947
         },
         {
           "player": "Mateus",
-          "season_appearances": 26,
-          "attendance_rate": 0.7027027027
+          "season_appearances": 27,
+          "attendance_rate": 0.7105263158
+        },
+        {
+          "player": "Vitto",
+          "season_appearances": 24,
+          "attendance_rate": 0.6315789474
+        },
+        {
+          "player": "Ben",
+          "season_appearances": 23,
+          "attendance_rate": 0.6052631579
         },
         {
           "player": "Daniel",
           "season_appearances": 23,
-          "attendance_rate": 0.6216216216
-        },
-        {
-          "player": "Vitto",
-          "season_appearances": 23,
-          "attendance_rate": 0.6216216216
-        },
-        {
-          "player": "Ben",
-          "season_appearances": 22,
-          "attendance_rate": 0.5945945946
+          "attendance_rate": 0.6052631579
         },
         {
           "player": "Berghi",
-          "season_appearances": 21,
-          "attendance_rate": 0.5675675676
+          "season_appearances": 22,
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Elia",
           "season_appearances": 18,
-          "attendance_rate": 0.4864864865
+          "attendance_rate": 0.4736842105
         },
         {
           "player": "Max",
-          "season_appearances": 17,
-          "attendance_rate": 0.4594594595
+          "season_appearances": 18,
+          "attendance_rate": 0.4736842105
         },
         {
           "player": "Jasper",
           "season_appearances": 3,
-          "attendance_rate": 0.08108108108
+          "attendance_rate": 0.07894736842
         }
       ]
     },
@@ -2458,32 +2523,32 @@
         {
           "player": "Boris",
           "season_appearances": 29,
-          "attendance_rate": 0.7837837838
+          "attendance_rate": 0.7631578947
         },
         {
           "player": "Mateus",
-          "season_appearances": 26,
-          "attendance_rate": 0.7027027027
+          "season_appearances": 27,
+          "attendance_rate": 0.7105263158
         },
         {
           "player": "Torge",
-          "season_appearances": 25,
-          "attendance_rate": 0.6756756757
+          "season_appearances": 26,
+          "attendance_rate": 0.6842105263
         },
         {
           "player": "Ben",
-          "season_appearances": 22,
-          "attendance_rate": 0.5945945946
+          "season_appearances": 23,
+          "attendance_rate": 0.6052631579
         },
         {
           "player": "Pietro",
           "season_appearances": 22,
-          "attendance_rate": 0.5945945946
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Dadde",
           "season_appearances": 6,
-          "attendance_rate": 0.1621621622
+          "attendance_rate": 0.1578947368
         }
       ]
     },
@@ -2493,32 +2558,32 @@
         {
           "player": "Boris",
           "season_appearances": 29,
-          "attendance_rate": 0.7837837838
+          "attendance_rate": 0.7631578947
         },
         {
           "player": "Mateus",
-          "season_appearances": 26,
-          "attendance_rate": 0.7027027027
+          "season_appearances": 27,
+          "attendance_rate": 0.7105263158
         },
         {
           "player": "Torge",
-          "season_appearances": 25,
-          "attendance_rate": 0.6756756757
+          "season_appearances": 26,
+          "attendance_rate": 0.6842105263
         },
         {
           "player": "Daniel",
           "season_appearances": 23,
-          "attendance_rate": 0.6216216216
+          "attendance_rate": 0.6052631579
         },
         {
           "player": "Pietro",
           "season_appearances": 22,
-          "attendance_rate": 0.5945945946
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Dadde",
           "season_appearances": 6,
-          "attendance_rate": 0.1621621622
+          "attendance_rate": 0.1578947368
         }
       ]
     },
@@ -2527,43 +2592,43 @@
       "lineup": [
         {
           "player": "Mateus",
-          "season_appearances": 26,
-          "attendance_rate": 0.7027027027
+          "season_appearances": 27,
+          "attendance_rate": 0.7105263158
         },
         {
           "player": "Torge",
-          "season_appearances": 25,
-          "attendance_rate": 0.6756756757
+          "season_appearances": 26,
+          "attendance_rate": 0.6842105263
         },
         {
           "player": "Daniel",
           "season_appearances": 23,
-          "attendance_rate": 0.6216216216
+          "attendance_rate": 0.6052631579
         },
         {
           "player": "Pietro",
           "season_appearances": 22,
-          "attendance_rate": 0.5945945946
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Elia",
           "season_appearances": 18,
-          "attendance_rate": 0.4864864865
+          "attendance_rate": 0.4736842105
         },
         {
           "player": "Max",
-          "season_appearances": 17,
-          "attendance_rate": 0.4594594595
+          "season_appearances": 18,
+          "attendance_rate": 0.4736842105
         },
         {
           "player": "Luca",
-          "season_appearances": 15,
-          "attendance_rate": 0.4054054054
+          "season_appearances": 16,
+          "attendance_rate": 0.4210526316
         },
         {
           "player": "Dadde",
           "season_appearances": 6,
-          "attendance_rate": 0.1621621622
+          "attendance_rate": 0.1578947368
         }
       ]
     },
@@ -2572,33 +2637,33 @@
       "lineup": [
         {
           "player": "Ben",
-          "season_appearances": 22,
-          "attendance_rate": 0.5945945946
+          "season_appearances": 23,
+          "attendance_rate": 0.6052631579
         },
         {
           "player": "Pietro",
           "season_appearances": 22,
-          "attendance_rate": 0.5945945946
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Elia",
           "season_appearances": 18,
-          "attendance_rate": 0.4864864865
+          "attendance_rate": 0.4736842105
         },
         {
           "player": "Max",
-          "season_appearances": 17,
-          "attendance_rate": 0.4594594595
+          "season_appearances": 18,
+          "attendance_rate": 0.4736842105
         },
         {
           "player": "Luca",
-          "season_appearances": 15,
-          "attendance_rate": 0.4054054054
+          "season_appearances": 16,
+          "attendance_rate": 0.4210526316
         },
         {
           "player": "Dadde",
           "season_appearances": 6,
-          "attendance_rate": 0.1621621622
+          "attendance_rate": 0.1578947368
         }
       ]
     },
@@ -2606,39 +2671,39 @@
       "date": "2026-07-22",
       "lineup": [
         {
-          "player": "Daniel",
-          "season_appearances": 23,
-          "attendance_rate": 0.6216216216
+          "player": "Vitto",
+          "season_appearances": 24,
+          "attendance_rate": 0.6315789474
         },
         {
-          "player": "Vitto",
+          "player": "Daniel",
           "season_appearances": 23,
-          "attendance_rate": 0.6216216216
+          "attendance_rate": 0.6052631579
         },
         {
           "player": "Pietro",
           "season_appearances": 22,
-          "attendance_rate": 0.5945945946
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Elia",
           "season_appearances": 18,
-          "attendance_rate": 0.4864864865
+          "attendance_rate": 0.4736842105
         },
         {
           "player": "Max",
-          "season_appearances": 17,
-          "attendance_rate": 0.4594594595
+          "season_appearances": 18,
+          "attendance_rate": 0.4736842105
         },
         {
           "player": "Luca",
-          "season_appearances": 15,
-          "attendance_rate": 0.4054054054
+          "season_appearances": 16,
+          "attendance_rate": 0.4210526316
         },
         {
           "player": "Dadde",
           "season_appearances": 6,
-          "attendance_rate": 0.1621621622
+          "attendance_rate": 0.1578947368
         }
       ]
     },
@@ -2647,38 +2712,38 @@
       "lineup": [
         {
           "player": "Mateus",
-          "season_appearances": 26,
-          "attendance_rate": 0.7027027027
+          "season_appearances": 27,
+          "attendance_rate": 0.7105263158
+        },
+        {
+          "player": "Vitto",
+          "season_appearances": 24,
+          "attendance_rate": 0.6315789474
+        },
+        {
+          "player": "Ben",
+          "season_appearances": 23,
+          "attendance_rate": 0.6052631579
         },
         {
           "player": "Daniel",
           "season_appearances": 23,
-          "attendance_rate": 0.6216216216
-        },
-        {
-          "player": "Vitto",
-          "season_appearances": 23,
-          "attendance_rate": 0.6216216216
-        },
-        {
-          "player": "Ben",
-          "season_appearances": 22,
-          "attendance_rate": 0.5945945946
+          "attendance_rate": 0.6052631579
         },
         {
           "player": "Pietro",
           "season_appearances": 22,
-          "attendance_rate": 0.5945945946
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Max",
-          "season_appearances": 17,
-          "attendance_rate": 0.4594594595
+          "season_appearances": 18,
+          "attendance_rate": 0.4736842105
         },
         {
           "player": "Jasper",
           "season_appearances": 3,
-          "attendance_rate": 0.08108108108
+          "attendance_rate": 0.07894736842
         }
       ]
     },
@@ -2687,38 +2752,38 @@
       "lineup": [
         {
           "player": "Mateus",
-          "season_appearances": 26,
-          "attendance_rate": 0.7027027027
+          "season_appearances": 27,
+          "attendance_rate": 0.7105263158
         },
         {
           "player": "Torge",
-          "season_appearances": 25,
-          "attendance_rate": 0.6756756757
+          "season_appearances": 26,
+          "attendance_rate": 0.6842105263
         },
         {
           "player": "Vitto",
-          "season_appearances": 23,
-          "attendance_rate": 0.6216216216
+          "season_appearances": 24,
+          "attendance_rate": 0.6315789474
         },
         {
           "player": "Pietro",
           "season_appearances": 22,
-          "attendance_rate": 0.5945945946
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Elia",
           "season_appearances": 18,
-          "attendance_rate": 0.4864864865
+          "attendance_rate": 0.4736842105
         },
         {
           "player": "Luca",
-          "season_appearances": 15,
-          "attendance_rate": 0.4054054054
+          "season_appearances": 16,
+          "attendance_rate": 0.4210526316
         },
         {
           "player": "Jasper",
           "season_appearances": 3,
-          "attendance_rate": 0.08108108108
+          "attendance_rate": 0.07894736842
         }
       ]
     },
@@ -2728,37 +2793,37 @@
         {
           "player": "Boris",
           "season_appearances": 29,
-          "attendance_rate": 0.7837837838
+          "attendance_rate": 0.7631578947
         },
         {
           "player": "Mateus",
-          "season_appearances": 26,
-          "attendance_rate": 0.7027027027
+          "season_appearances": 27,
+          "attendance_rate": 0.7105263158
         },
         {
           "player": "Torge",
-          "season_appearances": 25,
-          "attendance_rate": 0.6756756757
+          "season_appearances": 26,
+          "attendance_rate": 0.6842105263
+        },
+        {
+          "player": "Vitto",
+          "season_appearances": 24,
+          "attendance_rate": 0.6315789474
         },
         {
           "player": "Daniel",
           "season_appearances": 23,
-          "attendance_rate": 0.6216216216
-        },
-        {
-          "player": "Vitto",
-          "season_appearances": 23,
-          "attendance_rate": 0.6216216216
+          "attendance_rate": 0.6052631579
         },
         {
           "player": "Pietro",
           "season_appearances": 22,
-          "attendance_rate": 0.5945945946
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Elia",
           "season_appearances": 18,
-          "attendance_rate": 0.4864864865
+          "attendance_rate": 0.4736842105
         }
       ]
     },
@@ -2768,32 +2833,32 @@
         {
           "player": "Boris",
           "season_appearances": 29,
-          "attendance_rate": 0.7837837838
+          "attendance_rate": 0.7631578947
         },
         {
           "player": "Mateus",
-          "season_appearances": 26,
-          "attendance_rate": 0.7027027027
+          "season_appearances": 27,
+          "attendance_rate": 0.7105263158
+        },
+        {
+          "player": "Vitto",
+          "season_appearances": 24,
+          "attendance_rate": 0.6315789474
         },
         {
           "player": "Daniel",
           "season_appearances": 23,
-          "attendance_rate": 0.6216216216
-        },
-        {
-          "player": "Vitto",
-          "season_appearances": 23,
-          "attendance_rate": 0.6216216216
+          "attendance_rate": 0.6052631579
         },
         {
           "player": "Elia",
           "season_appearances": 18,
-          "attendance_rate": 0.4864864865
+          "attendance_rate": 0.4736842105
         },
         {
           "player": "Luca",
-          "season_appearances": 15,
-          "attendance_rate": 0.4054054054
+          "season_appearances": 16,
+          "attendance_rate": 0.4210526316
         }
       ]
     },
@@ -2803,37 +2868,37 @@
         {
           "player": "Boris",
           "season_appearances": 29,
-          "attendance_rate": 0.7837837838
+          "attendance_rate": 0.7631578947
         },
         {
           "player": "Mateus",
-          "season_appearances": 26,
-          "attendance_rate": 0.7027027027
+          "season_appearances": 27,
+          "attendance_rate": 0.7105263158
         },
         {
           "player": "Torge",
-          "season_appearances": 25,
-          "attendance_rate": 0.6756756757
+          "season_appearances": 26,
+          "attendance_rate": 0.6842105263
         },
         {
           "player": "Vitto",
-          "season_appearances": 23,
-          "attendance_rate": 0.6216216216
+          "season_appearances": 24,
+          "attendance_rate": 0.6315789474
         },
         {
           "player": "Pietro",
           "season_appearances": 22,
-          "attendance_rate": 0.5945945946
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Elia",
           "season_appearances": 18,
-          "attendance_rate": 0.4864864865
+          "attendance_rate": 0.4736842105
         },
         {
           "player": "Luca",
-          "season_appearances": 15,
-          "attendance_rate": 0.4054054054
+          "season_appearances": 16,
+          "attendance_rate": 0.4210526316
         }
       ]
     },
@@ -2843,32 +2908,32 @@
         {
           "player": "Boris",
           "season_appearances": 29,
-          "attendance_rate": 0.7837837838
+          "attendance_rate": 0.7631578947
         },
         {
           "player": "Torge",
-          "season_appearances": 25,
-          "attendance_rate": 0.6756756757
+          "season_appearances": 26,
+          "attendance_rate": 0.6842105263
+        },
+        {
+          "player": "Vitto",
+          "season_appearances": 24,
+          "attendance_rate": 0.6315789474
         },
         {
           "player": "Daniel",
           "season_appearances": 23,
-          "attendance_rate": 0.6216216216
-        },
-        {
-          "player": "Vitto",
-          "season_appearances": 23,
-          "attendance_rate": 0.6216216216
+          "attendance_rate": 0.6052631579
         },
         {
           "player": "Emiliano",
           "season_appearances": 16,
-          "attendance_rate": 0.4324324324
+          "attendance_rate": 0.4210526316
         },
         {
           "player": "Luca",
-          "season_appearances": 15,
-          "attendance_rate": 0.4054054054
+          "season_appearances": 16,
+          "attendance_rate": 0.4210526316
         }
       ]
     },
@@ -2877,43 +2942,43 @@
       "lineup": [
         {
           "player": "Mateus",
-          "season_appearances": 26,
-          "attendance_rate": 0.7027027027
+          "season_appearances": 27,
+          "attendance_rate": 0.7105263158
         },
         {
           "player": "Torge",
-          "season_appearances": 25,
-          "attendance_rate": 0.6756756757
+          "season_appearances": 26,
+          "attendance_rate": 0.6842105263
+        },
+        {
+          "player": "Vitto",
+          "season_appearances": 24,
+          "attendance_rate": 0.6315789474
+        },
+        {
+          "player": "Ben",
+          "season_appearances": 23,
+          "attendance_rate": 0.6052631579
         },
         {
           "player": "Daniel",
           "season_appearances": 23,
-          "attendance_rate": 0.6216216216
-        },
-        {
-          "player": "Vitto",
-          "season_appearances": 23,
-          "attendance_rate": 0.6216216216
-        },
-        {
-          "player": "Ben",
-          "season_appearances": 22,
-          "attendance_rate": 0.5945945946
+          "attendance_rate": 0.6052631579
         },
         {
           "player": "Berghi",
-          "season_appearances": 21,
-          "attendance_rate": 0.5675675676
+          "season_appearances": 22,
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Elia",
           "season_appearances": 18,
-          "attendance_rate": 0.4864864865
+          "attendance_rate": 0.4736842105
         },
         {
           "player": "Luca",
-          "season_appearances": 15,
-          "attendance_rate": 0.4054054054
+          "season_appearances": 16,
+          "attendance_rate": 0.4210526316
         }
       ]
     },
@@ -2923,32 +2988,32 @@
         {
           "player": "Boris",
           "season_appearances": 29,
-          "attendance_rate": 0.7837837838
+          "attendance_rate": 0.7631578947
         },
         {
           "player": "Torge",
-          "season_appearances": 25,
-          "attendance_rate": 0.6756756757
+          "season_appearances": 26,
+          "attendance_rate": 0.6842105263
         },
         {
           "player": "Vitto",
-          "season_appearances": 23,
-          "attendance_rate": 0.6216216216
+          "season_appearances": 24,
+          "attendance_rate": 0.6315789474
         },
         {
           "player": "Ben",
-          "season_appearances": 22,
-          "attendance_rate": 0.5945945946
+          "season_appearances": 23,
+          "attendance_rate": 0.6052631579
         },
         {
           "player": "Pietro",
           "season_appearances": 22,
-          "attendance_rate": 0.5945945946
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Elia",
           "season_appearances": 18,
-          "attendance_rate": 0.4864864865
+          "attendance_rate": 0.4736842105
         }
       ]
     },
@@ -2958,37 +3023,37 @@
         {
           "player": "Boris",
           "season_appearances": 29,
-          "attendance_rate": 0.7837837838
+          "attendance_rate": 0.7631578947
         },
         {
           "player": "Torge",
-          "season_appearances": 25,
-          "attendance_rate": 0.6756756757
+          "season_appearances": 26,
+          "attendance_rate": 0.6842105263
+        },
+        {
+          "player": "Ben",
+          "season_appearances": 23,
+          "attendance_rate": 0.6052631579
         },
         {
           "player": "Daniel",
           "season_appearances": 23,
-          "attendance_rate": 0.6216216216
-        },
-        {
-          "player": "Ben",
-          "season_appearances": 22,
-          "attendance_rate": 0.5945945946
+          "attendance_rate": 0.6052631579
         },
         {
           "player": "Pietro",
           "season_appearances": 22,
-          "attendance_rate": 0.5945945946
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Elia",
           "season_appearances": 18,
-          "attendance_rate": 0.4864864865
+          "attendance_rate": 0.4736842105
         },
         {
           "player": "Luca",
-          "season_appearances": 15,
-          "attendance_rate": 0.4054054054
+          "season_appearances": 16,
+          "attendance_rate": 0.4210526316
         }
       ]
     },
@@ -2998,52 +3063,52 @@
         {
           "player": "Boris",
           "season_appearances": 29,
-          "attendance_rate": 0.7837837838
+          "attendance_rate": 0.7631578947
         },
         {
           "player": "Mateus",
-          "season_appearances": 26,
-          "attendance_rate": 0.7027027027
+          "season_appearances": 27,
+          "attendance_rate": 0.7105263158
         },
         {
           "player": "Torge",
-          "season_appearances": 25,
-          "attendance_rate": 0.6756756757
+          "season_appearances": 26,
+          "attendance_rate": 0.6842105263
+        },
+        {
+          "player": "Vitto",
+          "season_appearances": 24,
+          "attendance_rate": 0.6315789474
+        },
+        {
+          "player": "Ben",
+          "season_appearances": 23,
+          "attendance_rate": 0.6052631579
         },
         {
           "player": "Daniel",
           "season_appearances": 23,
-          "attendance_rate": 0.6216216216
+          "attendance_rate": 0.6052631579
         },
         {
-          "player": "Vitto",
-          "season_appearances": 23,
-          "attendance_rate": 0.6216216216
-        },
-        {
-          "player": "Ben",
+          "player": "Berghi",
           "season_appearances": 22,
-          "attendance_rate": 0.5945945946
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Pietro",
           "season_appearances": 22,
-          "attendance_rate": 0.5945945946
-        },
-        {
-          "player": "Berghi",
-          "season_appearances": 21,
-          "attendance_rate": 0.5675675676
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Max",
-          "season_appearances": 17,
-          "attendance_rate": 0.4594594595
+          "season_appearances": 18,
+          "attendance_rate": 0.4736842105
         },
         {
           "player": "Emiliano",
           "season_appearances": 16,
-          "attendance_rate": 0.4324324324
+          "attendance_rate": 0.4210526316
         }
       ]
     },
@@ -3053,42 +3118,42 @@
         {
           "player": "Boris",
           "season_appearances": 29,
-          "attendance_rate": 0.7837837838
+          "attendance_rate": 0.7631578947
         },
         {
           "player": "Mateus",
-          "season_appearances": 26,
-          "attendance_rate": 0.7027027027
+          "season_appearances": 27,
+          "attendance_rate": 0.7105263158
+        },
+        {
+          "player": "Vitto",
+          "season_appearances": 24,
+          "attendance_rate": 0.6315789474
+        },
+        {
+          "player": "Ben",
+          "season_appearances": 23,
+          "attendance_rate": 0.6052631579
         },
         {
           "player": "Daniel",
           "season_appearances": 23,
-          "attendance_rate": 0.6216216216
-        },
-        {
-          "player": "Vitto",
-          "season_appearances": 23,
-          "attendance_rate": 0.6216216216
-        },
-        {
-          "player": "Ben",
-          "season_appearances": 22,
-          "attendance_rate": 0.5945945946
+          "attendance_rate": 0.6052631579
         },
         {
           "player": "Pietro",
           "season_appearances": 22,
-          "attendance_rate": 0.5945945946
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Elia",
           "season_appearances": 18,
-          "attendance_rate": 0.4864864865
+          "attendance_rate": 0.4736842105
         },
         {
           "player": "Emiliano",
           "season_appearances": 16,
-          "attendance_rate": 0.4324324324
+          "attendance_rate": 0.4210526316
         }
       ]
     },
@@ -3098,42 +3163,42 @@
         {
           "player": "Boris",
           "season_appearances": 29,
-          "attendance_rate": 0.7837837838
+          "attendance_rate": 0.7631578947
         },
         {
           "player": "Mateus",
-          "season_appearances": 26,
-          "attendance_rate": 0.7027027027
+          "season_appearances": 27,
+          "attendance_rate": 0.7105263158
         },
         {
           "player": "Torge",
-          "season_appearances": 25,
-          "attendance_rate": 0.6756756757
+          "season_appearances": 26,
+          "attendance_rate": 0.6842105263
         },
         {
           "player": "Vitto",
-          "season_appearances": 23,
-          "attendance_rate": 0.6216216216
+          "season_appearances": 24,
+          "attendance_rate": 0.6315789474
         },
         {
           "player": "Ben",
-          "season_appearances": 22,
-          "attendance_rate": 0.5945945946
+          "season_appearances": 23,
+          "attendance_rate": 0.6052631579
         },
         {
           "player": "Berghi",
-          "season_appearances": 21,
-          "attendance_rate": 0.5675675676
+          "season_appearances": 22,
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Elia",
           "season_appearances": 18,
-          "attendance_rate": 0.4864864865
+          "attendance_rate": 0.4736842105
         },
         {
           "player": "Luca",
-          "season_appearances": 15,
-          "attendance_rate": 0.4054054054
+          "season_appearances": 16,
+          "attendance_rate": 0.4210526316
         }
       ]
     },
@@ -3142,33 +3207,33 @@
       "lineup": [
         {
           "player": "Mateus",
-          "season_appearances": 26,
-          "attendance_rate": 0.7027027027
+          "season_appearances": 27,
+          "attendance_rate": 0.7105263158
         },
         {
           "player": "Vitto",
-          "season_appearances": 23,
-          "attendance_rate": 0.6216216216
+          "season_appearances": 24,
+          "attendance_rate": 0.6315789474
         },
         {
           "player": "Ben",
+          "season_appearances": 23,
+          "attendance_rate": 0.6052631579
+        },
+        {
+          "player": "Berghi",
           "season_appearances": 22,
-          "attendance_rate": 0.5945945946
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Pietro",
           "season_appearances": 22,
-          "attendance_rate": 0.5945945946
-        },
-        {
-          "player": "Berghi",
-          "season_appearances": 21,
-          "attendance_rate": 0.5675675676
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Max",
-          "season_appearances": 17,
-          "attendance_rate": 0.4594594595
+          "season_appearances": 18,
+          "attendance_rate": 0.4736842105
         }
       ]
     },
@@ -3178,37 +3243,37 @@
         {
           "player": "Boris",
           "season_appearances": 29,
-          "attendance_rate": 0.7837837838
+          "attendance_rate": 0.7631578947
         },
         {
           "player": "Mateus",
-          "season_appearances": 26,
-          "attendance_rate": 0.7027027027
+          "season_appearances": 27,
+          "attendance_rate": 0.7105263158
         },
         {
           "player": "Torge",
-          "season_appearances": 25,
-          "attendance_rate": 0.6756756757
+          "season_appearances": 26,
+          "attendance_rate": 0.6842105263
         },
         {
           "player": "Vitto",
-          "season_appearances": 23,
-          "attendance_rate": 0.6216216216
+          "season_appearances": 24,
+          "attendance_rate": 0.6315789474
         },
         {
           "player": "Berghi",
-          "season_appearances": 21,
-          "attendance_rate": 0.5675675676
+          "season_appearances": 22,
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Max",
-          "season_appearances": 17,
-          "attendance_rate": 0.4594594595
+          "season_appearances": 18,
+          "attendance_rate": 0.4736842105
         },
         {
           "player": "Emiliano",
           "season_appearances": 16,
-          "attendance_rate": 0.4324324324
+          "attendance_rate": 0.4210526316
         }
       ]
     },
@@ -3218,37 +3283,37 @@
         {
           "player": "Boris",
           "season_appearances": 29,
-          "attendance_rate": 0.7837837838
+          "attendance_rate": 0.7631578947
         },
         {
           "player": "Torge",
-          "season_appearances": 25,
-          "attendance_rate": 0.6756756757
+          "season_appearances": 26,
+          "attendance_rate": 0.6842105263
+        },
+        {
+          "player": "Ben",
+          "season_appearances": 23,
+          "attendance_rate": 0.6052631579
         },
         {
           "player": "Daniel",
           "season_appearances": 23,
-          "attendance_rate": 0.6216216216
-        },
-        {
-          "player": "Ben",
-          "season_appearances": 22,
-          "attendance_rate": 0.5945945946
+          "attendance_rate": 0.6052631579
         },
         {
           "player": "Berghi",
-          "season_appearances": 21,
-          "attendance_rate": 0.5675675676
+          "season_appearances": 22,
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Max",
-          "season_appearances": 17,
-          "attendance_rate": 0.4594594595
+          "season_appearances": 18,
+          "attendance_rate": 0.4736842105
         },
         {
           "player": "Emiliano",
           "season_appearances": 16,
-          "attendance_rate": 0.4324324324
+          "attendance_rate": 0.4210526316
         }
       ]
     },
@@ -3258,42 +3323,42 @@
         {
           "player": "Boris",
           "season_appearances": 29,
-          "attendance_rate": 0.7837837838
+          "attendance_rate": 0.7631578947
         },
         {
           "player": "Mateus",
-          "season_appearances": 26,
-          "attendance_rate": 0.7027027027
+          "season_appearances": 27,
+          "attendance_rate": 0.7105263158
+        },
+        {
+          "player": "Ben",
+          "season_appearances": 23,
+          "attendance_rate": 0.6052631579
         },
         {
           "player": "Daniel",
           "season_appearances": 23,
-          "attendance_rate": 0.6216216216
+          "attendance_rate": 0.6052631579
         },
         {
-          "player": "Ben",
+          "player": "Berghi",
           "season_appearances": 22,
-          "attendance_rate": 0.5945945946
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Pietro",
           "season_appearances": 22,
-          "attendance_rate": 0.5945945946
-        },
-        {
-          "player": "Berghi",
-          "season_appearances": 21,
-          "attendance_rate": 0.5675675676
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Max",
-          "season_appearances": 17,
-          "attendance_rate": 0.4594594595
+          "season_appearances": 18,
+          "attendance_rate": 0.4736842105
         },
         {
           "player": "Emiliano",
           "season_appearances": 16,
-          "attendance_rate": 0.4324324324
+          "attendance_rate": 0.4210526316
         }
       ]
     },
@@ -3303,37 +3368,37 @@
         {
           "player": "Boris",
           "season_appearances": 29,
-          "attendance_rate": 0.7837837838
+          "attendance_rate": 0.7631578947
         },
         {
           "player": "Mateus",
-          "season_appearances": 26,
-          "attendance_rate": 0.7027027027
+          "season_appearances": 27,
+          "attendance_rate": 0.7105263158
         },
         {
           "player": "Torge",
-          "season_appearances": 25,
-          "attendance_rate": 0.6756756757
+          "season_appearances": 26,
+          "attendance_rate": 0.6842105263
         },
         {
           "player": "Daniel",
           "season_appearances": 23,
-          "attendance_rate": 0.6216216216
+          "attendance_rate": 0.6052631579
+        },
+        {
+          "player": "Berghi",
+          "season_appearances": 22,
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Pietro",
           "season_appearances": 22,
-          "attendance_rate": 0.5945945946
-        },
-        {
-          "player": "Berghi",
-          "season_appearances": 21,
-          "attendance_rate": 0.5675675676
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Max",
-          "season_appearances": 17,
-          "attendance_rate": 0.4594594595
+          "season_appearances": 18,
+          "attendance_rate": 0.4736842105
         }
       ]
     },
@@ -3343,37 +3408,37 @@
         {
           "player": "Boris",
           "season_appearances": 29,
-          "attendance_rate": 0.7837837838
+          "attendance_rate": 0.7631578947
         },
         {
           "player": "Mateus",
-          "season_appearances": 26,
-          "attendance_rate": 0.7027027027
+          "season_appearances": 27,
+          "attendance_rate": 0.7105263158
         },
         {
           "player": "Torge",
-          "season_appearances": 25,
-          "attendance_rate": 0.6756756757
+          "season_appearances": 26,
+          "attendance_rate": 0.6842105263
         },
         {
           "player": "Vitto",
-          "season_appearances": 23,
-          "attendance_rate": 0.6216216216
+          "season_appearances": 24,
+          "attendance_rate": 0.6315789474
         },
         {
           "player": "Ben",
-          "season_appearances": 22,
-          "attendance_rate": 0.5945945946
+          "season_appearances": 23,
+          "attendance_rate": 0.6052631579
         },
         {
           "player": "Berghi",
-          "season_appearances": 21,
-          "attendance_rate": 0.5675675676
+          "season_appearances": 22,
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Emiliano",
           "season_appearances": 16,
-          "attendance_rate": 0.4324324324
+          "attendance_rate": 0.4210526316
         }
       ]
     },
@@ -3383,32 +3448,32 @@
         {
           "player": "Boris",
           "season_appearances": 29,
-          "attendance_rate": 0.7837837838
+          "attendance_rate": 0.7631578947
         },
         {
           "player": "Mateus",
-          "season_appearances": 26,
-          "attendance_rate": 0.7027027027
+          "season_appearances": 27,
+          "attendance_rate": 0.7105263158
         },
         {
           "player": "Vitto",
-          "season_appearances": 23,
-          "attendance_rate": 0.6216216216
+          "season_appearances": 24,
+          "attendance_rate": 0.6315789474
         },
         {
           "player": "Ben",
-          "season_appearances": 22,
-          "attendance_rate": 0.5945945946
+          "season_appearances": 23,
+          "attendance_rate": 0.6052631579
         },
         {
           "player": "Max",
-          "season_appearances": 17,
-          "attendance_rate": 0.4594594595
+          "season_appearances": 18,
+          "attendance_rate": 0.4736842105
         },
         {
           "player": "Emiliano",
           "season_appearances": 16,
-          "attendance_rate": 0.4324324324
+          "attendance_rate": 0.4210526316
         }
       ]
     },
@@ -3418,37 +3483,37 @@
         {
           "player": "Boris",
           "season_appearances": 29,
-          "attendance_rate": 0.7837837838
+          "attendance_rate": 0.7631578947
         },
         {
           "player": "Mateus",
-          "season_appearances": 26,
-          "attendance_rate": 0.7027027027
+          "season_appearances": 27,
+          "attendance_rate": 0.7105263158
         },
         {
           "player": "Torge",
-          "season_appearances": 25,
-          "attendance_rate": 0.6756756757
+          "season_appearances": 26,
+          "attendance_rate": 0.6842105263
         },
         {
           "player": "Ben",
+          "season_appearances": 23,
+          "attendance_rate": 0.6052631579
+        },
+        {
+          "player": "Berghi",
           "season_appearances": 22,
-          "attendance_rate": 0.5945945946
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Pietro",
           "season_appearances": 22,
-          "attendance_rate": 0.5945945946
-        },
-        {
-          "player": "Berghi",
-          "season_appearances": 21,
-          "attendance_rate": 0.5675675676
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Max",
-          "season_appearances": 17,
-          "attendance_rate": 0.4594594595
+          "season_appearances": 18,
+          "attendance_rate": 0.4736842105
         }
       ]
     },
@@ -3458,37 +3523,37 @@
         {
           "player": "Boris",
           "season_appearances": 29,
-          "attendance_rate": 0.7837837838
+          "attendance_rate": 0.7631578947
         },
         {
           "player": "Mateus",
-          "season_appearances": 26,
-          "attendance_rate": 0.7027027027
+          "season_appearances": 27,
+          "attendance_rate": 0.7105263158
         },
         {
           "player": "Vitto",
-          "season_appearances": 23,
-          "attendance_rate": 0.6216216216
+          "season_appearances": 24,
+          "attendance_rate": 0.6315789474
         },
         {
           "player": "Ben",
-          "season_appearances": 22,
-          "attendance_rate": 0.5945945946
+          "season_appearances": 23,
+          "attendance_rate": 0.6052631579
         },
         {
           "player": "Max",
-          "season_appearances": 17,
-          "attendance_rate": 0.4594594595
+          "season_appearances": 18,
+          "attendance_rate": 0.4736842105
         },
         {
           "player": "Emiliano",
           "season_appearances": 16,
-          "attendance_rate": 0.4324324324
+          "attendance_rate": 0.4210526316
         },
         {
           "player": "Anton",
           "season_appearances": 1,
-          "attendance_rate": 0.02702702703
+          "attendance_rate": 0.02631578947
         }
       ]
     },
@@ -3498,42 +3563,42 @@
         {
           "player": "Boris",
           "season_appearances": 29,
-          "attendance_rate": 0.7837837838
+          "attendance_rate": 0.7631578947
         },
         {
           "player": "Mateus",
-          "season_appearances": 26,
-          "attendance_rate": 0.7027027027
+          "season_appearances": 27,
+          "attendance_rate": 0.7105263158
+        },
+        {
+          "player": "Vitto",
+          "season_appearances": 24,
+          "attendance_rate": 0.6315789474
+        },
+        {
+          "player": "Ben",
+          "season_appearances": 23,
+          "attendance_rate": 0.6052631579
         },
         {
           "player": "Daniel",
           "season_appearances": 23,
-          "attendance_rate": 0.6216216216
-        },
-        {
-          "player": "Vitto",
-          "season_appearances": 23,
-          "attendance_rate": 0.6216216216
-        },
-        {
-          "player": "Ben",
-          "season_appearances": 22,
-          "attendance_rate": 0.5945945946
+          "attendance_rate": 0.6052631579
         },
         {
           "player": "Berghi",
-          "season_appearances": 21,
-          "attendance_rate": 0.5675675676
+          "season_appearances": 22,
+          "attendance_rate": 0.5789473684
         },
         {
           "player": "Max",
-          "season_appearances": 17,
-          "attendance_rate": 0.4594594595
+          "season_appearances": 18,
+          "attendance_rate": 0.4736842105
         },
         {
           "player": "Emiliano",
           "season_appearances": 16,
-          "attendance_rate": 0.4324324324
+          "attendance_rate": 0.4210526316
         }
       ]
     }
@@ -3544,7 +3609,7 @@
         "player": "Daniel",
         "appearances": 8,
         "goals": 7,
-        "mom": 1,
+        "mom": 2,
         "goals_per_appearance": 0.875,
         "goals_per_appearance_display": "0.88"
       },
@@ -3558,35 +3623,35 @@
       },
       {
         "player": "Mateus",
-        "appearances": 5,
-        "goals": 4,
+        "appearances": 6,
+        "goals": 5,
         "mom": 0,
-        "goals_per_appearance": 0.8,
-        "goals_per_appearance_display": "0.8"
+        "goals_per_appearance": 0.8333333333,
+        "goals_per_appearance_display": "0.83"
       },
       {
         "player": "Torge",
-        "appearances": 8,
+        "appearances": 9,
         "goals": 3,
         "mom": 0,
-        "goals_per_appearance": 0.375,
-        "goals_per_appearance_display": "0.38"
+        "goals_per_appearance": 0.3333333333,
+        "goals_per_appearance_display": "0.33"
       },
       {
         "player": "Luca",
-        "appearances": 5,
+        "appearances": 6,
         "goals": 2,
         "mom": 3,
-        "goals_per_appearance": 0.4,
-        "goals_per_appearance_display": "0.4"
+        "goals_per_appearance": 0.3333333333,
+        "goals_per_appearance_display": "0.33"
       },
       {
         "player": "Vitto",
-        "appearances": 5,
+        "appearances": 6,
         "goals": 2,
         "mom": 1,
-        "goals_per_appearance": 0.4,
-        "goals_per_appearance_display": "0.4"
+        "goals_per_appearance": 0.3333333333,
+        "goals_per_appearance_display": "0.33"
       },
       {
         "player": "Akash",
@@ -3637,8 +3702,16 @@
         "goals_per_appearance_display": "0.17"
       },
       {
+        "player": "Max",
+        "appearances": 4,
+        "goals": 1,
+        "mom": 0,
+        "goals_per_appearance": 0.25,
+        "goals_per_appearance_display": "0.25"
+      },
+      {
         "player": "Ben",
-        "appearances": 5,
+        "appearances": 6,
         "goals": 0,
         "mom": 0,
         "goals_per_appearance": 0,
@@ -3646,15 +3719,7 @@
       },
       {
         "player": "Berghi",
-        "appearances": 10,
-        "goals": 0,
-        "mom": 0,
-        "goals_per_appearance": 0,
-        "goals_per_appearance_display": "0"
-      },
-      {
-        "player": "Max",
-        "appearances": 3,
+        "appearances": 11,
         "goals": 0,
         "mom": 0,
         "goals_per_appearance": 0,
@@ -3670,9 +3735,9 @@
       }
     ],
     "coverage": {
-      "observed": 10,
-      "total": 37,
-      "dates": ["2026-11-18", "2026-11-11", "2026-11-04", "2026-10-28", "2026-10-21", "2026-10-14", "2026-10-07", "2026-09-30", "2026-09-16", "2026-09-09"]
+      "observed": 11,
+      "total": 38,
+      "dates": ["2026-12-02", "2026-11-18", "2026-11-11", "2026-11-04", "2026-10-28", "2026-10-21", "2026-10-14", "2026-10-07", "2026-09-30", "2026-09-16", "2026-09-09"]
     }
   },
   "opponent_record": [
@@ -3690,13 +3755,13 @@
     },
     {
       "opponent": "Ball FC",
-      "played": 1,
-      "won": 1,
+      "played": 2,
+      "won": 2,
       "drawn": 0,
       "lost": 0,
-      "goals_for": 3,
-      "goals_against": 0,
-      "goal_difference": 3,
+      "goals_for": 6,
+      "goals_against": 1,
+      "goal_difference": 5,
       "points_per_match": 3,
       "points_per_match_display": "3"
     },
@@ -3776,105 +3841,105 @@
   "attendance_list": [
     {
       "player": "Boris",
-      "attendance_rate": 0.7837837838,
+      "attendance_rate": 0.7631578947,
       "avg_points": 1.9,
       "avg_goals_scored": 4.76,
       "avg_goals_conceded": 3
     },
     {
       "player": "Mateus",
-      "attendance_rate": 0.7027027027,
-      "avg_points": 2.04,
-      "avg_goals_scored": 4.5,
-      "avg_goals_conceded": 3.31
+      "attendance_rate": 0.7105263158,
+      "avg_points": 2.07,
+      "avg_goals_scored": 4.44,
+      "avg_goals_conceded": 3.22
     },
     {
       "player": "Torge",
-      "attendance_rate": 0.6756756757,
-      "avg_points": 1.88,
-      "avg_goals_scored": 4.64,
-      "avg_goals_conceded": 3.12
+      "attendance_rate": 0.6842105263,
+      "avg_points": 1.92,
+      "avg_goals_scored": 4.58,
+      "avg_goals_conceded": 3.04
+    },
+    {
+      "player": "Vitto",
+      "attendance_rate": 0.6315789474,
+      "avg_points": 1.67,
+      "avg_goals_scored": 3.71,
+      "avg_goals_conceded": 3.21
+    },
+    {
+      "player": "Ben",
+      "attendance_rate": 0.6052631579,
+      "avg_points": 1.87,
+      "avg_goals_scored": 4.57,
+      "avg_goals_conceded": 3.17
     },
     {
       "player": "Daniel",
-      "attendance_rate": 0.6216216216,
+      "attendance_rate": 0.6052631579,
       "avg_points": 1.87,
       "avg_goals_scored": 4.35,
       "avg_goals_conceded": 3.22
     },
     {
-      "player": "Vitto",
-      "attendance_rate": 0.6216216216,
-      "avg_points": 1.61,
-      "avg_goals_scored": 3.74,
-      "avg_goals_conceded": 3.3
-    },
-    {
-      "player": "Ben",
-      "attendance_rate": 0.5945945946,
-      "avg_points": 1.82,
-      "avg_goals_scored": 4.64,
-      "avg_goals_conceded": 3.27
+      "player": "Berghi",
+      "attendance_rate": 0.5789473684,
+      "avg_points": 1.86,
+      "avg_goals_scored": 3.95,
+      "avg_goals_conceded": 2.77
     },
     {
       "player": "Pietro",
-      "attendance_rate": 0.5945945946,
+      "attendance_rate": 0.5789473684,
       "avg_points": 1.73,
       "avg_goals_scored": 4.45,
       "avg_goals_conceded": 3.64
     },
     {
-      "player": "Berghi",
-      "attendance_rate": 0.5675675676,
-      "avg_points": 1.81,
-      "avg_goals_scored": 4,
-      "avg_goals_conceded": 2.86
-    },
-    {
       "player": "Elia",
-      "attendance_rate": 0.4864864865,
+      "attendance_rate": 0.4736842105,
       "avg_points": 2.06,
       "avg_goals_scored": 4.17,
       "avg_goals_conceded": 2.56
     },
     {
       "player": "Max",
-      "attendance_rate": 0.4594594595,
-      "avg_points": 1.76,
-      "avg_goals_scored": 4.47,
-      "avg_goals_conceded": 3.71
+      "attendance_rate": 0.4736842105,
+      "avg_points": 1.83,
+      "avg_goals_scored": 4.39,
+      "avg_goals_conceded": 3.56
     },
     {
       "player": "Emiliano",
-      "attendance_rate": 0.4324324324,
+      "attendance_rate": 0.4210526316,
       "avg_points": 1.81,
       "avg_goals_scored": 4.31,
       "avg_goals_conceded": 2.88
     },
     {
       "player": "Luca",
-      "attendance_rate": 0.4054054054,
-      "avg_points": 2.27,
-      "avg_goals_scored": 4.6,
-      "avg_goals_conceded": 2.53
+      "attendance_rate": 0.4210526316,
+      "avg_points": 2.31,
+      "avg_goals_scored": 4.5,
+      "avg_goals_conceded": 2.44
     },
     {
       "player": "Dadde",
-      "attendance_rate": 0.1621621622,
+      "attendance_rate": 0.1578947368,
       "avg_points": 3,
       "avg_goals_scored": 6,
       "avg_goals_conceded": 3.17
     },
     {
       "player": "Jasper",
-      "attendance_rate": 0.08108108108,
+      "attendance_rate": 0.07894736842,
       "avg_points": 1,
       "avg_goals_scored": 3,
       "avg_goals_conceded": 5.67
     },
     {
       "player": "Anton",
-      "attendance_rate": 0.02702702703,
+      "attendance_rate": 0.02631578947,
       "avg_points": 0,
       "avg_goals_scored": 3,
       "avg_goals_conceded": 4
@@ -3883,9 +3948,9 @@
   "profiles": [
     {
       "player": "Anton",
-      "matches": 37,
+      "matches": 38,
       "appearances": 1,
-      "attendance_rate": 0.02702702703,
+      "attendance_rate": 0.02631578947,
       "turnout_display": "3%",
       "last_appearance": "2026-02-11",
       "present": {
@@ -3899,20 +3964,20 @@
         "points_per_match_display": "0"
       },
       "absent": {
-        "played": 36,
-        "won": 23,
+        "played": 37,
+        "won": 24,
         "drawn": 2,
         "lost": 11,
-        "goals_for": 164,
-        "goals_against": 115,
-        "points_per_match": 1.972222222,
-        "points_per_match_display": "1.97"
+        "goals_for": 167,
+        "goals_against": 116,
+        "points_per_match": 2,
+        "points_per_match_display": "2"
       },
-      "differential": -1.972222222,
-      "differential_display": "1.97",
+      "differential": -2,
+      "differential_display": "2.00",
       "goals": 0,
       "mom": 0,
-      "covered": 10,
+      "covered": 11,
       "timeline": [
         {
           "date": "2026-02-04",
@@ -4098,25 +4163,30 @@
           "date": "2026-11-18",
           "points": 3,
           "played": false
+        },
+        {
+          "date": "2026-12-02",
+          "points": 3,
+          "played": false
         }
       ]
     },
     {
       "player": "Ben",
-      "matches": 37,
-      "appearances": 22,
-      "attendance_rate": 0.5945945946,
-      "turnout_display": "59%",
-      "last_appearance": "2026-11-18",
+      "matches": 38,
+      "appearances": 23,
+      "attendance_rate": 0.6052631579,
+      "turnout_display": "61%",
+      "last_appearance": "2026-12-02",
       "present": {
-        "played": 22,
-        "won": 13,
+        "played": 23,
+        "won": 14,
         "drawn": 1,
         "lost": 8,
-        "goals_for": 102,
-        "goals_against": 72,
-        "points_per_match": 1.818181818,
-        "points_per_match_display": "1.82"
+        "goals_for": 105,
+        "goals_against": 73,
+        "points_per_match": 1.869565217,
+        "points_per_match_display": "1.87"
       },
       "absent": {
         "played": 15,
@@ -4128,11 +4198,11 @@
         "points_per_match": 2.066666667,
         "points_per_match_display": "2.07"
       },
-      "differential": -0.2484848485,
-      "differential_display": "0.25",
+      "differential": -0.1971014493,
+      "differential_display": "0.20",
       "goals": 0,
       "mom": 0,
-      "covered": 10,
+      "covered": 11,
       "timeline": [
         {
           "date": "2026-02-04",
@@ -4318,25 +4388,30 @@
           "date": "2026-11-18",
           "points": 3,
           "played": true
+        },
+        {
+          "date": "2026-12-02",
+          "points": 3,
+          "played": true
         }
       ]
     },
     {
       "player": "Berghi",
-      "matches": 37,
-      "appearances": 21,
-      "attendance_rate": 0.5675675676,
-      "turnout_display": "57%",
-      "last_appearance": "2026-11-18",
+      "matches": 38,
+      "appearances": 22,
+      "attendance_rate": 0.5789473684,
+      "turnout_display": "58%",
+      "last_appearance": "2026-12-02",
       "present": {
-        "played": 21,
-        "won": 12,
+        "played": 22,
+        "won": 13,
         "drawn": 2,
         "lost": 7,
-        "goals_for": 84,
-        "goals_against": 60,
-        "points_per_match": 1.80952381,
-        "points_per_match_display": "1.81"
+        "goals_for": 87,
+        "goals_against": 61,
+        "points_per_match": 1.863636364,
+        "points_per_match_display": "1.86"
       },
       "absent": {
         "played": 16,
@@ -4348,11 +4423,11 @@
         "points_per_match": 2.0625,
         "points_per_match_display": "2.06"
       },
-      "differential": -0.2529761905,
-      "differential_display": "0.25",
+      "differential": -0.1988636364,
+      "differential_display": "0.20",
       "goals": 0,
       "mom": 0,
-      "covered": 10,
+      "covered": 11,
       "timeline": [
         {
           "date": "2026-02-04",
@@ -4538,15 +4613,20 @@
           "date": "2026-11-18",
           "points": 3,
           "played": true
+        },
+        {
+          "date": "2026-12-02",
+          "points": 3,
+          "played": true
         }
       ]
     },
     {
       "player": "Boris",
-      "matches": 37,
+      "matches": 38,
       "appearances": 29,
-      "attendance_rate": 0.7837837838,
-      "turnout_display": "78%",
+      "attendance_rate": 0.7631578947,
+      "turnout_display": "76%",
       "last_appearance": "2026-11-18",
       "present": {
         "played": 29,
@@ -4559,20 +4639,20 @@
         "points_per_match_display": "1.9"
       },
       "absent": {
-        "played": 8,
-        "won": 5,
+        "played": 9,
+        "won": 6,
         "drawn": 1,
         "lost": 2,
-        "goals_for": 29,
-        "goals_against": 32,
-        "points_per_match": 2,
-        "points_per_match_display": "2"
+        "goals_for": 32,
+        "goals_against": 33,
+        "points_per_match": 2.111111111,
+        "points_per_match_display": "2.11"
       },
-      "differential": -0.1034482759,
-      "differential_display": "0.10",
+      "differential": -0.214559387,
+      "differential_display": "0.21",
       "goals": 1,
       "mom": 0,
-      "covered": 10,
+      "covered": 11,
       "timeline": [
         {
           "date": "2026-02-04",
@@ -4758,14 +4838,19 @@
           "date": "2026-11-18",
           "points": 3,
           "played": true
+        },
+        {
+          "date": "2026-12-02",
+          "points": 3,
+          "played": false
         }
       ]
     },
     {
       "player": "Dadde",
-      "matches": 37,
+      "matches": 38,
       "appearances": 6,
-      "attendance_rate": 0.1621621622,
+      "attendance_rate": 0.1578947368,
       "turnout_display": "16%",
       "last_appearance": "2026-09-16",
       "present": {
@@ -4779,20 +4864,20 @@
         "points_per_match_display": "3"
       },
       "absent": {
-        "played": 31,
-        "won": 17,
+        "played": 32,
+        "won": 18,
         "drawn": 2,
         "lost": 12,
-        "goals_for": 131,
-        "goals_against": 100,
-        "points_per_match": 1.709677419,
-        "points_per_match_display": "1.71"
+        "goals_for": 134,
+        "goals_against": 101,
+        "points_per_match": 1.75,
+        "points_per_match_display": "1.75"
       },
-      "differential": 1.290322581,
-      "differential_display": "1.29",
+      "differential": 1.25,
+      "differential_display": "1.25",
       "goals": 1,
       "mom": 0,
-      "covered": 10,
+      "covered": 11,
       "timeline": [
         {
           "date": "2026-02-04",
@@ -4978,15 +5063,20 @@
           "date": "2026-11-18",
           "points": 3,
           "played": false
+        },
+        {
+          "date": "2026-12-02",
+          "points": 3,
+          "played": false
         }
       ]
     },
     {
       "player": "Daniel",
-      "matches": 37,
+      "matches": 38,
       "appearances": 23,
-      "attendance_rate": 0.6216216216,
-      "turnout_display": "62%",
+      "attendance_rate": 0.6052631579,
+      "turnout_display": "61%",
       "last_appearance": "2026-11-18",
       "present": {
         "played": 23,
@@ -4999,20 +5089,20 @@
         "points_per_match_display": "1.87"
       },
       "absent": {
-        "played": 14,
-        "won": 9,
+        "played": 15,
+        "won": 10,
         "drawn": 1,
         "lost": 4,
-        "goals_for": 67,
-        "goals_against": 45,
-        "points_per_match": 2,
-        "points_per_match_display": "2"
+        "goals_for": 70,
+        "goals_against": 46,
+        "points_per_match": 2.066666667,
+        "points_per_match_display": "2.07"
       },
-      "differential": -0.1304347826,
-      "differential_display": "0.13",
+      "differential": -0.1971014493,
+      "differential_display": "0.20",
       "goals": 7,
-      "mom": 1,
-      "covered": 10,
+      "mom": 2,
+      "covered": 11,
       "timeline": [
         {
           "date": "2026-02-04",
@@ -5198,15 +5288,20 @@
           "date": "2026-11-18",
           "points": 3,
           "played": true
+        },
+        {
+          "date": "2026-12-02",
+          "points": 3,
+          "played": false
         }
       ]
     },
     {
       "player": "Elia",
-      "matches": 37,
+      "matches": 38,
       "appearances": 18,
-      "attendance_rate": 0.4864864865,
-      "turnout_display": "49%",
+      "attendance_rate": 0.4736842105,
+      "turnout_display": "47%",
       "last_appearance": "2026-11-11",
       "present": {
         "played": 18,
@@ -5219,20 +5314,20 @@
         "points_per_match_display": "2.06"
       },
       "absent": {
-        "played": 19,
-        "won": 11,
+        "played": 20,
+        "won": 12,
         "drawn": 1,
         "lost": 7,
-        "goals_for": 92,
-        "goals_against": 73,
-        "points_per_match": 1.789473684,
-        "points_per_match_display": "1.79"
+        "goals_for": 95,
+        "goals_against": 74,
+        "points_per_match": 1.85,
+        "points_per_match_display": "1.85"
       },
-      "differential": 0.2660818713,
-      "differential_display": "0.27",
+      "differential": 0.2055555556,
+      "differential_display": "0.21",
       "goals": 1,
       "mom": 0,
-      "covered": 10,
+      "covered": 11,
       "timeline": [
         {
           "date": "2026-02-04",
@@ -5418,15 +5513,20 @@
           "date": "2026-11-18",
           "points": 3,
           "played": false
+        },
+        {
+          "date": "2026-12-02",
+          "points": 3,
+          "played": false
         }
       ]
     },
     {
       "player": "Emiliano",
-      "matches": 37,
+      "matches": 38,
       "appearances": 16,
-      "attendance_rate": 0.4324324324,
-      "turnout_display": "43%",
+      "attendance_rate": 0.4210526316,
+      "turnout_display": "42%",
       "last_appearance": "2026-11-18",
       "present": {
         "played": 16,
@@ -5439,20 +5539,20 @@
         "points_per_match_display": "1.81"
       },
       "absent": {
-        "played": 21,
-        "won": 14,
+        "played": 22,
+        "won": 15,
         "drawn": 0,
         "lost": 7,
-        "goals_for": 98,
-        "goals_against": 73,
-        "points_per_match": 2,
-        "points_per_match_display": "2"
+        "goals_for": 101,
+        "goals_against": 74,
+        "points_per_match": 2.045454545,
+        "points_per_match_display": "2.05"
       },
-      "differential": -0.1875,
-      "differential_display": "0.19",
+      "differential": -0.2329545455,
+      "differential_display": "0.23",
       "goals": 5,
       "mom": 1,
-      "covered": 10,
+      "covered": 11,
       "timeline": [
         {
           "date": "2026-02-04",
@@ -5638,14 +5738,19 @@
           "date": "2026-11-18",
           "points": 3,
           "played": true
+        },
+        {
+          "date": "2026-12-02",
+          "points": 3,
+          "played": false
         }
       ]
     },
     {
       "player": "Jasper",
-      "matches": 37,
+      "matches": 38,
       "appearances": 3,
-      "attendance_rate": 0.08108108108,
+      "attendance_rate": 0.07894736842,
       "turnout_display": "8%",
       "last_appearance": "2026-09-09",
       "present": {
@@ -5659,20 +5764,20 @@
         "points_per_match_display": "1"
       },
       "absent": {
-        "played": 34,
-        "won": 22,
+        "played": 35,
+        "won": 23,
         "drawn": 2,
         "lost": 10,
-        "goals_for": 158,
-        "goals_against": 102,
-        "points_per_match": 2,
-        "points_per_match_display": "2"
+        "goals_for": 161,
+        "goals_against": 103,
+        "points_per_match": 2.028571429,
+        "points_per_match_display": "2.03"
       },
-      "differential": -1,
-      "differential_display": "1.00",
+      "differential": -1.028571429,
+      "differential_display": "1.03",
       "goals": 1,
       "mom": 1,
-      "covered": 10,
+      "covered": 11,
       "timeline": [
         {
           "date": "2026-02-04",
@@ -5858,25 +5963,30 @@
           "date": "2026-11-18",
           "points": 3,
           "played": false
+        },
+        {
+          "date": "2026-12-02",
+          "points": 3,
+          "played": false
         }
       ]
     },
     {
       "player": "Luca",
-      "matches": 37,
-      "appearances": 15,
-      "attendance_rate": 0.4054054054,
-      "turnout_display": "41%",
-      "last_appearance": "2026-11-04",
+      "matches": 38,
+      "appearances": 16,
+      "attendance_rate": 0.4210526316,
+      "turnout_display": "42%",
+      "last_appearance": "2026-12-02",
       "present": {
-        "played": 15,
-        "won": 11,
+        "played": 16,
+        "won": 12,
         "drawn": 1,
         "lost": 3,
-        "goals_for": 69,
-        "goals_against": 38,
-        "points_per_match": 2.266666667,
-        "points_per_match_display": "2.27"
+        "goals_for": 72,
+        "goals_against": 39,
+        "points_per_match": 2.3125,
+        "points_per_match_display": "2.31"
       },
       "absent": {
         "played": 22,
@@ -5888,11 +5998,11 @@
         "points_per_match": 1.681818182,
         "points_per_match_display": "1.68"
       },
-      "differential": 0.5848484848,
-      "differential_display": "0.58",
+      "differential": 0.6306818182,
+      "differential_display": "0.63",
       "goals": 2,
       "mom": 3,
-      "covered": 10,
+      "covered": 11,
       "timeline": [
         {
           "date": "2026-02-04",
@@ -6078,25 +6188,30 @@
           "date": "2026-11-18",
           "points": 3,
           "played": false
+        },
+        {
+          "date": "2026-12-02",
+          "points": 3,
+          "played": true
         }
       ]
     },
     {
       "player": "Mateus",
-      "matches": 37,
-      "appearances": 26,
-      "attendance_rate": 0.7027027027,
-      "turnout_display": "70%",
-      "last_appearance": "2026-11-04",
+      "matches": 38,
+      "appearances": 27,
+      "attendance_rate": 0.7105263158,
+      "turnout_display": "71%",
+      "last_appearance": "2026-12-02",
       "present": {
-        "played": 26,
-        "won": 17,
+        "played": 27,
+        "won": 18,
         "drawn": 2,
         "lost": 7,
-        "goals_for": 117,
-        "goals_against": 86,
-        "points_per_match": 2.038461538,
-        "points_per_match_display": "2.04"
+        "goals_for": 120,
+        "goals_against": 87,
+        "points_per_match": 2.074074074,
+        "points_per_match_display": "2.07"
       },
       "absent": {
         "played": 11,
@@ -6108,11 +6223,11 @@
         "points_per_match": 1.636363636,
         "points_per_match_display": "1.64"
       },
-      "differential": 0.4020979021,
-      "differential_display": "0.40",
-      "goals": 4,
+      "differential": 0.4377104377,
+      "differential_display": "0.44",
+      "goals": 5,
       "mom": 0,
-      "covered": 10,
+      "covered": 11,
       "timeline": [
         {
           "date": "2026-02-04",
@@ -6298,25 +6413,30 @@
           "date": "2026-11-18",
           "points": 3,
           "played": false
+        },
+        {
+          "date": "2026-12-02",
+          "points": 3,
+          "played": true
         }
       ]
     },
     {
       "player": "Max",
-      "matches": 37,
-      "appearances": 17,
-      "attendance_rate": 0.4594594595,
-      "turnout_display": "46%",
-      "last_appearance": "2026-10-07",
+      "matches": 38,
+      "appearances": 18,
+      "attendance_rate": 0.4736842105,
+      "turnout_display": "47%",
+      "last_appearance": "2026-12-02",
       "present": {
-        "played": 17,
-        "won": 10,
+        "played": 18,
+        "won": 11,
         "drawn": 0,
         "lost": 7,
-        "goals_for": 76,
-        "goals_against": 63,
-        "points_per_match": 1.764705882,
-        "points_per_match_display": "1.76"
+        "goals_for": 79,
+        "goals_against": 64,
+        "points_per_match": 1.833333333,
+        "points_per_match_display": "1.83"
       },
       "absent": {
         "played": 20,
@@ -6328,11 +6448,11 @@
         "points_per_match": 2.05,
         "points_per_match_display": "2.05"
       },
-      "differential": -0.2852941176,
-      "differential_display": "0.29",
-      "goals": 0,
+      "differential": -0.2166666667,
+      "differential_display": "0.22",
+      "goals": 1,
       "mom": 0,
-      "covered": 10,
+      "covered": 11,
       "timeline": [
         {
           "date": "2026-02-04",
@@ -6518,15 +6638,20 @@
           "date": "2026-11-18",
           "points": 3,
           "played": false
+        },
+        {
+          "date": "2026-12-02",
+          "points": 3,
+          "played": true
         }
       ]
     },
     {
       "player": "Pietro",
-      "matches": 37,
+      "matches": 38,
       "appearances": 22,
-      "attendance_rate": 0.5945945946,
-      "turnout_display": "59%",
+      "attendance_rate": 0.5789473684,
+      "turnout_display": "58%",
       "last_appearance": "2026-11-11",
       "present": {
         "played": 22,
@@ -6539,20 +6664,20 @@
         "points_per_match_display": "1.73"
       },
       "absent": {
-        "played": 15,
-        "won": 11,
+        "played": 16,
+        "won": 12,
         "drawn": 0,
         "lost": 4,
-        "goals_for": 69,
-        "goals_against": 39,
-        "points_per_match": 2.2,
-        "points_per_match_display": "2.2"
+        "goals_for": 72,
+        "goals_against": 40,
+        "points_per_match": 2.25,
+        "points_per_match_display": "2.25"
       },
-      "differential": -0.4727272727,
-      "differential_display": "0.47",
+      "differential": -0.5227272727,
+      "differential_display": "0.52",
       "goals": 0,
       "mom": 0,
-      "covered": 10,
+      "covered": 11,
       "timeline": [
         {
           "date": "2026-02-04",
@@ -6738,25 +6863,30 @@
           "date": "2026-11-18",
           "points": 3,
           "played": false
+        },
+        {
+          "date": "2026-12-02",
+          "points": 3,
+          "played": false
         }
       ]
     },
     {
       "player": "Torge",
-      "matches": 37,
-      "appearances": 25,
-      "attendance_rate": 0.6756756757,
+      "matches": 38,
+      "appearances": 26,
+      "attendance_rate": 0.6842105263,
       "turnout_display": "68%",
-      "last_appearance": "2026-11-18",
+      "last_appearance": "2026-12-02",
       "present": {
-        "played": 25,
-        "won": 15,
+        "played": 26,
+        "won": 16,
         "drawn": 2,
         "lost": 8,
-        "goals_for": 116,
-        "goals_against": 78,
-        "points_per_match": 1.88,
-        "points_per_match_display": "1.88"
+        "goals_for": 119,
+        "goals_against": 79,
+        "points_per_match": 1.923076923,
+        "points_per_match_display": "1.92"
       },
       "absent": {
         "played": 12,
@@ -6768,11 +6898,11 @@
         "points_per_match": 2,
         "points_per_match_display": "2"
       },
-      "differential": -0.12,
-      "differential_display": "0.12",
+      "differential": -0.07692307692,
+      "differential_display": "0.08",
       "goals": 3,
       "mom": 0,
-      "covered": 10,
+      "covered": 11,
       "timeline": [
         {
           "date": "2026-02-04",
@@ -6958,25 +7088,30 @@
           "date": "2026-11-18",
           "points": 3,
           "played": true
+        },
+        {
+          "date": "2026-12-02",
+          "points": 3,
+          "played": true
         }
       ]
     },
     {
       "player": "Vitto",
-      "matches": 37,
-      "appearances": 23,
-      "attendance_rate": 0.6216216216,
-      "turnout_display": "62%",
-      "last_appearance": "2026-11-04",
+      "matches": 38,
+      "appearances": 24,
+      "attendance_rate": 0.6315789474,
+      "turnout_display": "63%",
+      "last_appearance": "2026-12-02",
       "present": {
-        "played": 23,
-        "won": 12,
+        "played": 24,
+        "won": 13,
         "drawn": 1,
         "lost": 10,
-        "goals_for": 86,
-        "goals_against": 76,
-        "points_per_match": 1.608695652,
-        "points_per_match_display": "1.61"
+        "goals_for": 89,
+        "goals_against": 77,
+        "points_per_match": 1.666666667,
+        "points_per_match_display": "1.67"
       },
       "absent": {
         "played": 14,
@@ -6988,11 +7123,11 @@
         "points_per_match": 2.428571429,
         "points_per_match_display": "2.43"
       },
-      "differential": -0.8198757764,
-      "differential_display": "0.82",
+      "differential": -0.7619047619,
+      "differential_display": "0.76",
       "goals": 2,
       "mom": 1,
-      "covered": 10,
+      "covered": 11,
       "timeline": [
         {
           "date": "2026-02-04",
@@ -7178,6 +7313,11 @@
           "date": "2026-11-18",
           "points": 3,
           "played": false
+        },
+        {
+          "date": "2026-12-02",
+          "points": 3,
+          "played": true
         }
       ]
     }

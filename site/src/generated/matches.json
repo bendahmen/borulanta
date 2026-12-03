@@ -1,6 +1,26 @@
 [
   {
     "season_id": "s3",
+    "date": "2026-12-02",
+    "result": "3-1",
+    "points": 3,
+    "opponent": "Ball FC",
+    "season_label": "Season 3",
+    "squad_size": 7,
+    "scorers": [
+      {
+        "player": "Mateus",
+        "goals": 1
+      },
+      {
+        "player": "Max",
+        "goals": 1
+      }
+    ],
+    "man_of_the_match": "Daniel"
+  },
+  {
+    "season_id": "s3",
     "date": "2026-11-18",
     "result": "5-3",
     "points": 3,
