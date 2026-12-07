@@ -18,6 +18,7 @@ scripts/                the sync runner, its commit-and-push wrapper, the export
 site/                   the Astro site, with Svelte for the parts that change on the page
 site/src/generated/     ⤷ exported JSON for the pages with no season picker
 site/public/data/seasons/ ⤷ one exported file per combination of seasons
+site/src/banner/        ⤷ the fonts and crest the build draws each fixture's match banner with
 site/tests/             ⤷ the site's tests, run with `npm test` in `site/`
 tests/testthat/         parser, sync, statistics and export tests
 docs/adr/               why the site is built the way it is

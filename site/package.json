@@ -16,7 +16,9 @@
   "dependencies": {
     "@astrojs/svelte": "9.1.2",
     "@observablehq/plot": "0.6.18",
+    "@resvg/resvg-wasm": "2.6.2",
     "astro": "7.4.5",
+    "satori": "0.64.3",
     "svelte": "5.57.3"
   }
 }
