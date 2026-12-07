@@ -28,6 +28,15 @@ export const NEXT_MATCH = {
   in_days: 'In {days} days',
 };
 
+// The banner page, which Ben opens before he sends the weekly attendance poll.
+export const BANNER_PAGE = {
+  tag: 'Before the poll',
+  intro: 'The next fixture as a picture. Send it to the group just before the poll.',
+  share: 'Share',
+  download: 'Download',
+  alt: 'Match banner:',
+};
+
 // The League page's two cards. The standings' subtitle depends on the scrape date, so it is
 // leagueSubtitle() in wording.js. Home's snippet uses the same headings.
 export const LEAGUE_CARDS = {
@@ -307,6 +316,7 @@ export const NO_SCRIPT = {
   trends: 'Your browser is not running scripts, so the trends cannot show here.',
   roster: 'Your browser is not running scripts, so the roster cannot show here.',
   player: 'Your browser is not running scripts, so this player cannot show here.',
+  banner: 'Your browser is not running scripts, so here is the banner for every fixture on the list.',
 };
 
 // Any page with the season picker: its legend, and the words for a failed fetch.
@@ -408,5 +418,6 @@ export const PAGES = {
     description: 'Who turns up, and any one player: their appearances, and how the side does with and without them.',
   },
   effects: { title: 'Effects', description: 'Player effects.' },
+  banner: { title: 'Match banner', description: 'The next fixture as a picture, to post before the weekly poll.' },
   notFound: { title: 'Page not found', description: 'There is nothing at this address.' },
 };
