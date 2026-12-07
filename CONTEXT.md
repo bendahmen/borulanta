@@ -39,6 +39,18 @@ _Avoid_: upcoming match
 **Opponent**:
 The other team in a match.
 
+**Form**:
+A team's last three league results, newest first, read from the league's results for every team alike.
+_Avoid_: streak, run
+
+**Meeting**:
+A recorded match against one opponent; none on file is a first meeting.
+_Avoid_: head-to-head, which names the banner's layout
+
+**Match banner**:
+The image of the next fixture Ben posts to the group just before the weekly attendance poll.
+_Avoid_: poster, poll image
+
 **Covered match**:
 A match recorded by the sync from the league page, so its goals and man of the match are complete.
 

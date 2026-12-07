@@ -726,3 +726,73 @@ run_in <- function(fixtures, matches, league_table, today = Sys.Date()) {
     select(date, opponent) |>
     left_join(standings, by = c("opponent" = "team"))
 }
+
+# The match banner ----
+#
+# The image Ben posts before the weekly poll sets the two sides of the next
+# fixture against each other. Form comes from the league's results rather than
+# our own match file, so that both sides are read from one source, and past
+# meetings come from our match file, because that is where the opponent of a
+# match is recorded. Matches from before the sync have no opponent, so a side we
+# met only then has no meetings, which Ben accepted rather than backfill them.
+
+#' Every league result a team played, told from its side, newest first.
+#'
+#' `result` is the score as the match file writes it, goals for first.
+team_results <- function(league_results, team) {
+  home <- league_results |>
+    filter(home_team == team) |>
+    transmute(
+      date, dl_match_id, opponent = away_team,
+      goals_for = home_goals, goals_against = away_goals
+    )
+  away <- league_results |>
+    filter(away_team == team) |>
+    transmute(
+      date, dl_match_id, opponent = home_team,
+      goals_for = away_goals, goals_against = home_goals
+    )
+
+  bind_rows(home, away) |>
+    arrange(desc(date), dl_match_id) |>
+    with_result() |>
+    match_outcomes() |>
+    select(date, opponent, goals_for, goals_against, result, points)
+}
+
+#' A team's last few league results, newest first.
+recent_form <- function(league_results, team, n = 3L) {
+  team_results(league_results, team) |> slice_head(n = n)
+}
+
+#' Our recorded matches against one opponent, newest first. None is a first meeting.
+past_meetings <- function(matches, opponent) {
+  matches |>
+    filter(.data$opponent == .env$opponent) |>
+    arrange(desc(date)) |>
+    match_outcomes() |>
+    select(date, goals_for, goals_against, result, points)
+}
+
+#' The top scorers and the most men of the match, over the matches handed in.
+#'
+#' Both come from scorer_table(), so a goal credited to nobody, an own goal among
+#' them, leads nobody, and only covered matches count. The top scorers are its first
+#' `n` rows with a goal, in its order, so a tie on goals goes to more men of the
+#' match and then to the name. The most men of the match is everyone level at the
+#' top, because naming one of two equals would be a claim the data does not make.
+season_leaders <- function(events, attendance, matches, n = 3L) {
+  table <- scorer_table(events, attendance, matches)
+  top_mom <- if (any(table$mom > 0)) max(table$mom) else NA_integer_
+
+  list(
+    top_scorers = table |>
+      filter(goals > 0) |>
+      slice_head(n = n) |>
+      select(player, goals),
+    most_mom = table |>
+      filter(mom == top_mom) |>
+      arrange(player) |>
+      select(player, mom)
+  )
+}

@@ -245,7 +245,8 @@ test_that("every combination of seasons has a file and nothing else does", {
   expect_setequal(
     list.files(file.path(run_one, "site", "src", "generated")),
     c(
-      "meta.json", "fixtures.json", "league.json", "fees.json", "matches.json"
+      "meta.json", "fixtures.json", "league.json", "fees.json", "matches.json",
+      "banners.json"
     )
   )
 })
@@ -790,6 +791,150 @@ test_that("the fixtures carry the scrape date the browser judges staleness by", 
   expect_null(round_trip(export_fixtures(none))$scraped_on)
 })
 
+# The match banner ----
+
+#' A banner side as the export should hold it, recomputed from R/.
+expected_side <- function(team) {
+  standing <- app_data$league_table |> filter(.data$team == .env$team)
+  list(
+    position = if (nrow(standing) > 0) standing$position[[1]] else NULL,
+    points = if (nrow(standing) > 0) standing$points[[1]] else NULL,
+    form = recent_form(app_data$league_results, team) |>
+      mutate(date = format(date, "%Y-%m-%d"))
+  )
+}
+
+expect_side <- function(side, team, label) {
+  expected <- expected_side(team)
+  expect_setequal(names(side), c("team", "position", "points", "form"))
+  expect_equal(side$team, team, label = paste(label, "team"))
+  expect_equal(side$position, expected$position, label = paste(label, "position"))
+  expect_equal(side$points, expected$points, label = paste(label, "points"))
+  expect_rows(side$form, expected$form, paste(label, "form"))
+}
+
+test_that("each real fixture's banner equals the standings, form and meetings in R", {
+  banners <- read_generated("banners")
+  fixtures <- read_generated("fixtures")$fixtures
+
+  expect_setequal(names(banners), c("season_id", "top_scorers", "most_mom", "fixtures"))
+  # One banner per unplayed fixture, whatever today is, in the same order.
+  expect_equal(strings_of(banners$fixtures, "date"), strings_of(fixtures, "date"))
+  expect_equal(strings_of(banners$fixtures, "opponent"), strings_of(fixtures, "opponent"))
+
+  for (banner in banners$fixtures) {
+    label <- paste(banner$date, banner$opponent)
+    listed <- app_data$fixtures |> filter(date == as.Date(banner$date))
+    expect_setequal(
+      names(banner), c("date", "opponent", "kickoff", "pitch", "us", "them", "meetings")
+    )
+    expect_equal(banner$kickoff, listed$kickoff[[1]], label = paste(label, "kickoff"))
+    expect_equal(banner$pitch, listed$pitch[[1]], label = paste(label, "pitch"))
+    expect_side(banner$us, OUR_TEAM, paste(label, "us"))
+    expect_side(banner$them, banner$opponent, paste(label, "them"))
+    expect_rows(
+      banner$meetings,
+      past_meetings(app_data$matches, banner$opponent) |>
+        mutate(date = format(date, "%Y-%m-%d")),
+      paste(label, "meetings")
+    )
+  }
+})
+
+test_that("the season's leaders are season_leaders() over the season that started last", {
+  banners <- read_generated("banners")
+  season <- app_data$seasons |> slice_max(start_date, n = 1)
+  scope <- scoped_like_app(season$season_id)
+  leaders <- season_leaders(scope$events, scope$attendance, scope$matches)
+
+  expect_equal(banners$season_id, season$season_id)
+  expect_rows(banners$top_scorers, leaders$top_scorers, "top scorers")
+  expect_rows(banners$most_mom, leaders$most_mom, "most man of the match")
+  expect_lte(length(banners$top_scorers), 3)
+})
+
+test_that("the banners say nothing about money", {
+  text <- paste(
+    readLines(file.path(run_one, "site", "src", "generated", "banners.json")),
+    collapse = "\n"
+  )
+  expect_false(grepl("charge|payment|balance|amount|fee|\u00a3", text, ignore.case = TRUE))
+})
+
+crafted_banner_data <- function() {
+  data <- crafted_fixture_data()
+  data$fixtures <- data$fixtures |> mutate(dl_match_id = "1")
+  data$seasons <- tibble(
+    season_id = c("s1", "s2"), label = c("Season 1", "Season 2"),
+    start_date = as.Date(c("2030-01-01", "2031-01-01"))
+  )
+  data$matches <- tibble(
+    date = as.Date(c("2030-06-04", "2031-02-05", "2031-03-12")),
+    opponent = c("Rovers", "Rovers", NA_character_),
+    goals_for = c(1L, 4L, 2L), goals_against = c(2L, 4L, 0L),
+    dl_match_id = c("1", "2", "3"), season_id = c("s1", "s2", "s2")
+  ) |> with_result()
+  data$attendance <- tibble(date = as.Date("2031-02-05"), player = "Ann", season_id = "s2")
+  data$events <- tibble(
+    date = as.Date(c("2030-06-04", "2031-02-05")), dl_match_id = c("1", "2"),
+    team = "us", minute = 1L, event_type = "goal", player = c("Old Hand", "Ann"),
+    season_id = c("s1", "s2")
+  )
+  data$league_results <- tibble(
+    date = as.Date("2031-02-05"), home_team = "Borulanta", away_team = "Rovers",
+    home_goals = 4L, away_goals = 4L, dl_match_id = "2"
+  )
+  data
+}
+
+test_that("a crafted fixture list gets a banner each, with what is known of each side", {
+  banners <- round_trip(export_banners(crafted_banner_data()))
+  fixtures <- banners$fixtures
+
+  expect_equal(strings_of(fixtures, "date"), c("2001-01-03", "2031-03-05", "2031-03-19"))
+
+  rovers <- fixtures[[2]]
+  expect_equal(rovers$kickoff, "20:00")
+  expect_equal(rovers$pitch, "Pitch 1")
+  expect_equal(rovers$us$position, 2)
+  expect_equal(rovers$us$points, 3)
+  expect_equal(rovers$them$position, 1)
+  expect_equal(rovers$them$points, 10)
+  # One result is still an array, from each side.
+  expect_length(rovers$us$form, 1)
+  expect_equal(rovers$us$form[[1]]$result, "4-4")
+  expect_equal(rovers$them$form[[1]]$opponent, "Borulanta")
+  expect_equal(strings_of(rovers$meetings, "date"), c("2031-02-05", "2030-06-04"))
+  expect_equal(numbers_of(rovers$meetings, "points"), c(1, 0))
+
+  # Only this season's goals count: Old Hand scored in the season before.
+  expect_equal(banners$season_id, "s2")
+  expect_equal(strings_of(banners$top_scorers, "player"), "Ann")
+  expect_length(banners$most_mom, 0)
+})
+
+test_that("an opponent we know nothing about has empty sides and a first meeting", {
+  long_gone <- round_trip(export_banners(crafted_banner_data()))$fixtures[[1]]
+
+  expect_equal(long_gone$opponent, "Long Gone")
+  expect_equal(long_gone$them$team, "Long Gone")
+  expect_null(long_gone$them$position)
+  expect_null(long_gone$them$points)
+  expect_length(long_gone$them$form, 0)
+  expect_length(long_gone$meetings, 0)
+
+  unnamed <- round_trip(export_banners(crafted_banner_data()))$fixtures[[3]]
+  expect_null(unnamed$opponent)
+  expect_length(unnamed$meetings, 0)
+})
+
+test_that("an empty fixture list has no banners", {
+  data <- crafted_banner_data()
+  data$fixtures <- data$fixtures[0, ]
+
+  expect_length(round_trip(export_banners(data))$fixtures, 0)
+})
+
 # League and meta ----
 
 test_that("league rows and the scrape date come from the table", {
@@ -1203,6 +1348,7 @@ test_that("a fresh checkout with nothing played and no snapshots still exports",
   }
 
   expect_length(read("matches"), 0)
+  expect_length(read("banners")$fixtures, 0)
 
   fixtures <- read("fixtures")
   expect_false(fixtures$have_fixtures)
