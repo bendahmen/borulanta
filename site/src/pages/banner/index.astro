@@ -1,0 +1,142 @@
+---
+// The page Ben opens on Sunday or Monday to post the next fixture's banner to the group,
+// just before he sends the attendance poll. The build has drawn a PNG for every unplayed
+// fixture (./[date].png.js); the script below picks the next one, as Home's countdown does,
+// so nothing about today is in this HTML.
+import Base from '../../layouts/Base.astro';
+import banners from '../../generated/banners.json';
+import fixtures from '../../generated/fixtures.json';
+import meta from '../../generated/meta.json';
+import { moduleToInline, scriptSafeJson } from '../../lib/inline.js';
+import { BANNER_PAGE, NEXT_MATCH, NO_SCRIPT, PAGES } from '../../lib/labels.js';
+import { bannerFixtures, staleFixtureNote } from '../../lib/wording.js';
+import dates from '../../lib/fixture-dates.js?raw';
+import nextMatch from '../../lib/next-match.js?raw';
+import source from '../../lib/banner-page.js?raw';
+
+const data = {
+  fixtures: bannerFixtures(banners.fixtures),
+  have_fixtures: fixtures.have_fixtures,
+  scraped_on: fixtures.scraped_on,
+  stale_note: staleFixtureNote(fixtures.scraped_on),
+  stale_days: meta.stale_fixtures_days,
+  wording: NEXT_MATCH,
+};
+const browser = '{fetch:function(url){return fetch(url);},File:File,navigator:navigator,today:function(){return londonDate(new Date());}}';
+const script = `(function(){${moduleToInline(dates)}
+${moduleToInline(nextMatch)}
+${moduleToInline(source)}
+mountBannerPage(document.getElementById("banner"),${scriptSafeJson(data)},${browser});}());`;
+---
+<Base title={PAGES.banner.title} description={PAGES.banner.description} current="none">
+  <section id="banner" class="card banner" aria-labelledby="banner-title">
+    <p class="tag">{BANNER_PAGE.tag}</p>
+    <h1 id="banner-title">{PAGES.banner.title}</h1>
+    <p class="intro">{BANNER_PAGE.intro}</p>
+    <p class="empty" data-banner="empty" hidden></p>
+    <p class="stale" data-banner="stale" hidden></p>
+    <figure data-banner="figure" hidden>
+      <img data-banner="image" width="1080" height="1350" alt="" />
+      <div class="actions">
+        <button type="button" class="action primary" data-banner="share" hidden>{BANNER_PAGE.share}</button>
+        <a class="action" data-banner="download" download>{BANNER_PAGE.download}</a>
+      </div>
+    </figure>
+    <noscript>
+      <p class="noscript">{NO_SCRIPT.banner}</p>
+      <ul class="noscript">
+        {data.fixtures.map((fixture) => <li><a href={`/banner/${fixture.date}.png`}>{fixture.alt}</a></li>)}
+      </ul>
+    </noscript>
+  </section>
+</Base>
+<script is:inline set:html={script}></script>
+
+<style>
+  .banner {
+    max-width: 480px;
+    margin: 0 auto;
+  }
+
+  h1 {
+    margin-top: 4px;
+    font-family: var(--font-display);
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.1;
+    text-transform: uppercase;
+  }
+
+  .intro,
+  .empty {
+    margin-top: 6px;
+    color: var(--ink-muted);
+  }
+
+  .stale {
+    margin-top: 10px;
+    padding: 8px 12px;
+    border-radius: 10px;
+    background: var(--amber-soft);
+    color: var(--ink);
+    font-size: 0.875rem;
+    line-height: 1.35;
+  }
+
+  figure {
+    margin: 12px 0 0;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    background: var(--navy-1);
+  }
+
+  .actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+  }
+
+  .action {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--surface);
+    color: var(--ink);
+    font: inherit;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+  }
+
+  .action.primary {
+    border-color: var(--cta);
+    background: var(--cta);
+    color: var(--on-cta);
+  }
+
+  .action[hidden] {
+    display: none;
+  }
+
+  .action:hover {
+    filter: brightness(0.95);
+  }
+
+  .noscript {
+    margin-top: 8px;
+    font-size: 0.875rem;
+  }
+
+  ul.noscript {
+    padding-left: 1.1rem;
+  }
+</style>

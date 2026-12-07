@@ -4,6 +4,7 @@
 // statistical wording says what the numbers do not show, so it changes only with Ben's say.
 // Missing values arrive as null.
 import { formatDate } from './dates.js';
+import { BANNER_PAGE, NEXT_MATCH, SITE } from './labels.js';
 
 const MIDDLE_DOT = ' · ';
 
@@ -46,6 +47,19 @@ export function fixtureWords(fixtures) {
     opponent: fixture.opponent,
     kickoff_pitch: kickoffPitch(fixture),
   }));
+}
+
+// The fixtures the banner page picks from, each with the alt text of its PNG. The PNG says
+// it all in pictures, so the alt text names the match the way Home's countdown does.
+export function bannerFixtures(fixtures) {
+  return fixtures.map((fixture) => {
+    const parts = [
+      `${BANNER_PAGE.alt} ${SITE.name} v ${fixture.opponent ?? NEXT_MATCH.opponent_unknown}`,
+      formatDate(fixture.date, '%a %d %b %Y'),
+      kickoffPitch(fixture),
+    ];
+    return { date: fixture.date, alt: parts.filter(Boolean).join(', ') };
+  });
 }
 
 // meta.seasons as the picker takes them, each with its caption.

@@ -69,6 +69,10 @@ bash scripts/publish-site.sh
 
 The publish pushes `main`, attendance included.
 
+Then, on Sunday or Monday, open `/banner/` on the site on your phone, tap **Share** and
+send the next fixture's match banner to the group, then create the attendance poll in
+WhatsApp by hand. **Download** is there for a phone that has no Share.
+
 Payments arrive on any day, so they sit outside that order. Add the row to
 `data/payments.csv`, commit it on `main`, and publish. A payment that arrives between
 the sync and the attendance waits for the attendance, because a publish stops while a
