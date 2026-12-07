@@ -46,6 +46,17 @@ A match recorded by the sync from the league page, so its goals and man of the m
 The player a Borulanta goal is counted for, which can differ from the league page.
 _Avoid_: credit
 
+**Form**:
+A team's most recent league results, newest first, as wins, draws and losses.
+
+**Past meeting**:
+An earlier match against the same opponent; only matches with their opponent recorded count.
+_Avoid_: head-to-head
+
+**Match banner**:
+The image for the next fixture that is posted to the group just before the weekly attendance poll.
+_Avoid_: preview, graphic
+
 **Unattributed goal**:
 A Borulanta goal counted for no player: an own goal, or one scored by someone with no record here.
 _Avoid_: uncredited goal
