@@ -3,7 +3,8 @@
 # R stays the only source of numbers. This reads the CSVs through the functions in
 # R/ and writes what the Astro site renders:
 #
-#   site/src/generated/*.json        read at build time, for pages with no season picker
+#   site/src/generated/*.json        read at build time, for pages with no season picker,
+#                                    and banners.json, which the build draws images from
 #   site/public/data/seasons/*.json  one file per season combination, fetched when ticks change
 #
 # It adds no statistics and no fee arithmetic. It writes raw values, dates as ISO
@@ -380,6 +381,58 @@ export_fixtures <- function(data) {
   )
 }
 
+#' One side of a banner: where the team stands and its last three league results.
+#' A team the standings do not carry keeps its row with those fields empty.
+export_banner_side <- function(team, data) {
+  standing <- data$league_table |> filter(.data$team == .env$team)
+  form <- recent_form(data$league_results, team)
+
+  list(
+    team = team,
+    position = if (nrow(standing) > 0) standing$position[[1]] else NA_integer_,
+    points = if (nrow(standing) > 0) standing$points[[1]] else NA_integer_,
+    form = form |> mutate(date = iso_date(date))
+  )
+}
+
+#' What the build draws a match banner from, one per unplayed fixture.
+#'
+#' Every unplayed fixture, whatever today is, for the same reason as the fixtures:
+#' the browser picks the next one. Form and standings are as they are now, so every
+#' fixture's banner shows the latest, which is what the next one needs. The leaders
+#' are over the season that started last, since the banner speaks of this season.
+#' The site writes "First meeting" when `meetings` is empty.
+export_banners <- function(data) {
+  season_id <- latest_season_id(data$seasons)
+  leaders <- season_leaders(
+    filter_season(data$events, season_id),
+    filter_season(data$attendance, season_id),
+    filter_season(data$matches, season_id)
+  )
+  fixtures <- upcoming_fixtures(data$fixtures, data$matches, today = FAR_PAST) |>
+    arrange(date, opponent)
+  us <- export_banner_side(OUR_TEAM, data)
+
+  list(
+    season_id = season_id,
+    top_scorers = leaders$top_scorers,
+    most_mom = leaders$most_mom,
+    fixtures = map(seq_len(nrow(fixtures)), function(row) {
+      fixture <- fixtures[row, ]
+      list(
+        date = iso_date(fixture$date),
+        opponent = fixture$opponent,
+        kickoff = fixture$kickoff,
+        pitch = fixture$pitch,
+        us = us,
+        them = export_banner_side(fixture$opponent, data),
+        meetings = past_meetings(data$matches, fixture$opponent) |>
+          mutate(date = iso_date(date))
+      )
+    })
+  )
+}
+
 export_league <- function(data) {
   standings <- data$league_table
 
@@ -600,7 +653,8 @@ build_site_data <- function(data_dir = here::here("data"), out_root = here::here
     fixtures.json = to_json(export_fixtures(data)),
     league.json = to_json(export_league(data)),
     fees.json = to_json(export_fees(data)),
-    matches.json = to_json(export_match_pages(data))
+    matches.json = to_json(export_match_pages(data)),
+    banners.json = to_json(export_banners(data))
   )
 
   seasons_folder <- file.path(out_root, "public", "data", "seasons")

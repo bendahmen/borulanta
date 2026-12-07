@@ -64,3 +64,11 @@ season_span <- function(seasons, matches) {
     left_join(played, by = "season_id") |>
     select(season_id, label, start_date, first_match, last_match)
 }
+
+#' The season that started last, which is the one being played. NA with no seasons.
+latest_season_id <- function(seasons) {
+  if (nrow(seasons) == 0) {
+    return(NA_character_)
+  }
+  seasons$season_id[[which.max(seasons$start_date)]]
+}
