@@ -1,0 +1,411 @@
+---
+// PROTOTYPE, throwaway: answers "What should the match banner look like?" (issue #15).
+// Three structurally different layouts of the 1080×1350 banner, switchable with
+// ?variant=A|B|C and the floating bar (or ← →). ?shot hides the bar and the scaling,
+// for a 1080×1350 screenshot. Real data for Wed 9 Dec v Finessin FC, typed in by hand
+// where R does not export it yet (form, past meetings, top players). Not for main.
+import '../../styles/global.css';
+import league from '../../generated/league.json';
+
+const fixture = { opponent: 'Finessin FC', kickoff: '19:40', pitch: 'Pitch 1' };
+const us = league.rows.find((r) => r.team === 'Borulanta');
+const them = league.rows.find((r) => r.team === fixture.opponent);
+const ordinal = (n) => `${n}${['th', 'st', 'nd', 'rd'][n % 10 > 3 || [11, 12, 13].includes(n % 100) ? 0 : n % 10]}`;
+
+// Their last three league results, newest first.
+const theirForm = [
+  { outcome: 'W', score: '10–1', opponent: 'Brother Man FC' },
+  { outcome: 'W', score: '5–1', opponent: 'Shamrock Posers' },
+  { outcome: 'W', score: '2–0', opponent: 'Saffron Rangers' },
+];
+// Ours, only for variant B's side-by-side.
+const ourForm = [
+  { outcome: 'W', score: '3–1', opponent: 'Ball FC' },
+  { outcome: 'W', score: '5–3', opponent: 'Brother Man FC' },
+  { outcome: 'L', score: '3–4', opponent: 'Shamrock Posers' },
+];
+const meetings = [{ date: '7 Oct', outcome: 'L', score: '2–3' }];
+const scorers = [
+  { player: 'Daniel', goals: 7 },
+  { player: 'Mateus', goals: 5 },
+  { player: 'Emiliano', goals: 5 },
+];
+const motm = { player: 'Luca', awards: 3 };
+const tableRows = league.rows.slice(0, 5);
+const outcomeWord = { W: 'Won', D: 'Drew', L: 'Lost' };
+---
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>PROTOTYPE: match banner</title>
+</head>
+<body class="proto">
+  <div class="stage">
+    <!-- A: poster. The opponent's name is the picture; everything else is a caption. -->
+    <section class="banner va" data-variant="A" data-name="Poster">
+      <header class="va-top">
+        <img src="/crest.webp" alt="" class="va-crest" />
+        <p class="va-when">Wednesday {fixture.kickoff}<span>{fixture.pitch}</span></p>
+      </header>
+      <div class="va-mid">
+        <p class="va-v">Borulanta v</p>
+        <h1 class="va-opp">{fixture.opponent}</h1>
+        <div class="va-standing">
+          <p>Them <strong>{ordinal(them.position)}</strong> {them.points} pts</p>
+          <p class="va-ours">Us <strong>{ordinal(us.position)}</strong> {us.points} pts</p>
+        </div>
+        <ol class="va-form">
+          {theirForm.map((r) => (
+            <li class:list={['res', `res-${r.outcome}`]}>
+              <b>{r.outcome}</b><span>{r.score} {r.opponent}</span>
+            </li>
+          ))}
+        </ol>
+        <p class="va-meet">Last time: {outcomeWord[meetings[0].outcome].toLowerCase()} {meetings[0].score} on {meetings[0].date}</p>
+      </div>
+      <footer class="va-foot">
+        <p>Goals: {scorers.map((s) => `${s.player} ${s.goals}`).join(', ')}</p>
+        <p>Man of the match: {motm.player} ×{motm.awards}</p>
+      </footer>
+    </section>
+
+    <!-- B: head to head. Two columns, one per team, compared row by row. -->
+    <section class="banner vb" data-variant="B" data-name="Head to head">
+      <header class="vb-top">
+        <p class="vb-kick">{fixture.kickoff}</p>
+        <p class="vb-where">Wednesday<br />{fixture.pitch}</p>
+      </header>
+      <div class="vb-teams">
+        <div class="vb-team"><img src="/crest.webp" alt="" /><h2>Borulanta</h2></div>
+        <p class="vb-vs">v</p>
+        <div class="vb-team"><span class="vb-mono">F</span><h2>{fixture.opponent}</h2></div>
+      </div>
+      <dl class="vb-rows">
+        <div><dd>{ordinal(us.position)}</dd><dt>Position</dt><dd>{ordinal(them.position)}</dd></div>
+        <div><dd>{us.points}</dd><dt>Points</dt><dd>{them.points}</dd></div>
+        <div>
+          <dd class="vb-dots">{ourForm.map((r) => <i class:list={['dot', `res-${r.outcome}`]}>{r.outcome}</i>)}</dd>
+          <dt>Last three</dt>
+          <dd class="vb-dots">{theirForm.map((r) => <i class:list={['dot', `res-${r.outcome}`]}>{r.outcome}</i>)}</dd>
+        </div>
+      </dl>
+      <p class="vb-meet">Met once: {meetings[0].date}, they won 3–2</p>
+      <footer class="vb-foot">
+        <div><p class="vb-k">Top scorers</p><p>{scorers.map((s) => `${s.player} ${s.goals}`).join('  ')}</p></div>
+        <div><p class="vb-k">Most MOTM</p><p>{motm.player} {motm.awards}</p></div>
+      </footer>
+    </section>
+
+    <!-- C: the table. Light card; the kickoff time on a navy band, then the top of the
+         league with both teams marked. Top players dropped. -->
+    <section class="banner vc" data-variant="C" data-name="League table">
+      <header class="vc-band">
+        <div>
+          <p class="vc-opp">v {fixture.opponent}</p>
+          <p class="vc-where">Wednesday, {fixture.pitch}</p>
+        </div>
+        <p class="vc-kick">{fixture.kickoff}</p>
+      </header>
+      <table class="vc-table">
+        <thead><tr><th></th><th>Team</th><th>P</th><th>GD</th><th>Pts</th></tr></thead>
+        <tbody>
+          {tableRows.map((r) => (
+            <tr class:list={{ 'is-us': r.team === 'Borulanta', 'is-them': r.team === fixture.opponent }}>
+              <td>{r.position}</td><td>{r.team}</td><td>{r.played}</td><td>{r.goal_difference > 0 ? `+${r.goal_difference}` : r.goal_difference}</td><td>{r.points}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <div class="vc-bottom">
+        <div>
+          <p class="vc-k">Their last three</p>
+          <ol class="vc-form">
+            {theirForm.map((r) => <li class:list={['res', `res-${r.outcome}`]}><b>{r.outcome}</b> {r.score}</li>)}
+          </ol>
+        </div>
+        <div>
+          <p class="vc-k">Last meeting</p>
+          <p class="vc-meet">Lost 2–3<span>{meetings[0].date}</span></p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <nav class="switcher" aria-label="Prototype variants">
+    <button type="button" data-step="-1" aria-label="Previous variant">‹</button>
+    <span class="switcher-label"></span>
+    <button type="button" data-step="1" aria-label="Next variant">›</button>
+  </nav>
+
+  <script is:inline>
+    (function () {
+      const params = new URLSearchParams(location.search);
+      const shot = params.has('shot');
+      const banners = [...document.querySelectorAll('.banner')];
+      const keys = banners.map((b) => b.dataset.variant);
+      const label = document.querySelector('.switcher-label');
+      let current = Math.max(0, keys.indexOf(params.get('variant') || 'A'));
+      if (shot) document.body.classList.add('is-shot');
+      function show() {
+        banners.forEach((b, i) => (b.hidden = i !== current));
+        const b = banners[current];
+        label.textContent = `${b.dataset.variant} (${b.dataset.name})`;
+        params.set('variant', b.dataset.variant);
+        history.replaceState(null, '', `?${params}`);
+        fit();
+      }
+      function fit() {
+        if (shot) return;
+        const scale = Math.min((innerWidth - 24) / 1080, (innerHeight - 90) / 1350, 1);
+        document.querySelector('.stage').style.setProperty('--scale', scale);
+      }
+      function step(by) {
+        current = (current + by + keys.length) % keys.length;
+        show();
+      }
+      document.querySelectorAll('.switcher button').forEach((btn) =>
+        btn.addEventListener('click', () => step(Number(btn.dataset.step))));
+      addEventListener('keydown', (e) => {
+        if (e.target.closest('input, textarea, [contenteditable]')) return;
+        if (e.key === 'ArrowLeft') step(-1);
+        if (e.key === 'ArrowRight') step(1);
+      });
+      addEventListener('resize', fit);
+      show();
+    })();
+  </script>
+</body>
+</html>
+
+<style is:global>
+  body.proto {
+    margin: 0;
+    min-height: 100vh;
+    background: #2a2f36;
+    display: flex;
+    justify-content: center;
+    padding-top: 12px;
+  }
+
+  .stage {
+    --scale: 1;
+    width: calc(1080px * var(--scale));
+    height: calc(1350px * var(--scale));
+  }
+
+  .banner {
+    box-sizing: border-box;
+    width: 1080px;
+    height: 1350px;
+    transform: scale(var(--scale));
+    transform-origin: top left;
+    overflow: hidden;
+    font-family: var(--font-body);
+    color: var(--on-navy);
+    --win: #59be6c;
+    --draw: #c3d0da;
+    --loss: #ff9a5c;
+  }
+
+  .banner[hidden] { display: none; }
+  .banner * { margin: 0; box-sizing: border-box; }
+
+  .is-shot { padding: 0; background: none; }
+  .is-shot .switcher { display: none; }
+
+  .res-W { --res: var(--win); }
+  .res-D { --res: var(--draw); }
+  .res-L { --res: var(--loss); }
+
+  /* ---------- A: poster ---------- */
+  .va {
+    display: flex;
+    flex-direction: column;
+    padding: 72px 80px 64px;
+    background:
+      linear-gradient(180deg, rgb(255 255 255 / 0.04) 0 1px, transparent 1px) 0 0 / 100% 12px,
+      linear-gradient(160deg, var(--navy-1) 0%, var(--navy-2) 60%, var(--navy-3) 100%);
+  }
+  .va-top { display: flex; align-items: center; gap: 28px; }
+  .va-crest { width: 120px; height: 120px; object-fit: contain; }
+  .va-when {
+    font-family: var(--font-display);
+    font-size: 72px;
+    line-height: 1;
+    display: flex;
+    flex-direction: column;
+  }
+  .va-when span { font-family: var(--font-body); font-weight: 400; font-size: 42px; color: var(--on-navy-muted); margin-top: 8px; }
+  .va-mid { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+  .va-v { font-size: 48px; color: var(--on-navy-muted); font-weight: 600; }
+  .va-opp {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 200px;
+    line-height: 0.86;
+    letter-spacing: -2px;
+    color: var(--on-navy);
+    margin: 8px 0 32px;
+  }
+  .va-standing { display: flex; gap: 48px; font-size: 48px; }
+  .va-standing strong { font-family: var(--font-display); font-size: 72px; color: var(--on-navy-accent); }
+  .va-ours { color: var(--on-navy-muted); }
+  .va-ours strong { color: var(--on-navy-muted); }
+  .va-form { list-style: none; padding: 0; margin: 36px 0 28px; display: grid; gap: 14px; }
+  .va-form li { display: flex; align-items: center; gap: 24px; font-size: 44px; }
+  .va-form b {
+    font-family: var(--font-display);
+    width: 64px; height: 64px;
+    display: grid; place-items: center;
+    background: var(--res);
+    color: var(--navy-2);
+    font-size: 48px;
+    border-radius: 6px;
+  }
+  .va-meet { font-size: 44px; color: var(--on-navy-muted); }
+  .va-foot {
+    border-top: 2px solid rgb(255 255 255 / 0.18);
+    padding-top: 28px;
+    font-size: 40px;
+    color: var(--on-navy-muted);
+    display: grid;
+    gap: 6px;
+  }
+
+  /* ---------- B: head to head ---------- */
+  .vb {
+    background: var(--navy-2);
+    display: flex;
+    flex-direction: column;
+    padding: 64px 72px;
+  }
+  .vb-top { display: flex; align-items: center; justify-content: center; gap: 32px; }
+  .vb-kick { font-family: var(--font-display); font-size: 150px; line-height: 0.9; color: var(--on-navy-accent); }
+  .vb-where { font-size: 42px; line-height: 1.15; color: var(--on-navy-muted); }
+  .vb-teams {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: start;
+    margin: 72px 0 48px;
+    text-align: center;
+  }
+  .vb-team img, .vb-mono { width: 150px; height: 150px; object-fit: contain; display: block; margin: 0 auto 16px; }
+  .vb-mono {
+    display: grid; place-items: center;
+    border-radius: 50%;
+    border: 4px solid var(--on-navy-muted);
+    font-family: var(--font-display); font-size: 96px; color: var(--on-navy-muted);
+  }
+  .vb-team h2 { font-family: var(--font-display); font-weight: 700; font-size: 80px; line-height: 0.95; }
+  .vb-vs { font-family: var(--font-display); font-size: 60px; color: var(--on-navy-muted); padding: 50px 24px 0; }
+  .vb-rows { display: grid; gap: 0; }
+  .vb-rows > div {
+    display: grid;
+    grid-template-columns: 1fr 300px 1fr;
+    align-items: center;
+    text-align: center;
+    padding: 28px 0;
+    border-top: 2px solid rgb(255 255 255 / 0.12);
+  }
+  .vb-rows dt { font-size: 40px; color: var(--on-navy-muted); }
+  .vb-rows dd { font-family: var(--font-display); font-size: 84px; line-height: 1; }
+  .vb-dots { display: flex; justify-content: center; gap: 10px; }
+  .dot {
+    font-style: normal;
+    width: 64px; height: 64px;
+    border-radius: 50%;
+    display: grid; place-items: center;
+    background: var(--res); color: var(--navy-2);
+    font-size: 44px;
+  }
+  .vb-meet {
+    text-align: center;
+    font-size: 44px;
+    padding: 26px 0;
+    border-block: 2px solid rgb(255 255 255 / 0.12);
+  }
+  .vb-foot { margin-top: auto; display: grid; grid-template-columns: 1.6fr 1fr; gap: 40px; font-size: 42px; }
+  .vb-k { font-size: 40px; color: var(--on-navy-accent); font-weight: 600; }
+
+  /* ---------- C: league table ---------- */
+  .vc {
+    background: var(--bg);
+    color: var(--ink);
+    display: flex;
+    flex-direction: column;
+  }
+  .vc-band {
+    background: linear-gradient(160deg, var(--navy-1), var(--navy-2));
+    color: var(--on-navy);
+    padding: 72px 72px 56px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+  .vc-opp { font-family: var(--font-display); font-size: 104px; line-height: 0.95; }
+  .vc-where { font-size: 42px; color: var(--on-navy-muted); margin-top: 10px; }
+  .vc-kick { font-family: var(--font-display); font-size: 170px; line-height: 0.8; color: var(--on-navy-accent); }
+  .vc-table {
+    margin: 40px 56px 0;
+    border-collapse: collapse;
+    font-size: 46px;
+    font-variant-numeric: tabular-nums;
+  }
+  .vc-table th { font-size: 40px; font-weight: 600; color: var(--ink-muted); text-align: right; padding: 0 16px 10px; }
+  .vc-table th:nth-child(2) { text-align: left; }
+  .vc-table td { padding: 16px; text-align: right; border-top: 2px solid var(--border); }
+  .vc-table td:nth-child(2) { text-align: left; width: 100%; }
+  .vc-table td:first-child { color: var(--ink-muted); width: 60px; }
+  .vc-table .is-us { background: var(--blue-soft); font-weight: 600; }
+  .vc-table .is-us td:first-child { box-shadow: inset 8px 0 0 var(--blue); }
+  .vc-table .is-them { background: var(--amber-soft); font-weight: 600; }
+  .vc-table .is-them td:first-child { box-shadow: inset 8px 0 0 var(--amber); }
+  .vc-bottom {
+    margin: auto 72px 72px;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 48px;
+  }
+  .vc-k { font-size: 40px; font-weight: 600; color: var(--ink-muted); margin-bottom: 16px; }
+  .vc-form { list-style: none; padding: 0; display: flex; gap: 16px; }
+  .vc-form li { display: flex; flex-direction: column; align-items: center; font-size: 42px; gap: 8px; }
+  .vc-form b {
+    width: 90px; height: 90px;
+    display: grid; place-items: center;
+    background: var(--res); color: var(--navy-2);
+    font-family: var(--font-display); font-size: 64px;
+    border-radius: 8px;
+  }
+  .vc .res-W { --res: #2f9e48; }
+  .vc .res-W b, .vc .res-L b { color: #fff; }
+  .vc .res-L { --res: var(--amber); }
+  .vc-meet { font-family: var(--font-display); font-size: 84px; line-height: 1; display: flex; flex-direction: column; }
+  .vc-meet span { font-family: var(--font-body); font-size: 42px; color: var(--ink-muted); margin-top: 8px; }
+
+  /* ---------- the prototype's switcher, not part of any design ---------- */
+  .switcher {
+    position: fixed;
+    bottom: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px;
+    background: #fffb00;
+    color: #000;
+    border-radius: 999px;
+    box-shadow: 0 6px 20px rgb(0 0 0 / 0.4);
+    font: 600 15px/1 system-ui, sans-serif;
+    z-index: 10;
+  }
+  .switcher button {
+    width: 40px; height: 40px;
+    border: 0; border-radius: 50%;
+    background: #000; color: #fffb00;
+    font-size: 24px; cursor: pointer;
+  }
+  .switcher-label { padding: 0 8px; min-width: 170px; text-align: center; }
+</style>
