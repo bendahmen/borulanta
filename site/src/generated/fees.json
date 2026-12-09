@@ -2,16 +2,6 @@
   "fee_players": ["Anton", "Ben", "Benoit", "Berghi", "Boris", "Dadde", "Daniel", "Elia", "Emiliano", "Jasper", "Langkun", "Luca", "Mateus", "Max", "Oleg", "Pietro", "Seb", "Torge", "Vitto", "Yelong"],
   "balances": [
     {
-      "player": "Berghi",
-      "charges": 354.68,
-      "charges_display": "£354.68",
-      "payments": 253.35,
-      "payments_display": "£253.35",
-      "last_payment": "2026-09-02",
-      "balance": 101.33,
-      "balance_display": "£101.33"
-    },
-    {
       "player": "Boris",
       "charges": 434.01,
       "charges_display": "£434.01",
@@ -20,26 +10,6 @@
       "last_payment": "2026-09-02",
       "balance": 85.29,
       "balance_display": "£85.29"
-    },
-    {
-      "player": "Torge",
-      "charges": 261.63,
-      "charges_display": "£261.63",
-      "payments": 176.65,
-      "payments_display": "£176.65",
-      "last_payment": "2026-09-02",
-      "balance": 84.98,
-      "balance_display": "£84.98"
-    },
-    {
-      "player": "Daniel",
-      "charges": 382.5,
-      "charges_display": "£382.50",
-      "payments": 304.81,
-      "payments_display": "£304.81",
-      "last_payment": "2026-09-08",
-      "balance": 77.69,
-      "balance_display": "£77.69"
     },
     {
       "player": "Vitto",
@@ -52,16 +22,6 @@
       "balance_display": "£62.70"
     },
     {
-      "player": "Elia",
-      "charges": 191.55,
-      "charges_display": "£191.55",
-      "payments": 129.17,
-      "payments_display": "£129.17",
-      "last_payment": "2026-09-02",
-      "balance": 62.38,
-      "balance_display": "£62.38"
-    },
-    {
       "player": "Emiliano",
       "charges": 297.4,
       "charges_display": "£297.40",
@@ -70,16 +30,6 @@
       "last_payment": "2026-09-02",
       "balance": 62.17,
       "balance_display": "£62.17"
-    },
-    {
-      "player": "Mateus",
-      "charges": 386.3,
-      "charges_display": "£386.30",
-      "payments": 324.45,
-      "payments_display": "£324.45",
-      "last_payment": "2026-09-02",
-      "balance": 61.85,
-      "balance_display": "£61.85"
     },
     {
       "player": "Ben",
@@ -112,16 +62,6 @@
       "balance_display": "£45.81"
     },
     {
-      "player": "Luca",
-      "charges": 172.52,
-      "charges_display": "£172.52",
-      "payments": 149.51,
-      "payments_display": "£149.51",
-      "last_payment": "2026-11-04",
-      "balance": 23.01,
-      "balance_display": "£23.01"
-    },
-    {
       "player": "Dadde",
       "charges": 49.09,
       "charges_display": "£49.09",
@@ -140,6 +80,16 @@
       "last_payment": "2026-09-08",
       "balance": 8.44,
       "balance_display": "£8.44"
+    },
+    {
+      "player": "Elia",
+      "charges": 191.55,
+      "charges_display": "£191.55",
+      "payments": 186.49,
+      "payments_display": "£186.49",
+      "last_payment": "2026-11-17",
+      "balance": 5.06,
+      "balance_display": "£5.06"
     },
     {
       "player": "Anton",
@@ -162,12 +112,52 @@
       "balance_display": "£0.00"
     },
     {
+      "player": "Berghi",
+      "charges": 354.68,
+      "charges_display": "£354.68",
+      "payments": 354.68,
+      "payments_display": "£354.68",
+      "last_payment": "2026-12-08",
+      "balance": 0,
+      "balance_display": "£0.00"
+    },
+    {
+      "player": "Daniel",
+      "charges": 382.5,
+      "charges_display": "£382.50",
+      "payments": 382.5,
+      "payments_display": "£382.50",
+      "last_payment": "2026-12-08",
+      "balance": 0,
+      "balance_display": "£0.00"
+    },
+    {
       "player": "Langkun",
       "charges": 19.5,
       "charges_display": "£19.50",
       "payments": 19.5,
       "payments_display": "£19.50",
       "last_payment": "2026-03-20",
+      "balance": 0,
+      "balance_display": "£0.00"
+    },
+    {
+      "player": "Luca",
+      "charges": 172.52,
+      "charges_display": "£172.52",
+      "payments": 172.52,
+      "payments_display": "£172.52",
+      "last_payment": "2026-12-09",
+      "balance": 0,
+      "balance_display": "£0.00"
+    },
+    {
+      "player": "Mateus",
+      "charges": 386.3,
+      "charges_display": "£386.30",
+      "payments": 386.3,
+      "payments_display": "£386.30",
+      "last_payment": "2026-12-09",
       "balance": 0,
       "balance_display": "£0.00"
     },
@@ -192,6 +182,16 @@
       "balance_display": "£0.00"
     },
     {
+      "player": "Torge",
+      "charges": 261.63,
+      "charges_display": "£261.63",
+      "payments": 261.63,
+      "payments_display": "£261.63",
+      "last_payment": "2026-12-08",
+      "balance": 0,
+      "balance_display": "£0.00"
+    },
+    {
       "player": "Yelong",
       "charges": 9.75,
       "charges_display": "£9.75",
@@ -203,13 +203,13 @@
     }
   ],
   "totals": {
-    "outstanding": 795.56,
-    "outstanding_display": "£795.56",
+    "outstanding": 389.38,
+    "outstanding_display": "£389.38",
     "credit": 0,
     "credit_display": "£0.00",
-    "net": 795.56,
-    "net_display": "£795.56",
-    "settled": 6
+    "net": 389.38,
+    "net_display": "£389.38",
+    "settled": 11
   },
   "overviews": [
     {
@@ -1920,10 +1920,10 @@
       "player": "Berghi",
       "total_charges": 354.68,
       "total_charges_display": "£354.68",
-      "total_payments": 253.35,
-      "total_payments_display": "£253.35",
-      "balance": 101.33,
-      "balance_display": "£101.33",
+      "total_payments": 354.68,
+      "total_payments_display": "£354.68",
+      "balance": 0,
+      "balance_display": "£0.00",
       "match_charges": [
         {
           "date": "2026-12-02",
@@ -2477,6 +2477,11 @@
         }
       ],
       "payment_history": [
+        {
+          "date": "2026-12-08",
+          "amount": 101.33,
+          "amount_display": "£101.33"
+        },
         {
           "date": "2026-09-02",
           "amount": 23.19,
@@ -3664,10 +3669,10 @@
       "player": "Daniel",
       "total_charges": 382.5,
       "total_charges_display": "£382.50",
-      "total_payments": 304.81,
-      "total_payments_display": "£304.81",
-      "balance": 77.69,
-      "balance_display": "£77.69",
+      "total_payments": 382.5,
+      "total_payments_display": "£382.50",
+      "balance": 0,
+      "balance_display": "£0.00",
       "match_charges": [
         {
           "date": "2026-12-02",
@@ -4222,6 +4227,11 @@
       ],
       "payment_history": [
         {
+          "date": "2026-12-08",
+          "amount": 77.69,
+          "amount_display": "£77.69"
+        },
+        {
           "date": "2026-09-08",
           "amount": -0.45,
           "amount_display": "-£0.45"
@@ -4257,10 +4267,10 @@
       "player": "Elia",
       "total_charges": 191.55,
       "total_charges_display": "£191.55",
-      "total_payments": 129.17,
-      "total_payments_display": "£129.17",
-      "balance": 62.38,
-      "balance_display": "£62.38",
+      "total_payments": 186.49,
+      "total_payments_display": "£186.49",
+      "balance": 5.06,
+      "balance_display": "£5.06",
       "match_charges": [
         {
           "date": "2026-12-02",
@@ -4814,6 +4824,11 @@
         }
       ],
       "payment_history": [
+        {
+          "date": "2026-11-17",
+          "amount": 57.32,
+          "amount_display": "£57.32"
+        },
         {
           "date": "2026-09-02",
           "amount": 58.19,
@@ -6559,10 +6574,10 @@
       "player": "Luca",
       "total_charges": 172.52,
       "total_charges_display": "£172.52",
-      "total_payments": 149.51,
-      "total_payments_display": "£149.51",
-      "balance": 23.01,
-      "balance_display": "£23.01",
+      "total_payments": 172.52,
+      "total_payments_display": "£172.52",
+      "balance": 0,
+      "balance_display": "£0.00",
       "match_charges": [
         {
           "date": "2026-12-02",
@@ -7117,6 +7132,11 @@
       ],
       "payment_history": [
         {
+          "date": "2026-12-09",
+          "amount": 23.01,
+          "amount_display": "£23.01"
+        },
+        {
           "date": "2026-11-04",
           "amount": 40.43,
           "amount_display": "£40.43"
@@ -7137,10 +7157,10 @@
       "player": "Mateus",
       "total_charges": 386.3,
       "total_charges_display": "£386.30",
-      "total_payments": 324.45,
-      "total_payments_display": "£324.45",
-      "balance": 61.85,
-      "balance_display": "£61.85",
+      "total_payments": 386.3,
+      "total_payments_display": "£386.30",
+      "balance": 0,
+      "balance_display": "£0.00",
       "match_charges": [
         {
           "date": "2026-12-02",
@@ -7694,6 +7714,11 @@
         }
       ],
       "payment_history": [
+        {
+          "date": "2026-12-09",
+          "amount": 61.85,
+          "amount_display": "£61.85"
+        },
         {
           "date": "2026-09-02",
           "amount": 5.73,
@@ -10042,10 +10067,10 @@
       "player": "Torge",
       "total_charges": 261.63,
       "total_charges_display": "£261.63",
-      "total_payments": 176.65,
-      "total_payments_display": "£176.65",
-      "balance": 84.98,
-      "balance_display": "£84.98",
+      "total_payments": 261.63,
+      "total_payments_display": "£261.63",
+      "balance": 0,
+      "balance_display": "£0.00",
       "match_charges": [
         {
           "date": "2026-12-02",
@@ -10599,6 +10624,11 @@
         }
       ],
       "payment_history": [
+        {
+          "date": "2026-12-08",
+          "amount": 84.98,
+          "amount_display": "£84.98"
+        },
         {
           "date": "2026-09-02",
           "amount": 53.97,
