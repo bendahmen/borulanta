@@ -22,16 +22,6 @@
       "balance_display": "£71.14"
     },
     {
-      "player": "Emiliano",
-      "charges": 305.84,
-      "charges_display": "£305.84",
-      "payments": 235.23,
-      "payments_display": "£235.23",
-      "last_payment": "2026-09-02",
-      "balance": 70.61,
-      "balance_display": "£70.61"
-    },
-    {
       "player": "Ben",
       "charges": 391.15,
       "charges_display": "£391.15",
@@ -98,6 +88,16 @@
       "payments": 382.5,
       "payments_display": "£382.50",
       "last_payment": "2026-12-08",
+      "balance": 8.44,
+      "balance_display": "£8.44"
+    },
+    {
+      "player": "Emiliano",
+      "charges": 305.84,
+      "charges_display": "£305.84",
+      "payments": 297.4,
+      "payments_display": "£297.40",
+      "last_payment": "2026-12-10",
       "balance": 8.44,
       "balance_display": "£8.44"
     },
@@ -203,12 +203,12 @@
     }
   ],
   "totals": {
-    "outstanding": 465.37,
-    "outstanding_display": "£465.37",
+    "outstanding": 403.2,
+    "outstanding_display": "£403.20",
     "credit": 0,
     "credit_display": "£0.00",
-    "net": 465.37,
-    "net_display": "£465.37",
+    "net": 403.2,
+    "net_display": "£403.20",
     "settled": 7
   },
   "overviews": [
@@ -4925,10 +4925,10 @@
       "player": "Emiliano",
       "total_charges": 305.84,
       "total_charges_display": "£305.84",
-      "total_payments": 235.23,
-      "total_payments_display": "£235.23",
-      "balance": 70.61,
-      "balance_display": "£70.61",
+      "total_payments": 297.4,
+      "total_payments_display": "£297.40",
+      "balance": 8.44,
+      "balance_display": "£8.44",
       "match_charges": [
         {
           "date": "2026-12-09",
@@ -5492,6 +5492,11 @@
         }
       ],
       "payment_history": [
+        {
+          "date": "2026-12-10",
+          "amount": 62.17,
+          "amount_display": "£62.17"
+        },
         {
           "date": "2026-09-02",
           "amount": 2.73,
