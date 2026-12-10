@@ -13,53 +13,53 @@
     },
     {
       "player": "Vitto",
-      "charges": 398.86,
-      "charges_display": "£398.86",
+      "charges": 407.3,
+      "charges_display": "£407.30",
       "payments": 336.16,
       "payments_display": "£336.16",
       "last_payment": "2026-09-02",
-      "balance": 62.7,
-      "balance_display": "£62.70"
+      "balance": 71.14,
+      "balance_display": "£71.14"
     },
     {
       "player": "Emiliano",
-      "charges": 297.4,
-      "charges_display": "£297.40",
+      "charges": 305.84,
+      "charges_display": "£305.84",
       "payments": 235.23,
       "payments_display": "£235.23",
       "last_payment": "2026-09-02",
-      "balance": 62.17,
-      "balance_display": "£62.17"
+      "balance": 70.61,
+      "balance_display": "£70.61"
     },
     {
       "player": "Ben",
-      "charges": 382.7,
-      "charges_display": "£382.70",
+      "charges": 391.15,
+      "charges_display": "£391.15",
       "payments": 324.33,
       "payments_display": "£324.33",
       "last_payment": "2026-09-08",
-      "balance": 58.37,
-      "balance_display": "£58.37"
+      "balance": 66.82,
+      "balance_display": "£66.82"
     },
     {
       "player": "Pietro",
-      "charges": 250.16,
-      "charges_display": "£250.16",
+      "charges": 258.6,
+      "charges_display": "£258.60",
       "payments": 198.12,
       "payments_display": "£198.12",
       "last_payment": "2026-09-01",
-      "balance": 52.04,
-      "balance_display": "£52.04"
+      "balance": 60.48,
+      "balance_display": "£60.48"
     },
     {
       "player": "Max",
-      "charges": 339.01,
-      "charges_display": "£339.01",
+      "charges": 347.45,
+      "charges_display": "£347.45",
       "payments": 293.2,
       "payments_display": "£293.20",
       "last_payment": "2026-09-02",
-      "balance": 45.81,
-      "balance_display": "£45.81"
+      "balance": 54.25,
+      "balance_display": "£54.25"
     },
     {
       "player": "Dadde",
@@ -72,12 +72,52 @@
       "balance_display": "£9.50"
     },
     {
+      "player": "Berghi",
+      "charges": 363.13,
+      "charges_display": "£363.13",
+      "payments": 354.68,
+      "payments_display": "£354.68",
+      "last_payment": "2026-12-08",
+      "balance": 8.45,
+      "balance_display": "£8.45"
+    },
+    {
+      "player": "Mateus",
+      "charges": 394.75,
+      "charges_display": "£394.75",
+      "payments": 386.3,
+      "payments_display": "£386.30",
+      "last_payment": "2026-12-09",
+      "balance": 8.45,
+      "balance_display": "£8.45"
+    },
+    {
+      "player": "Daniel",
+      "charges": 390.94,
+      "charges_display": "£390.94",
+      "payments": 382.5,
+      "payments_display": "£382.50",
+      "last_payment": "2026-12-08",
+      "balance": 8.44,
+      "balance_display": "£8.44"
+    },
+    {
       "player": "Jasper",
       "charges": 39.62,
       "charges_display": "£39.62",
       "payments": 31.18,
       "payments_display": "£31.18",
       "last_payment": "2026-09-08",
+      "balance": 8.44,
+      "balance_display": "£8.44"
+    },
+    {
+      "player": "Torge",
+      "charges": 270.07,
+      "charges_display": "£270.07",
+      "payments": 261.63,
+      "payments_display": "£261.63",
+      "last_payment": "2026-12-08",
       "balance": 8.44,
       "balance_display": "£8.44"
     },
@@ -112,26 +152,6 @@
       "balance_display": "£0.00"
     },
     {
-      "player": "Berghi",
-      "charges": 354.68,
-      "charges_display": "£354.68",
-      "payments": 354.68,
-      "payments_display": "£354.68",
-      "last_payment": "2026-12-08",
-      "balance": 0,
-      "balance_display": "£0.00"
-    },
-    {
-      "player": "Daniel",
-      "charges": 382.5,
-      "charges_display": "£382.50",
-      "payments": 382.5,
-      "payments_display": "£382.50",
-      "last_payment": "2026-12-08",
-      "balance": 0,
-      "balance_display": "£0.00"
-    },
-    {
       "player": "Langkun",
       "charges": 19.5,
       "charges_display": "£19.50",
@@ -147,16 +167,6 @@
       "charges_display": "£172.52",
       "payments": 172.52,
       "payments_display": "£172.52",
-      "last_payment": "2026-12-09",
-      "balance": 0,
-      "balance_display": "£0.00"
-    },
-    {
-      "player": "Mateus",
-      "charges": 386.3,
-      "charges_display": "£386.30",
-      "payments": 386.3,
-      "payments_display": "£386.30",
       "last_payment": "2026-12-09",
       "balance": 0,
       "balance_display": "£0.00"
@@ -182,16 +192,6 @@
       "balance_display": "£0.00"
     },
     {
-      "player": "Torge",
-      "charges": 261.63,
-      "charges_display": "£261.63",
-      "payments": 261.63,
-      "payments_display": "£261.63",
-      "last_payment": "2026-12-08",
-      "balance": 0,
-      "balance_display": "£0.00"
-    },
-    {
       "player": "Yelong",
       "charges": 9.75,
       "charges_display": "£9.75",
@@ -203,13 +203,13 @@
     }
   ],
   "totals": {
-    "outstanding": 389.38,
-    "outstanding_display": "£389.38",
+    "outstanding": 465.37,
+    "outstanding_display": "£465.37",
     "credit": 0,
     "credit_display": "£0.00",
-    "net": 389.38,
-    "net_display": "£389.38",
-    "settled": 11
+    "net": 465.37,
+    "net_display": "£465.37",
+    "settled": 7
   },
   "overviews": [
     {
@@ -221,6 +221,16 @@
       "balance": 0,
       "balance_display": "£0.00",
       "match_charges": [
+        {
+          "date": "2026-12-09",
+          "season": "Season 3",
+          "result": "3-2",
+          "played": false,
+          "squad_size": 9,
+          "charge": 0,
+          "charge_display": "£0.00",
+          "explanation": "Did not play: players were charged only when present."
+        },
         {
           "date": "2026-12-02",
           "season": "Season 3",
@@ -782,13 +792,23 @@
     },
     {
       "player": "Ben",
-      "total_charges": 382.7,
-      "total_charges_display": "£382.70",
+      "total_charges": 391.15,
+      "total_charges_display": "£391.15",
       "total_payments": 324.33,
       "total_payments_display": "£324.33",
-      "balance": 58.37,
-      "balance_display": "£58.37",
+      "balance": 66.82,
+      "balance_display": "£66.82",
       "match_charges": [
+        {
+          "date": "2026-12-09",
+          "season": "Season 3",
+          "result": "3-2",
+          "played": true,
+          "squad_size": 9,
+          "charge": 8.444444444,
+          "charge_display": "£8.44",
+          "explanation": "Played: £76.00 split across 9 recorded players."
+        },
         {
           "date": "2026-12-02",
           "season": "Season 3",
@@ -1358,6 +1378,16 @@
       "balance_display": "£0.00",
       "match_charges": [
         {
+          "date": "2026-12-09",
+          "season": "Season 3",
+          "result": "3-2",
+          "played": false,
+          "squad_size": 9,
+          "charge": 0,
+          "charge_display": "£0.00",
+          "explanation": "Did not play: players were charged only when present."
+        },
+        {
           "date": "2026-12-02",
           "season": "Season 3",
           "result": "3-1",
@@ -1918,13 +1948,23 @@
     },
     {
       "player": "Berghi",
-      "total_charges": 354.68,
-      "total_charges_display": "£354.68",
+      "total_charges": 363.13,
+      "total_charges_display": "£363.13",
       "total_payments": 354.68,
       "total_payments_display": "£354.68",
-      "balance": 0,
-      "balance_display": "£0.00",
+      "balance": 8.45,
+      "balance_display": "£8.45",
       "match_charges": [
+        {
+          "date": "2026-12-09",
+          "season": "Season 3",
+          "result": "3-2",
+          "played": true,
+          "squad_size": 9,
+          "charge": 8.444444444,
+          "charge_display": "£8.44",
+          "explanation": "Played: £76.00 split across 9 recorded players."
+        },
         {
           "date": "2026-12-02",
           "season": "Season 3",
@@ -2513,6 +2553,16 @@
       "balance": 85.29,
       "balance_display": "£85.29",
       "match_charges": [
+        {
+          "date": "2026-12-09",
+          "season": "Season 3",
+          "result": "3-2",
+          "played": false,
+          "squad_size": 9,
+          "charge": 0,
+          "charge_display": "£0.00",
+          "explanation": "Did not play: players were charged only when present."
+        },
         {
           "date": "2026-12-02",
           "season": "Season 3",
@@ -3107,6 +3157,16 @@
       "balance_display": "£9.50",
       "match_charges": [
         {
+          "date": "2026-12-09",
+          "season": "Season 3",
+          "result": "3-2",
+          "played": false,
+          "squad_size": 9,
+          "charge": 0,
+          "charge_display": "£0.00",
+          "explanation": "Did not play: players were charged only when present."
+        },
+        {
           "date": "2026-12-02",
           "season": "Season 3",
           "result": "3-1",
@@ -3667,13 +3727,23 @@
     },
     {
       "player": "Daniel",
-      "total_charges": 382.5,
-      "total_charges_display": "£382.50",
+      "total_charges": 390.94,
+      "total_charges_display": "£390.94",
       "total_payments": 382.5,
       "total_payments_display": "£382.50",
-      "balance": 0,
-      "balance_display": "£0.00",
+      "balance": 8.44,
+      "balance_display": "£8.44",
       "match_charges": [
+        {
+          "date": "2026-12-09",
+          "season": "Season 3",
+          "result": "3-2",
+          "played": true,
+          "squad_size": 9,
+          "charge": 8.444444444,
+          "charge_display": "£8.44",
+          "explanation": "Played: £76.00 split across 9 recorded players."
+        },
         {
           "date": "2026-12-02",
           "season": "Season 3",
@@ -4273,6 +4343,16 @@
       "balance_display": "£5.06",
       "match_charges": [
         {
+          "date": "2026-12-09",
+          "season": "Season 3",
+          "result": "3-2",
+          "played": false,
+          "squad_size": 9,
+          "charge": 0,
+          "charge_display": "£0.00",
+          "explanation": "Did not play: players were charged only when present."
+        },
+        {
           "date": "2026-12-02",
           "season": "Season 3",
           "result": "3-1",
@@ -4843,13 +4923,23 @@
     },
     {
       "player": "Emiliano",
-      "total_charges": 297.4,
-      "total_charges_display": "£297.40",
+      "total_charges": 305.84,
+      "total_charges_display": "£305.84",
       "total_payments": 235.23,
       "total_payments_display": "£235.23",
-      "balance": 62.17,
-      "balance_display": "£62.17",
+      "balance": 70.61,
+      "balance_display": "£70.61",
       "match_charges": [
+        {
+          "date": "2026-12-09",
+          "season": "Season 3",
+          "result": "3-2",
+          "played": true,
+          "squad_size": 9,
+          "charge": 8.444444444,
+          "charge_display": "£8.44",
+          "explanation": "Played: £76.00 split across 9 recorded players."
+        },
         {
           "date": "2026-12-02",
           "season": "Season 3",
@@ -5439,6 +5529,16 @@
       "balance_display": "£8.44",
       "match_charges": [
         {
+          "date": "2026-12-09",
+          "season": "Season 3",
+          "result": "3-2",
+          "played": false,
+          "squad_size": 9,
+          "charge": 0,
+          "charge_display": "£0.00",
+          "explanation": "Did not play: players were charged only when present."
+        },
+        {
           "date": "2026-12-02",
           "season": "Season 3",
           "result": "3-1",
@@ -6012,6 +6112,16 @@
       "balance_display": "£0.00",
       "match_charges": [
         {
+          "date": "2026-12-09",
+          "season": "Season 3",
+          "result": "3-2",
+          "played": false,
+          "squad_size": 9,
+          "charge": 0,
+          "charge_display": "£0.00",
+          "explanation": "Did not play: players were charged only when present."
+        },
+        {
           "date": "2026-12-02",
           "season": "Season 3",
           "result": "3-1",
@@ -6579,6 +6689,16 @@
       "balance": 0,
       "balance_display": "£0.00",
       "match_charges": [
+        {
+          "date": "2026-12-09",
+          "season": "Season 3",
+          "result": "3-2",
+          "played": false,
+          "squad_size": 9,
+          "charge": 0,
+          "charge_display": "£0.00",
+          "explanation": "Did not play: players were charged only when present."
+        },
         {
           "date": "2026-12-02",
           "season": "Season 3",
@@ -7155,13 +7275,23 @@
     },
     {
       "player": "Mateus",
-      "total_charges": 386.3,
-      "total_charges_display": "£386.30",
+      "total_charges": 394.75,
+      "total_charges_display": "£394.75",
       "total_payments": 386.3,
       "total_payments_display": "£386.30",
-      "balance": 0,
-      "balance_display": "£0.00",
+      "balance": 8.45,
+      "balance_display": "£8.45",
       "match_charges": [
+        {
+          "date": "2026-12-09",
+          "season": "Season 3",
+          "result": "3-2",
+          "played": true,
+          "squad_size": 9,
+          "charge": 8.444444444,
+          "charge_display": "£8.44",
+          "explanation": "Played: £76.00 split across 9 recorded players."
+        },
         {
           "date": "2026-12-02",
           "season": "Season 3",
@@ -7748,13 +7878,23 @@
     },
     {
       "player": "Max",
-      "total_charges": 339.01,
-      "total_charges_display": "£339.01",
+      "total_charges": 347.45,
+      "total_charges_display": "£347.45",
       "total_payments": 293.2,
       "total_payments_display": "£293.20",
-      "balance": 45.81,
-      "balance_display": "£45.81",
+      "balance": 54.25,
+      "balance_display": "£54.25",
       "match_charges": [
+        {
+          "date": "2026-12-09",
+          "season": "Season 3",
+          "result": "3-2",
+          "played": true,
+          "squad_size": 9,
+          "charge": 8.444444444,
+          "charge_display": "£8.44",
+          "explanation": "Played: £76.00 split across 9 recorded players."
+        },
         {
           "date": "2026-12-02",
           "season": "Season 3",
@@ -8339,6 +8479,16 @@
       "balance_display": "£0.00",
       "match_charges": [
         {
+          "date": "2026-12-09",
+          "season": "Season 3",
+          "result": "3-2",
+          "played": false,
+          "squad_size": 9,
+          "charge": 0,
+          "charge_display": "£0.00",
+          "explanation": "Did not play: players were charged only when present."
+        },
+        {
           "date": "2026-12-02",
           "season": "Season 3",
           "result": "3-1",
@@ -8899,13 +9049,23 @@
     },
     {
       "player": "Pietro",
-      "total_charges": 250.16,
-      "total_charges_display": "£250.16",
+      "total_charges": 258.6,
+      "total_charges_display": "£258.60",
       "total_payments": 198.12,
       "total_payments_display": "£198.12",
-      "balance": 52.04,
-      "balance_display": "£52.04",
+      "balance": 60.48,
+      "balance_display": "£60.48",
       "match_charges": [
+        {
+          "date": "2026-12-09",
+          "season": "Season 3",
+          "result": "3-2",
+          "played": true,
+          "squad_size": 9,
+          "charge": 8.444444444,
+          "charge_display": "£8.44",
+          "explanation": "Played: £76.00 split across 9 recorded players."
+        },
         {
           "date": "2026-12-02",
           "season": "Season 3",
@@ -9495,6 +9655,16 @@
       "balance_display": "£0.00",
       "match_charges": [
         {
+          "date": "2026-12-09",
+          "season": "Season 3",
+          "result": "3-2",
+          "played": false,
+          "squad_size": 9,
+          "charge": 0,
+          "charge_display": "£0.00",
+          "explanation": "Did not play: players were charged only when present."
+        },
+        {
           "date": "2026-12-02",
           "season": "Season 3",
           "result": "3-1",
@@ -10065,13 +10235,23 @@
     },
     {
       "player": "Torge",
-      "total_charges": 261.63,
-      "total_charges_display": "£261.63",
+      "total_charges": 270.07,
+      "total_charges_display": "£270.07",
       "total_payments": 261.63,
       "total_payments_display": "£261.63",
-      "balance": 0,
-      "balance_display": "£0.00",
+      "balance": 8.44,
+      "balance_display": "£8.44",
       "match_charges": [
+        {
+          "date": "2026-12-09",
+          "season": "Season 3",
+          "result": "3-2",
+          "played": true,
+          "squad_size": 9,
+          "charge": 8.444444444,
+          "charge_display": "£8.44",
+          "explanation": "Played: £76.00 split across 9 recorded players."
+        },
         {
           "date": "2026-12-02",
           "season": "Season 3",
@@ -10648,13 +10828,23 @@
     },
     {
       "player": "Vitto",
-      "total_charges": 398.86,
-      "total_charges_display": "£398.86",
+      "total_charges": 407.3,
+      "total_charges_display": "£407.30",
       "total_payments": 336.16,
       "total_payments_display": "£336.16",
-      "balance": 62.7,
-      "balance_display": "£62.70",
+      "balance": 71.14,
+      "balance_display": "£71.14",
       "match_charges": [
+        {
+          "date": "2026-12-09",
+          "season": "Season 3",
+          "result": "3-2",
+          "played": true,
+          "squad_size": 9,
+          "charge": 8.444444444,
+          "charge_display": "£8.44",
+          "explanation": "Played: £76.00 split across 9 recorded players."
+        },
         {
           "date": "2026-12-02",
           "season": "Season 3",
@@ -11233,6 +11423,16 @@
       "balance": 0,
       "balance_display": "£0.00",
       "match_charges": [
+        {
+          "date": "2026-12-09",
+          "season": "Season 3",
+          "result": "3-2",
+          "played": false,
+          "squad_size": 9,
+          "charge": 0,
+          "charge_display": "£0.00",
+          "explanation": "Did not play: players were charged only when present."
+        },
         {
           "date": "2026-12-02",
           "season": "Season 3",

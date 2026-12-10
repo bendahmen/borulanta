@@ -1,5 +1,5 @@
 {
-  "data_hash": "8f946c464ea4eab645918340f9478ba6a82cf79db8f93d4f93cbc4a020dbd8f5",
+  "data_hash": "820c561c721ccf9523974e39f444e57ef93f9d16b306b8ad5e53d29af899e680",
   "our_team": "Borulanta",
   "min_regression_appearances": 3,
   "stale_fixtures_days": 8,
@@ -9,7 +9,7 @@
       "label": "Season 3",
       "start_date": "2026-09-09",
       "first_match": "2026-09-09",
-      "last_match": "2026-12-02"
+      "last_match": "2026-12-09"
     },
     {
       "season_id": "s2",
@@ -29,7 +29,7 @@
   "subset_files": ["s1.json", "s2.json", "s3.json", "s1-s2.json", "s1-s3.json", "s2-s3.json", "s1-s2-s3.json"],
   "problems": [],
   "freshness": {
-    "last_result": "2026-12-02",
-    "scraped_on": "2026-12-03"
+    "last_result": "2026-12-09",
+    "scraped_on": "2026-12-10"
   }
 }

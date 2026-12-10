@@ -1,6 +1,30 @@
 [
   {
     "season_id": "s3",
+    "date": "2026-12-09",
+    "result": "3-2",
+    "points": 3,
+    "opponent": "Finessin FC",
+    "season_label": "Season 3",
+    "squad_size": 9,
+    "scorers": [
+      {
+        "player": "Daniel",
+        "goals": 1
+      },
+      {
+        "player": "Emiliano",
+        "goals": 1
+      },
+      {
+        "player": "Max",
+        "goals": 1
+      }
+    ],
+    "man_of_the_match": "Emiliano"
+  },
+  {
+    "season_id": "s3",
     "date": "2026-12-02",
     "result": "3-1",
     "points": 3,

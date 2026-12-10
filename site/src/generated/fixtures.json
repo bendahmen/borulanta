@@ -1,26 +1,16 @@
 {
   "have_fixtures": true,
-  "scraped_on": "2026-12-03",
+  "scraped_on": "2026-12-10",
   "fixtures": [
-    {
-      "date": "2026-12-09",
-      "opponent": "Finessin FC",
-      "kickoff": "19:40",
-      "pitch": "Pitch 1",
-      "position": 2,
-      "played": 12,
-      "goal_difference": 32,
-      "points": 23
-    },
     {
       "date": "2026-12-16",
       "opponent": "Dynamo Mickey CF",
       "kickoff": "20:00",
       "pitch": "Front Pitch",
       "position": 5,
-      "played": 12,
+      "played": 13,
       "goal_difference": -5,
-      "points": 15
+      "points": 16
     },
     {
       "date": "2027-01-06",
@@ -28,8 +18,8 @@
       "kickoff": "20:20",
       "pitch": "Pitch 1",
       "position": 7,
-      "played": 11,
-      "goal_difference": -8,
+      "played": 12,
+      "goal_difference": -9,
       "points": 11
     },
     {
@@ -38,9 +28,9 @@
       "kickoff": "20:20",
       "pitch": "Pitch 1",
       "position": 1,
-      "played": 11,
-      "goal_difference": 31,
-      "points": 31
+      "played": 12,
+      "goal_difference": 35,
+      "points": 34
     },
     {
       "date": "2027-01-20",
@@ -48,8 +38,8 @@
       "kickoff": "20:00",
       "pitch": "Front Pitch",
       "position": 6,
-      "played": 12,
-      "goal_difference": -5,
+      "played": 13,
+      "goal_difference": -9,
       "points": 15
     }
   ]
