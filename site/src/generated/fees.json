@@ -32,16 +32,6 @@
       "balance_display": "£66.82"
     },
     {
-      "player": "Pietro",
-      "charges": 258.6,
-      "charges_display": "£258.60",
-      "payments": 198.12,
-      "payments_display": "£198.12",
-      "last_payment": "2026-09-01",
-      "balance": 60.48,
-      "balance_display": "£60.48"
-    },
-    {
       "player": "Max",
       "charges": 347.45,
       "charges_display": "£347.45",
@@ -108,6 +98,16 @@
       "payments": 31.18,
       "payments_display": "£31.18",
       "last_payment": "2026-09-08",
+      "balance": 8.44,
+      "balance_display": "£8.44"
+    },
+    {
+      "player": "Pietro",
+      "charges": 258.6,
+      "charges_display": "£258.60",
+      "payments": 250.16,
+      "payments_display": "£250.16",
+      "last_payment": "2026-12-12",
       "balance": 8.44,
       "balance_display": "£8.44"
     },
@@ -203,12 +203,12 @@
     }
   ],
   "totals": {
-    "outstanding": 403.2,
-    "outstanding_display": "£403.20",
+    "outstanding": 351.16,
+    "outstanding_display": "£351.16",
     "credit": 0,
     "credit_display": "£0.00",
-    "net": 403.2,
-    "net_display": "£403.20",
+    "net": 351.16,
+    "net_display": "£351.16",
     "settled": 7
   },
   "overviews": [
@@ -9056,10 +9056,10 @@
       "player": "Pietro",
       "total_charges": 258.6,
       "total_charges_display": "£258.60",
-      "total_payments": 198.12,
-      "total_payments_display": "£198.12",
-      "balance": 60.48,
-      "balance_display": "£60.48",
+      "total_payments": 250.16,
+      "total_payments_display": "£250.16",
+      "balance": 8.44,
+      "balance_display": "£8.44",
       "match_charges": [
         {
           "date": "2026-12-09",
@@ -9623,6 +9623,11 @@
         }
       ],
       "payment_history": [
+        {
+          "date": "2026-12-12",
+          "amount": 52.04,
+          "amount_display": "£52.04"
+        },
         {
           "date": "2026-09-01",
           "amount": 2.74,
