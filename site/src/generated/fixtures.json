@@ -1,26 +1,16 @@
 {
   "have_fixtures": true,
-  "scraped_on": "2026-12-10",
+  "scraped_on": "2026-12-18",
   "fixtures": [
-    {
-      "date": "2026-12-16",
-      "opponent": "Dynamo Mickey CF",
-      "kickoff": "20:00",
-      "pitch": "Front Pitch",
-      "position": 5,
-      "played": 13,
-      "goal_difference": -5,
-      "points": 16
-    },
     {
       "date": "2027-01-06",
       "opponent": "Foireann Peile",
       "kickoff": "20:20",
       "pitch": "Pitch 1",
       "position": 7,
-      "played": 12,
-      "goal_difference": -9,
-      "points": 11
+      "played": 13,
+      "goal_difference": -7,
+      "points": 14
     },
     {
       "date": "2027-01-13",
@@ -28,9 +18,9 @@
       "kickoff": "20:20",
       "pitch": "Pitch 1",
       "position": 1,
-      "played": 12,
+      "played": 13,
       "goal_difference": 35,
-      "points": 34
+      "points": 35
     },
     {
       "date": "2027-01-20",

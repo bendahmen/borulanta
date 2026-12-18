@@ -1,70 +1,70 @@
 {
-  "scraped_on": "2026-12-10",
+  "scraped_on": "2026-12-18",
   "rows": [
     {
       "position": 1,
       "team": "The Dirty Boys",
-      "played": 12,
+      "played": 13,
       "won": 11,
-      "drawn": 1,
+      "drawn": 2,
       "lost": 0,
-      "goals_for": 48,
-      "goals_against": 13,
+      "goals_for": 50,
+      "goals_against": 15,
       "goal_difference": 35,
-      "points": 34,
-      "scraped_on": "2026-12-10"
+      "points": 35,
+      "scraped_on": "2026-12-18"
     },
     {
       "position": 2,
-      "team": "Shamrock Posers",
-      "played": 13,
+      "team": "Finessin FC",
+      "played": 14,
       "won": 8,
-      "drawn": 1,
+      "drawn": 2,
       "lost": 4,
-      "goals_for": 42,
-      "goals_against": 33,
-      "goal_difference": 9,
-      "points": 25,
-      "scraped_on": "2026-12-10"
+      "goals_for": 59,
+      "goals_against": 25,
+      "goal_difference": 34,
+      "points": 26,
+      "scraped_on": "2026-12-18"
     },
     {
       "position": 3,
-      "team": "Finessin FC",
-      "played": 13,
-      "won": 7,
+      "team": "Shamrock Posers",
+      "played": 14,
+      "won": 8,
       "drawn": 2,
       "lost": 4,
-      "goals_for": 56,
-      "goals_against": 25,
-      "goal_difference": 31,
-      "points": 23,
-      "scraped_on": "2026-12-10"
+      "goals_for": 44,
+      "goals_against": 35,
+      "goal_difference": 9,
+      "points": 26,
+      "scraped_on": "2026-12-18"
     },
     {
       "position": 4,
       "team": "Borulanta",
-      "played": 12,
-      "won": 6,
+      "played": 13,
+      "won": 7,
       "drawn": 2,
       "lost": 4,
-      "goals_for": 38,
+      "goals_for": 42,
       "goals_against": 27,
-      "goal_difference": 11,
-      "points": 20,
-      "scraped_on": "2026-12-10"
+      "goal_difference": 15,
+      "points": 23,
+      "scraped_on": "2026-12-18"
     },
     {
       "position": 5,
       "team": "Dynamo Mickey CF",
-      "played": 13,
+      "played": 14,
       "won": 4,
       "drawn": 4,
-      "lost": 5,
+      "lost": 6,
       "goals_for": 26,
-      "goals_against": 31,
-      "goal_difference": -5,
+      "goals_against": 35,
+      "goal_difference": -9,
       "points": 16,
-      "scraped_on": "2026-12-10"
+      "scraped_on": "2026-12-18"
     },
     {
       "position": 6,
@@ -77,46 +77,46 @@
       "goals_against": 32,
       "goal_difference": -9,
       "points": 15,
-      "scraped_on": "2026-12-10"
+      "scraped_on": "2026-12-18"
     },
     {
       "position": 7,
       "team": "Foireann Peile",
-      "played": 12,
-      "won": 3,
+      "played": 13,
+      "won": 4,
       "drawn": 2,
       "lost": 7,
-      "goals_for": 40,
-      "goals_against": 49,
-      "goal_difference": -9,
-      "points": 11,
-      "scraped_on": "2026-12-10"
+      "goals_for": 44,
+      "goals_against": 51,
+      "goal_difference": -7,
+      "points": 14,
+      "scraped_on": "2026-12-18"
     },
     {
       "position": 8,
       "team": "Ball FC",
-      "played": 12,
+      "played": 13,
       "won": 3,
       "drawn": 1,
-      "lost": 8,
+      "lost": 9,
       "goals_for": 19,
-      "goals_against": 37,
-      "goal_difference": -18,
+      "goals_against": 40,
+      "goal_difference": -21,
       "points": 10,
-      "scraped_on": "2026-12-10"
+      "scraped_on": "2026-12-18"
     },
     {
       "position": 9,
       "team": "Brother Man FC",
-      "played": 12,
+      "played": 13,
       "won": 1,
       "drawn": 2,
-      "lost": 9,
-      "goals_for": 16,
-      "goals_against": 61,
-      "goal_difference": -45,
+      "lost": 10,
+      "goals_for": 18,
+      "goals_against": 65,
+      "goal_difference": -47,
       "points": 5,
-      "scraped_on": "2026-12-10"
+      "scraped_on": "2026-12-18"
     }
   ]
 }

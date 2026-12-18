@@ -3,11 +3,11 @@
   "top_scorers": [
     {
       "player": "Daniel",
-      "goals": 8
+      "goals": 10
     },
     {
       "player": "Emiliano",
-      "goals": 6
+      "goals": 7
     },
     {
       "player": "Mateus",
@@ -22,83 +22,6 @@
   ],
   "fixtures": [
     {
-      "date": "2026-12-16",
-      "opponent": "Dynamo Mickey CF",
-      "kickoff": "20:00",
-      "pitch": "Front Pitch",
-      "us": {
-        "team": "Borulanta",
-        "position": 4,
-        "points": 20,
-        "form": [
-          {
-            "date": "2026-12-09",
-            "opponent": "Finessin FC",
-            "goals_for": 3,
-            "goals_against": 2,
-            "result": "3-2",
-            "points": 3
-          },
-          {
-            "date": "2026-12-02",
-            "opponent": "Ball FC",
-            "goals_for": 3,
-            "goals_against": 1,
-            "result": "3-1",
-            "points": 3
-          },
-          {
-            "date": "2026-11-18",
-            "opponent": "Brother Man FC",
-            "goals_for": 5,
-            "goals_against": 3,
-            "result": "5-3",
-            "points": 3
-          }
-        ]
-      },
-      "them": {
-        "team": "Dynamo Mickey CF",
-        "position": 5,
-        "points": 16,
-        "form": [
-          {
-            "date": "2026-12-09",
-            "opponent": "Brother Man FC",
-            "goals_for": 2,
-            "goals_against": 2,
-            "result": "2-2",
-            "points": 1
-          },
-          {
-            "date": "2026-12-02",
-            "opponent": "Shamrock Posers",
-            "goals_for": 2,
-            "goals_against": 1,
-            "result": "2-1",
-            "points": 3
-          },
-          {
-            "date": "2026-11-25",
-            "opponent": "Saffron Rangers",
-            "goals_for": 2,
-            "goals_against": 2,
-            "result": "2-2",
-            "points": 1
-          }
-        ]
-      },
-      "meetings": [
-        {
-          "date": "2026-10-14",
-          "goals_for": 4,
-          "goals_against": 1,
-          "result": "4-1",
-          "points": 3
-        }
-      ]
-    },
-    {
       "date": "2027-01-06",
       "opponent": "Foireann Peile",
       "kickoff": "20:20",
@@ -106,8 +29,16 @@
       "us": {
         "team": "Borulanta",
         "position": 4,
-        "points": 20,
+        "points": 23,
         "form": [
+          {
+            "date": "2026-12-16",
+            "opponent": "Dynamo Mickey CF",
+            "goals_for": 4,
+            "goals_against": 0,
+            "result": "4-0",
+            "points": 3
+          },
           {
             "date": "2026-12-09",
             "opponent": "Finessin FC",
@@ -123,22 +54,22 @@
             "goals_against": 1,
             "result": "3-1",
             "points": 3
-          },
-          {
-            "date": "2026-11-18",
-            "opponent": "Brother Man FC",
-            "goals_for": 5,
-            "goals_against": 3,
-            "result": "5-3",
-            "points": 3
           }
         ]
       },
       "them": {
         "team": "Foireann Peile",
         "position": 7,
-        "points": 11,
+        "points": 14,
         "form": [
+          {
+            "date": "2026-12-16",
+            "opponent": "Brother Man FC",
+            "goals_for": 4,
+            "goals_against": 2,
+            "result": "4-2",
+            "points": 3
+          },
           {
             "date": "2026-12-09",
             "opponent": "Shamrock Posers",
@@ -153,14 +84,6 @@
             "goals_for": 3,
             "goals_against": 4,
             "result": "3-4",
-            "points": 0
-          },
-          {
-            "date": "2026-11-25",
-            "opponent": "The Dirty Boys",
-            "goals_for": 1,
-            "goals_against": 3,
-            "result": "1-3",
             "points": 0
           }
         ]
@@ -183,8 +106,16 @@
       "us": {
         "team": "Borulanta",
         "position": 4,
-        "points": 20,
+        "points": 23,
         "form": [
+          {
+            "date": "2026-12-16",
+            "opponent": "Dynamo Mickey CF",
+            "goals_for": 4,
+            "goals_against": 0,
+            "result": "4-0",
+            "points": 3
+          },
           {
             "date": "2026-12-09",
             "opponent": "Finessin FC",
@@ -200,22 +131,22 @@
             "goals_against": 1,
             "result": "3-1",
             "points": 3
-          },
-          {
-            "date": "2026-11-18",
-            "opponent": "Brother Man FC",
-            "goals_for": 5,
-            "goals_against": 3,
-            "result": "5-3",
-            "points": 3
           }
         ]
       },
       "them": {
         "team": "The Dirty Boys",
         "position": 1,
-        "points": 34,
+        "points": 35,
         "form": [
+          {
+            "date": "2026-12-16",
+            "opponent": "Shamrock Posers",
+            "goals_for": 2,
+            "goals_against": 2,
+            "result": "2-2",
+            "points": 1
+          },
           {
             "date": "2026-12-09",
             "opponent": "Saffron Rangers",
@@ -230,14 +161,6 @@
             "goals_for": 3,
             "goals_against": 1,
             "result": "3-1",
-            "points": 3
-          },
-          {
-            "date": "2026-11-18",
-            "opponent": "Dynamo Mickey CF",
-            "goals_for": 2,
-            "goals_against": 0,
-            "result": "2-0",
             "points": 3
           }
         ]
@@ -260,8 +183,16 @@
       "us": {
         "team": "Borulanta",
         "position": 4,
-        "points": 20,
+        "points": 23,
         "form": [
+          {
+            "date": "2026-12-16",
+            "opponent": "Dynamo Mickey CF",
+            "goals_for": 4,
+            "goals_against": 0,
+            "result": "4-0",
+            "points": 3
+          },
           {
             "date": "2026-12-09",
             "opponent": "Finessin FC",
@@ -276,14 +207,6 @@
             "goals_for": 3,
             "goals_against": 1,
             "result": "3-1",
-            "points": 3
-          },
-          {
-            "date": "2026-11-18",
-            "opponent": "Brother Man FC",
-            "goals_for": 5,
-            "goals_against": 3,
-            "result": "5-3",
             "points": 3
           }
         ]
